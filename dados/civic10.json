@@ -1,0 +1,1837 @@
+[
+ {
+  "id": "cvx-roda-te37-17-preta",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Estilo TE37 aro 17, preta",
+  "descricao": "5x114,3",
+  "loja": "Mercado Livre",
+  "preco": 4189.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/5x114",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 17,
+   "tala": 7,
+   "et": null,
+   "furacao": "5x114,3",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "te",
+   "cor3d": "#17181a"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O anúncio cita Civic; confirme o G10 (cubo de 64,1 mm).",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-roda-f1-17",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Krmai F1 aro 17, estilo RPF1",
+  "descricao": "5x114,3, ET40",
+  "loja": "Mercado Livre",
+  "preco": 4652.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/5x114",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 17,
+   "tala": 7,
+   "et": 40,
+   "furacao": "5x114,3",
+   "borda_externa_a_mais_mm": 5.0,
+   "m3d": "rpf",
+   "cor3d": "#c4c6c8"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O anúncio cita Civic; confirme o G10 (cubo de 64,1 mm).",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-roda-rpf1-18",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Enkei RPF1 18x8,5",
+  "descricao": "A original, leve",
+  "loja": "Mercado Livre",
+  "preco": 6295.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/rodas-enkei",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 18,
+   "tala": 8.5,
+   "et": null,
+   "furacao": "5x114,3",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "rpf",
+   "cor3d": "#c4c6c8"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O anúncio cita Civic; confirme o G10 (cubo de 64,1 mm).",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-roda-te37-18",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Rodera estilo TE37 18x9,5",
+  "descricao": "Muito larga para o para-lama original",
+  "loja": "Mercado Livre",
+  "preco": 8500.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/rodas-te37-originais-japonesas",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 18,
+   "tala": 9.5,
+   "et": null,
+   "furacao": "5x114,3",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "te",
+   "cor3d": "#7a5a38"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O anúncio cita Civic; confirme o G10 (cubo de 64,1 mm).",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-roda-gt7-18",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "GT7 modelo Civic Si 18x7",
+  "descricao": "5x114,3, ET40",
+  "loja": "Magazine Luiza",
+  "preco": 5489.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.magazineluiza.com.br/busca/honda-si",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "aro": 18,
+   "tala": 7,
+   "et": 40,
+   "furacao": "5x114,3",
+   "borda_externa_a_mais_mm": 5.0
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O anúncio cita Civic; confirme o G10 (cubo de 64,1 mm).",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-roda-gt7-cspec",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "GT7 C-Spec 18x7",
+  "descricao": "5x114,3, ET35",
+  "loja": "Magazine Luiza",
+  "preco": 5689.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.magazineluiza.com.br/busca/honda-si",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {
+   "aro": 18,
+   "tala": 7,
+   "et": 35,
+   "furacao": "5x114,3",
+   "borda_externa_a_mais_mm": 10.0
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O anúncio cita Civic; confirme o G10 (cubo de 64,1 mm).",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-roda-m41",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "KR M41 Arizona 18x8",
+  "descricao": "5x114,3, ET40",
+  "loja": "Mercado Livre",
+  "preco": 5299.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/aro-18",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 18,
+   "tala": 8,
+   "et": 40,
+   "furacao": "5x114,3",
+   "borda_externa_a_mais_mm": 17.7,
+   "m3d": "r5",
+   "cor3d": "#1b1c1e"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O anúncio cita Civic; confirme o G10 (cubo de 64,1 mm). O desenho no 3D é aproximado.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-mola-eibach",
+  "categoria": "suspensao",
+  "tipo": "mola_esportiva",
+  "nome": "Eibach Pro-Kit Civic X 1.5T e 2.0",
+  "descricao": "De 2017 em diante",
+  "loja": "Magazine Luiza",
+  "preco": 2554.0,
+  "unidade_preco": "jogo de 4 molas",
+  "url": "https://www.magazineluiza.com.br/busca/civic/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "rebaixa_3d_mm": {
+    "dianteira": 25,
+    "traseira": 25
+   }
+  },
+  "troca_junto": [
+   "Alinhamento e cambagem"
+  ],
+  "observacoes": "No Pix apareceu por 2.426,30. Civic X é o G10. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-rosca-slim",
+  "categoria": "suspensao",
+  "tipo": "rosca",
+  "nome": "Suspensão rosca slim Civic G10",
+  "descricao": "Imperium Shocks, com coxins",
+  "loja": "Mercado Livre",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.mercadolivre.com.br/pagina/iimperiumshocks",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Alinhamento e cambagem"
+  ],
+  "observacoes": "O preço não apareceu na busca.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-estab",
+  "categoria": "suspensao",
+  "tipo": "barra_estabilizadora",
+  "nome": "Barra estabilizadora traseira mais grossa",
+  "descricao": "Feita na medida do carro",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-torre",
+  "categoria": "suspensao",
+  "tipo": "barra_torre",
+  "nome": "Barra de torre dianteira",
+  "descricao": "Feita na medida do cofre",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-camber",
+  "categoria": "suspensao",
+  "tipo": "braco_camber",
+  "nome": "Kit de cambagem",
+  "descricao": "Parafusos ou braços reguláveis",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Alinhamento e cambagem"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-manopla",
+  "categoria": "transmissao",
+  "tipo": "manopla",
+  "nome": "Manopla de alumínio universal",
+  "descricao": "Para câmbio manual ou adaptador do CVT",
+  "loja": "Mercado Livre",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/manopla-cambio-aluminio",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-filtro-inbox",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Filtro esportivo Inbox 1.5 turbo",
+  "descricao": "Civic 1.5 turbo de 2017 a 2020",
+  "loja": "Mercado Livre",
+  "preco": 370.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/honda-civic-1-5-turbo",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "É o filtro que entra na caixa original. No 3D ele aparece aberto. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-intake-kn",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Intake K&N 69-1509TC",
+  "descricao": "Civic 1.5 turbo",
+  "loja": "K&N (EUA)",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.knfilters.com/ar/69-1509tc-performance-air-intake-system",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "US$ 505 lá fora, sem frete e imposto. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-ic-prl",
+  "categoria": "turbo",
+  "tipo": "intercooler",
+  "nome": "Intercooler PRL 1.5T",
+  "descricao": "Civic 2016 a 2021",
+  "loja": "Speed Factory (EUA)",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://speedfactoryracing.net/products/2016-honda-civic-1-5t-intercooler-upgrade-kit",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Mangueiras do kit"
+  ],
+  "observacoes": "US$ 675 lá fora, sem frete e imposto. Produto importado: some frete e imposto antes de decidir. A marca diz que não pede acerto.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-ic-prl-titan",
+  "categoria": "turbo",
+  "tipo": "intercooler",
+  "nome": "Intercooler PRL 1.5T, Titan",
+  "descricao": "Civic 2016 a 2021",
+  "loja": "Titan Motorsports (EUA)",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://titanmotorsports.com/products/2016-honda-civic-1-5t-intercooler-upgrade-kit",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "US$ 650 lá fora, sem frete e imposto. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-downpipe-binho",
+  "categoria": "turbo",
+  "tipo": "downpipe",
+  "nome": "Downpipe inox 304 Civic 1.5 turbo",
+  "descricao": "2016 a 2020, Binho Escapamentos",
+  "loja": "Mercado Livre",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.mercadolivre.com.br/loja/binho-escapamentos-especiais",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Acerto da injeção"
+  ],
+  "observacoes": "O preço não apareceu na busca. Pergunte se mantém o catalisador.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-turbina",
+  "categoria": "turbo",
+  "tipo": "turbina",
+  "nome": "Turbina maior no lugar da original",
+  "descricao": "Carcaça original usinada",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "original"
+  },
+  "troca_junto": [
+   "Acerto da injeção",
+   "Embreagem ou limite de torque do CVT"
+  ],
+  "observacoes": "No CVT, muito torque quebra o câmbio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-flashpro",
+  "categoria": "turbo",
+  "tipo": "injecao_programavel",
+  "nome": "Hondata FlashPro",
+  "descricao": "Acerto da central original",
+  "loja": "Hondata (EUA)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.hondata.com/flashpro",
+  "url_tipo": "produto",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Confirme se existe versão para o Touring brasileiro com CVT. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-linha",
+  "categoria": "escape",
+  "tipo": "escape_completo",
+  "nome": "Linha inox depois do catalisador",
+  "descricao": "Abafador e duas pontas",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "linha completa",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-ponteira-g10",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira esportiva inox G10",
+  "descricao": "Encaixa na saída original",
+  "loja": "Mercado Livre",
+  "preco": 106.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/ponteira-escapamento-civic-g10",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Valor aproximado, com desconto. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-aero-pintar",
+  "categoria": "exterior",
+  "tipo": "aerofolio",
+  "nome": "Aerofólio Civic G10 para pintar",
+  "descricao": "2017 a 2022",
+  "loja": "Mercado Livre",
+  "preco": 288.88,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/aerofolio-civic-g10",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aero3d": "aba"
+  },
+  "troca_junto": [
+   "Pintura na cor do carro"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-aero-primer",
+  "categoria": "exterior",
+  "tipo": "aerofolio",
+  "nome": "Aerofólio G10 com break light",
+  "descricao": "ABS com primer",
+  "loja": "Mercado Livre",
+  "preco": 399.9,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/aerofolio-civic-g10",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aero3d": "aba"
+  },
+  "troca_junto": [
+   "Pintura na cor do carro",
+   "Ligar o break light"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-saia-uni",
+  "categoria": "exterior",
+  "tipo": "saia",
+  "nome": "Saias laterais ajustáveis black piano",
+  "descricao": "Universais",
+  "loja": "Magazine Luiza",
+  "preco": 125.0,
+  "unidade_preco": "par, confirmar",
+  "url": "https://www.magazineluiza.com.br/busca/spoiler+",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Valores vistos entre 116 e 125. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-lanterna-par",
+  "categoria": "luzes",
+  "tipo": "lanterna_traseira",
+  "nome": "Par de lanternas traseiras G10",
+  "descricao": "Modelo original",
+  "loja": "Magazine Luiza",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": "https://www.magazineluiza.com.br/busca/lanterna+traseiro+esquerdo",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "lant3d": null
+  },
+  "troca_junto": [],
+  "observacoes": "O preço não apareceu na busca.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-lanterna-fume",
+  "categoria": "luzes",
+  "tipo": "lanterna_traseira",
+  "nome": "Escurecer as lanternas",
+  "descricao": "Verniz ou película fumê",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "lant3d": "fume"
+  },
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-volante-lotse",
+  "categoria": "interior",
+  "tipo": "volante",
+  "nome": "Volante Lotse WRC",
+  "descricao": "Universal, precisa de cubo",
+  "loja": "Mercado Livre",
+  "preco": 889.0,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Cubo do volante"
+  ],
+  "observacoes": "Perde o airbag e os botões originais.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-cubo",
+  "categoria": "interior",
+  "tipo": "cubo_volante",
+  "nome": "Cubo do volante para Civic G10",
+  "descricao": "Na medida do volante escolhido",
+  "loja": "Loja de volantes",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pastilha",
+  "categoria": "freios",
+  "tipo": "pastilha",
+  "nome": "Pastilhas esportivas",
+  "descricao": "Para os discos originais",
+  "loja": "Loja de autopeças",
+  "preco": null,
+  "unidade_preco": "jogo dianteiro",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-abafador-juan-25",
+  "categoria": "escape",
+  "tipo": "abafador",
+  "nome": "Abafador inox 304, 2,5\" para 4\"",
+  "descricao": "Universal, soldar no lugar do original",
+  "loja": "Mercado Livre",
+  "preco": 599.99,
+  "unidade_preco": "unidade",
+  "url": "https://www.mercadolivre.com.br/pagina/juanescap",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Solda na oficina de escape"
+  ],
+  "observacoes": "No 3D mostramos duas pontas; o anúncio é de uma peça. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-ponteira-juan",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira inox chanfrada de 4\"",
+  "descricao": "",
+  "loja": "Mercado Livre",
+  "preco": 458.99,
+  "unidade_preco": "unidade",
+  "url": "https://www.mercadolivre.com.br/pagina/juanescap",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-lip-flex",
+  "categoria": "exterior",
+  "tipo": "lip",
+  "nome": "Lip flexível universal, par",
+  "descricao": "",
+  "loja": "Magazine Luiza",
+  "preco": 181.9,
+  "unidade_preco": "kit com 2",
+  "url": "https://www.magazineluiza.com.br/busca/spoiler+kit/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pelicula-farol",
+  "categoria": "luzes",
+  "tipo": "mascara_negra",
+  "nome": "Película fumê para farol e lanterna",
+  "descricao": "1 m por 30 cm, universal",
+  "loja": "Mercado Livre",
+  "preco": 19.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.mercadolivre.com.br/pelicula-mascara-negra-fume-universal-farol-lanterna-1mx30cm/up/MLBU1969269070",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço aproximado. No 3D mostramos só o farol escuro. Farol escurecido não é aceito na rua.",
+  "visto_em": "2026-12-26",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-radiador-oleo",
+  "categoria": "arrefecimento",
+  "tipo": "radiador_oleo",
+  "nome": "Radiador de óleo universal 10 linhas",
+  "descricao": "Conexões AN10, montado atrás da grade",
+  "loja": "Mercado Livre",
+  "preco": 548.9,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/radiador-de-oleo-universal",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "linhas": 10
+  },
+  "troca_junto": [
+   "Mangueiras AN10",
+   "Adaptador no filtro de óleo"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-wastegate",
+  "categoria": "turbo",
+  "tipo": "valvulas_turbo",
+  "nome": "Wastegate Beep Turbo básica",
+  "descricao": "Limita a pressão do turbo",
+  "loja": "Mercado Livre",
+  "preco": 295.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/valvula-wastegate-beep-turbo",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Coletor com a mesma flange",
+   "Manômetro de pressão"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Regis Racing",
+    "nome": "Super Flow",
+    "preco": 1195.0,
+    "url": "https://www.regisracing.com.br/valvula-de-alivio-super-flow",
+    "url_tipo": "produto"
+   }
+  ]
+ },
+ {
+  "id": "cvx-wg-alivio",
+  "categoria": "turbo",
+  "tipo": "valvulas_turbo",
+  "nome": "Kit válvula de prioridade e alívio Beep Turbo",
+  "descricao": "Espirro e wastegate padrão Larus",
+  "loja": "Full Turbos",
+  "preco": 465.0,
+  "unidade_preco": "kit (2 válvulas)",
+  "url": "https://www.fullturbos.com.br/MLB-1756644164-valvula-prioridade-espirro-alivio-wastegate-beep-turbo-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-ic-universal",
+  "categoria": "turbo",
+  "tipo": "intercooler",
+  "nome": "Intercooler frontal com 8 tubos",
+  "descricao": "Alumínio polido, 71 x 17,8 x 6,3 cm",
+  "loja": "Amazon Brasil",
+  "preco": 1111.92,
+  "unidade_preco": "kit",
+  "url": "https://www.amazon.com.br/intercooler-universal-dobrados-acopladores-bra%C3%A7adeiras/dp/B08XQVT6RF",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "medidas_cm": [
+    71,
+    17.8,
+    6.3
+   ]
+  },
+  "troca_junto": [
+   "Medir o vão atrás do para-choque",
+   "Recortar a frente, se preciso"
+  ],
+  "observacoes": "Com carburador pressurizado o uso é menos comum: conversar com o preparador.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-cinto",
+  "categoria": "interior_seguranca",
+  "tipo": "cinto_competicao",
+  "nome": "Cinto de 4 pontos",
+  "descricao": "Quatro fixações, soltura única",
+  "loja": "Piramid Parts",
+  "preco": 153.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.piramidparts.com.br/produto-categorias/carros/chevette/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "pontos": 4,
+   "homologado": null
+  },
+  "troca_junto": [
+   "Barra ou pontos de fixação",
+   "Banco concha"
+  ],
+  "observacoes": "Na rua, manter o cinto original de 3 pontos. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Mercado Livre",
+    "nome": "4 pontos estático",
+    "preco": 189.96,
+    "url": "https://lista.mercadolivre.com.br/bancos-concha-com-cinto",
+    "url_tipo": "lista"
+   }
+  ]
+ },
+ {
+  "id": "cvx-extintor",
+  "categoria": "interior_seguranca",
+  "tipo": "extintor",
+  "nome": "Suporte de alumínio para extintor",
+  "descricao": "Para extintor de 4 a 6 kg",
+  "loja": "Aerotex",
+  "preco": 142.0,
+  "unidade_preco": "suporte, sem extintor",
+  "url": "https://www.aerotexextintores.com.br/7-suportes-para-extintores/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Extintor carregado e válido",
+   "Parafusar na estrutura, ao alcance do piloto"
+  ],
+  "observacoes": "Suporte de uso geral, não de corrida. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-relogios",
+  "categoria": "interior",
+  "tipo": "relogios",
+  "nome": "Trio de relógios 52 mm",
+  "descricao": "Óleo, água e voltímetro",
+  "loja": "Magazine Luiza",
+  "preco": 144.73,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/manometro+kit",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Sensores de óleo e água",
+   "Chicote"
+  ],
+  "observacoes": "Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-relogio-turbo",
+  "categoria": "turbo",
+  "tipo": "relogio_turbo",
+  "nome": "Manômetro de turbo 1 kg com instalação",
+  "descricao": "52 mm, na coluna",
+  "loja": "Magazine Luiza",
+  "preco": 208.05,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/manometro+kit",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Mangueira até o coletor"
+  ],
+  "observacoes": "Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-letras",
+  "categoria": "rodas",
+  "tipo": "letra_pneu",
+  "nome": "Letras brancas para pneu",
+  "descricao": "Borracha colada, kit para 4 pneus",
+  "loja": "Mercado Livre",
+  "preco": 249.0,
+  "unidade_preco": "kit para 4 pneus",
+  "url": "https://lista.mercadolivre.com.br/adesivo-pneu-letra-branca",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Limpar e lixar a lateral antes de colar"
+  ],
+  "observacoes": "No 3D o texto é genérico. Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-concha",
+  "categoria": "interior_seguranca",
+  "tipo": "banco_concha",
+  "nome": "Banco concha com trilho sob medida",
+  "descricao": "Banco universal; o trilho do Civic é feito à parte",
+  "loja": "Mercado Livre",
+  "preco": 2719.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
+  "url_tipo": "lista",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "homologado": null
+  },
+  "troca_junto": [
+   "Cinto de 4 pontos ou mais",
+   "Fixação reforçada no assoalho"
+  ],
+  "observacoes": "Para campeonato, pedir etiqueta FIA ou SFI válida. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Bancos Pocar",
+    "nome": "Conchas no trilho original",
+    "preco": 6499.0,
+    "url": "https://www.bancospocar.com.br/MLB-3629081789-bancos-concha-p-chevette-tecido-para-revestimento-_JM",
+    "url_tipo": "produto"
+   }
+  ]
+ },
+ {
+  "id": "cvx-concha-carona",
+  "categoria": "interior",
+  "tipo": "banco_carona",
+  "nome": "Segundo banco concha, carona",
+  "descricao": "Mesmo banco, trilho feito à parte",
+  "loja": "Mercado Livre",
+  "preco": 2719.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
+  "url_tipo": "lista",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Trilho do lado direito",
+   "Cinto"
+  ],
+  "observacoes": "Mesmo anúncio do banco do motorista.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-tinta-pinca",
+  "categoria": "freios",
+  "tipo": "pintura_pinca",
+  "nome": "Spray pinça vermelho Colorgin 300 ml",
+  "descricao": "Spray para pintar pinças e tambores",
+  "loja": "Mercado Livre",
+  "preco": 58.3,
+  "unidade_preco": "lata",
+  "url": "https://lista.mercadolivre.com.br/tinta-spray-pintura-de-pinca-de-freio-e-tambor",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "cor": "vermelho"
+  },
+  "troca_junto": [
+   "Limpeza e mascaramento do disco e mangueiras"
+  ],
+  "observacoes": "Várias listas parecidas; não foi possível ligar o preço a um anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-capa-pinca",
+  "categoria": "freios",
+  "tipo": "capa_pinca",
+  "nome": "Capa de pinça vermelha",
+  "descricao": "ABS, só estética, aro 14 ou maior",
+  "loja": "Connect Parts",
+  "preco": 38.16,
+  "unidade_preco": "par, no Pix; cheio 49,90",
+  "url": "https://www.connectparts.com.br/capa-pinca-de-freio-brembo-tuning-vermelha-universal-abs-par-124305/p",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "ABS",
+   "cor": "vermelho"
+  },
+  "troca_junto": [
+   "Cola de alta temperatura"
+  ],
+  "observacoes": "Não muda a frenagem. Conferir folga com a roda.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-capa-pinca-4",
+  "categoria": "freios",
+  "tipo": "capa_pinca",
+  "nome": "Capa de pinça, 4 peças",
+  "descricao": "Só estética",
+  "loja": "WebContinental",
+  "preco": 77.31,
+  "unidade_preco": "kit (4), no Pix; cheio 85,90",
+  "url": "https://www.webcontinental.com.br/capa-pinca-de-freio-automotivo-4un-brembo-004345000330/p",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Cola de alta temperatura"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-ponteira-carbono",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira P009 inox e fibra de carbono",
+  "descricao": "Entrada 2,5 e saída 3,5 polegadas",
+  "loja": "VL Scapp",
+  "preco": 495.0,
+  "unidade_preco": "unidade, no Pix",
+  "url": "https://www.vlscapp.com.br/ponteira-de-escapamento-inox-e-fibra-de-carbono",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "inox e carbono",
+   "entrada_pol": 2.5,
+   "saida_pol": 3.5,
+   "forma3d": 4
+  },
+  "troca_junto": [
+   "Medir o tubo do carro",
+   "Redução, se preciso"
+  ],
+  "observacoes": "",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-ponteira-hp",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira HP Racing V2 inox",
+  "descricao": "Uma saída",
+  "loja": "HP Racing",
+  "preco": 359.99,
+  "unidade_preco": "unidade",
+  "url": "https://www.loja.hpracing.com.br/MLB-1253859613-ponteira-esportiva-escapamento-carro-universal-inox-v2-hp-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "inox",
+   "forma3d": 3
+  },
+  "troca_junto": [
+   "Medir o tubo do carro"
+  ],
+  "observacoes": "",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-ponteira-queimada",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira inox queimada (azulada)",
+  "descricao": "Encaixe de 1 a 2 polegadas",
+  "loja": "Gustacarparts",
+  "preco": 249.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.gustacarparts.com.br/escapamento-esportivo/ponteiras-esportivas/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "inox",
+   "cor": "azulada",
+   "entrada_pol": [
+    1,
+    2
+   ],
+   "forma3d": 5
+  },
+  "troca_junto": [
+   "Medir o tubo do carro"
+  ],
+  "observacoes": "A loja também tem uma curva queimada por 79,90.",
+  "visto_em": "2026-12-26",
+  "conferir": true
+ },
+ {
+  "id": "cvx-hallmeter",
+  "categoria": "turbo",
+  "tipo": "medidor_mistura",
+  "nome": "FuelTech WB-O2 Nano com chicote 2 m",
+  "descricao": "Leitor de mistura, sem sonda",
+  "loja": "Mercado Livre",
+  "preco": 834.1,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/fueltech-wideband-nano",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Sonda Bosch (kit completo por cerca de 1.489)"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-booster",
+  "categoria": "turbo",
+  "tipo": "controlador_pressao",
+  "nome": "Kit booster com chave",
+  "descricao": "Regulador, solenoide, manômetro e mangueira",
+  "loja": "Full Turbos",
+  "preco": 275.5,
+  "unidade_preco": "kit, à vista; cheio 290,00",
+  "url": "https://www.fullturbos.com.br/kit-booster-modelo-01-unique1.html",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Acerto de injeção"
+  ],
+  "observacoes": "Só faz sentido com turbo montado e acertado.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-tubo-90",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Tubo de alumínio curva 90 graus",
+  "descricao": "2 polegadas, 500 mm",
+  "loja": "Full Turbos",
+  "preco": 138.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.fullturbos.com.br/MLB-1762147815-tubo-em-aluminio-curva-90-2pol-x-500mm-metal-horse-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 2,
+   "material": "alumínio 6063 T6"
+  },
+  "troca_junto": [
+   "Mangotes e abraçadeiras"
+  ],
+  "observacoes": "Quantidade depende do projeto.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-mangote-25",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Mangote de silicone 2,5 polegadas SPA",
+  "descricao": "Preto e azul",
+  "loja": "Full Turbos",
+  "preco": 72.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.fullturbos.com.br/MLB-1127467366-mangote-pressurizaco-silicone-25-pretoazul-spa-turbo-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 2.5,
+   "material": "silicone"
+  },
+  "troca_junto": [
+   "Abraçadeiras"
+  ],
+  "observacoes": "Combina com o intercooler de 63 mm do catálogo.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-mangote-3",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Mangote de silicone 3 polegadas",
+  "descricao": "Preto, 10 cm",
+  "loja": "M3 Performance",
+  "preco": 69.9,
+  "unidade_preco": "unidade",
+  "url": "https://www.m3performance.com.br/MLB-2223305156-mangote-em-silicone-preto-3-polegadas-x-10cm-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 3,
+   "comprimento_mm": 100,
+   "material": "silicone"
+  },
+  "troca_junto": [
+   "Abraçadeiras"
+  ],
+  "observacoes": "Serve também para intake de 76 mm.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-pintura",
+  "categoria": "pintura_envelopamento",
+  "tipo": "pintura",
+  "nome": "Pintura com mudança de cor",
+  "descricao": "Inclui vãos, batentes e porta-malas",
+  "loja": "Guia Autocidade",
+  "preco": null,
+  "unidade_preco": "serviço, faixa",
+  "url": "https://autocidade.com/guia/quanto-custa-pintar-o-carro",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    5000,
+    15000
+   ]
+  },
+  "troca_junto": [
+   "Atualizar a cor no documento (Detran)"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-envelopamento",
+  "categoria": "pintura_envelopamento",
+  "tipo": "envelopamento",
+  "nome": "Envelopamento completo",
+  "descricao": "Vinil fosco ou brilho. Preço de guia para hatch",
+  "loja": "Guia TorqueBrief",
+  "preco": null,
+  "unidade_preco": "serviço, faixa",
+  "url": "https://torquebrief.com/2026/03/20/quanto-custa-envelopar-um-carro/",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    2500,
+    7000
+   ],
+   "faixa_fosco_ou_brilho": [
+    2500,
+    4000
+   ],
+   "faixa_cromado_camaleao": [
+    4500,
+    7500
+   ]
+  },
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-pelicula",
+  "categoria": "exterior",
+  "tipo": "pelicula_vidro",
+  "nome": "Película de vidro básica",
+  "descricao": "Serviço, faixa de guia de preço",
+  "loja": "Guia Envelopamento Decorativo",
+  "preco": null,
+  "unidade_preco": "serviço, carro completo, faixa",
+  "url": "https://envelopamentodecorativo.com.br/insulfilm-automotivo/",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    450,
+    750
+   ],
+   "faixa_nanoceramica": [
+    1400,
+    2800
+   ],
+   "transparencia_minima_pct": {
+    "para_brisa_e_dianteiros": 70,
+    "demais": 28
+   }
+  },
+  "troca_junto": [],
+  "observacoes": "Serviço, preço de guia. Transparência mínima citada em várias fontes: 70% no para-brisa e vidros dianteiros, 28% nos demais.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-lip-tg",
+  "categoria": "exterior",
+  "tipo": "lip",
+  "nome": "Lip/spoiler 3 peças black piano",
+  "descricao": "Polipropileno, 10 parafusos",
+  "loja": "General Car",
+  "preco": 218.68,
+  "unidade_preco": "kit (3 peças)",
+  "url": "https://www.generalcar.com.br/spoiler-parachoque-dianteiro-ou-traseiro-universal-3-pecas-black-piano",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "polipropileno"
+  },
+  "troca_junto": [
+   "Furação do para-choque"
+  ],
+  "observacoes": "Preço de abril de 2026. Diminui a altura livre.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "cvx-lip-ajustavel",
+  "categoria": "exterior",
+  "tipo": "lip",
+  "nome": "Front lip ajustável black piano",
+  "descricao": "Lip universal",
+  "loja": "Mercado Livre (vários)",
+  "preco": 163.99,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/front-lip-spoiler-universal",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    163.99,
+    217
+   ],
+   "cor": "black piano"
+  },
+  "troca_junto": [
+   "Furação do para-choque"
+  ],
+  "observacoes": "",
+  "visto_em": "2026-12-26",
+  "conferir": true
+ },
+ {
+  "id": "cvx-pneu-west",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Westlake ZuperEco Z-108",
+  "descricao": "215/50 R17, a medida original",
+  "loja": "Magazine Luiza",
+  "preco": 1717.8,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 429,45)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+50",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "215/50 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0,
+   "preco_unitario": 429.45
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-mazz",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Mazzini Falconer F1",
+  "descricao": "215/50 R17, a medida original",
+  "loja": "Magazine Luiza",
+  "preco": 2165.52,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 541,38)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+50",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "215/50 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0,
+   "preco_unitario": 541.38
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-p7",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Pirelli P7 KS 225/45 R17",
+  "descricao": "225/45 R17, diâmetro -1,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 2899.04,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 724,76)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": -1.9,
+   "preco_unitario": 724.76
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-gy",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Goodyear Eagle Sport 2",
+  "descricao": "215/50 R17, a medida original",
+  "loja": "Magazine Luiza",
+  "preco": 3031.28,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 757,82)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+50",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "215/50 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0,
+   "preco_unitario": 757.82
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-maxzez",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Maxzez Turbomax 225/45 R17",
+  "descricao": "225/45 R17, diâmetro -1,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1391.8,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 347,95)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": -1.9,
+   "preco_unitario": 347.95
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-golden",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Golden Crown RP68 225/45 R17",
+  "descricao": "225/45 R17, diâmetro -1,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1523.2,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 380,80)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": -1.9,
+   "preco_unitario": 380.8
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-kelly",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Kelly Edge Sport 2 225/45 R17",
+  "descricao": "225/45 R17, diâmetro -1,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1896.2,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 474,05)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": -1.9,
+   "preco_unitario": 474.05
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-t005",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Bridgestone Turanza T005 225/45 R17",
+  "descricao": "225/45 R17, diâmetro -1,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 2158.64,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 539,66)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": -1.9,
+   "preco_unitario": 539.66
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-primacy",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Michelin Primacy 4+ 225/45 R17",
+  "descricao": "225/45 R17, diâmetro -1,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 2737.56,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 684,39)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": -1.9,
+   "preco_unitario": 684.39
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-ps5",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Michelin Pilot Sport 5 225/45 R17",
+  "descricao": "225/45 R17, diâmetro -1,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 3449.2,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 862,30)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": -1.9,
+   "preco_unitario": 862.3
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-westlake-18",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Westlake Z-108 225/40 R18",
+  "descricao": "225/40 R18, diâmetro -1,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1748.04,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 437,01)",
+  "url": "https://www.magazineluiza.com.br/busca/165+40r18",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/40 R18",
+   "aro": 18,
+   "diferenca_diametro_pct": -1.5,
+   "preco_unitario": 437.01
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-18",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Golden Crown RP68 225/40 R18",
+  "descricao": "225/40 R18, diâmetro -1,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1767.52,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 441,88)",
+  "url": "https://www.magazineluiza.com.br/busca/165+40r18",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/40 R18",
+   "aro": 18,
+   "diferenca_diametro_pct": -1.5,
+   "preco_unitario": 441.88
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "cvx-pneu-conti-18",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Continental SportContact 5 225/40 R18",
+  "descricao": "225/40 R18, diâmetro -1,5% diferente do original",
+  "loja": "Extra",
+  "preco": 5239.6,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 1309,90)",
+  "url": "https://www.extra.com.br/pneu-continental-aro-18-225-40r18-92y-sport-contact-5/p/1560318709",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/40 R18",
+   "aro": 18,
+   "diferenca_diametro_pct": -1.5,
+   "preco_unitario": 1309.9
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "O original do carro é 215/50 R17. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ }
+]

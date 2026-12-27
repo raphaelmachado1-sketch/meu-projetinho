@@ -1,0 +1,655 @@
+[
+{
+"id": "chv-roda-furacao",
+"nivel": "obrigatorio",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "furacao",
+"op": "!=",
+"valor": "4x100"
+}
+],
+"texto": "Não monta direto: o Chevette usa furação 4x100.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://rodasdeligaleve.com.br/rodas/chevrolet/chevette-g1",
+"confianca": "alta"
+},
+{
+"id": "chv-roda-anel",
+"nivel": "recomendado",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Meça o cubo: perto de 56,6 mm. Se o furo da roda for maior, use anel.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://rodasdeligaleve.com.br/rodas/chevrolet/chevette-g1",
+"confianca": "media"
+},
+{
+"id": "chv-roda-pneu",
+"nivel": "obrigatorio",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "aro",
+"op": "!=",
+"valor": 13
+}
+],
+"texto": "Aro diferente de 13 pede 4 pneus novos.",
+"exige_tipos": [
+"pneu"
+],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "chv-pneu-aro",
+"nivel": "obrigatorio",
+"tipos": [
+"pneu"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "aro",
+"op": "!=campo",
+"valor": "roda.aro"
+}
+],
+"texto": "Este pneu não serve no aro escolhido.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "chv-pneu-diametro",
+"nivel": "aviso",
+"tipos": [
+"pneu"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "diferenca_diametro_pct",
+"op": "abs>",
+"valor": 3
+}
+],
+"texto": "O diâmetro muda mais de 3%. Confira com o pneu do manual.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "baixa"
+},
+{
+"id": "chv-roda-fora",
+"nivel": "aviso",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "borda_externa_a_mais_mm",
+"op": ">",
+"valor": 10
+}
+],
+"texto": "A roda fica {borda_externa_a_mais_mm} mm mais para fora. Pode pedir alargador.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "baixa"
+},
+{
+"id": "chv-roda-sem-et",
+"nivel": "aviso",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "et",
+"op": "==",
+"valor": null
+}
+],
+"texto": "O anúncio não informa o ET. Peça à loja antes de comprar.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "chv-altura-legal",
+"nivel": "obrigatorio",
+"tipos": [
+"mola_esportiva",
+"rosca"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "projeto.altura_livre_mm",
+"op": "<",
+"valor": 100
+}
+],
+"texto": "Abaixo de 100 mm do chão, não pode rodar na rua.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "alta"
+},
+{
+"id": "chv-altura-doc",
+"nivel": "obrigatorio",
+"tipos": [
+"mola_esportiva",
+"rosca"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Mudou a altura: autorização do Detran, inspeção e altura no documento.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "media"
+},
+{
+"id": "chv-baixo-panhard",
+"nivel": "recomendado",
+"tipos": [
+"mola_esportiva",
+"rosca"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Ao baixar, o eixo traseiro anda para o lado. A Panhard regulável corrige.",
+"exige_tipos": [
+"barra_panhard"
+],
+"conflita_tipos": [],
+"fonte": "http://www.chevettemaniac.com/ficha.html",
+"confianca": "media",
+"some": true
+},
+{
+"id": "chv-alinhamento",
+"nivel": "obrigatorio",
+"tipos": [
+"mola_esportiva",
+"rosca",
+"kit_angulo",
+"manga_eixo"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Faça alinhamento depois da montagem.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "chv-angulo-pista",
+"nivel": "aviso",
+"tipos": [
+"kit_angulo"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Kit só para pista, segundo o fabricante.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://wwwmmpperformance.com/products/kit-angulo-v1",
+"confianca": "alta"
+},
+{
+"id": "chv-manga-5furos",
+"nivel": "obrigatorio",
+"tipos": [
+"manga_eixo"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "A manga de Opala leva cubo de 5 furos: a roda 4x100 não serve na frente.",
+"exige_tipos": [],
+"conflita_tipos": [
+"kit_angulo"
+],
+"fonte": "https://autoentusiastas.com.br/2020/04/chevette-ou-chepalett-um-carro-que-ate-hoje-desperta-interesse/",
+"confianca": "media"
+},
+{
+"id": "chv-coilover-link",
+"nivel": "obrigatorio",
+"tipos": [
+"coilover_traseiro"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Este coilover é para eixo com four link ou ladder bar.",
+"exige_tipos": [
+"four_link"
+],
+"conflita_tipos": [
+"rosca",
+"mola_esportiva"
+],
+"fonte": "https://www.torettodragrace.com/kitcoiloversopalachevettefuscaderivadospar/prod-9245706/",
+"confianca": "alta",
+"some": true
+},
+{
+"id": "chv-freiomao-estac",
+"nivel": "obrigatorio",
+"tipos": [
+"freio_mao_hidraulico"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Não trava o carro parado. Na rua, mantenha o freio de estacionamento.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://produto.mercadolivre.com.br/MLB-1243748224-freio-de-mo-hidraulico-drift-arrancada-universal-epman-_JM",
+"confianca": "alta"
+},
+{
+"id": "chv-pinca-dupla",
+"nivel": "obrigatorio",
+"tipos": [
+"suporte_pinca_dupla"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Precisa de disco atrás e da alavanca hidráulica.",
+"exige_tipos": [
+"kit_freio_traseiro",
+"freio_mao_hidraulico"
+],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media",
+"some": true
+},
+{
+"id": "chv-blocante-dana",
+"nivel": "obrigatorio",
+"tipos": [
+"blocante"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "modo",
+"op": "==",
+"valor": "bloqueado"
+}
+],
+"texto": "Confira a plaqueta: este blocante só serve no Braseixos.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.quadradocrew.com.br/MLB-3876990661-eixo-blocante-do-diferencial-gm-chevette-blocante-c-porcas-_JM",
+"confianca": "alta"
+},
+{
+"id": "chv-blocante-rua",
+"nivel": "aviso",
+"tipos": [
+"blocante"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Diferencial travado arrasta pneu e sai de traseira no molhado. Melhor só na pista.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "chv-turbo-embreagem",
+"nivel": "recomendado",
+"tipos": [
+"kit_turbo",
+"coletor_turbo"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Com turbo, a embreagem original tende a patinar.",
+"exige_tipos": [
+"embreagem"
+],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media",
+"some": true
+},
+{
+"id": "chv-turbo-saida",
+"nivel": "obrigatorio",
+"tipos": [
+"kit_turbo",
+"coletor_turbo"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "O coletor turbo junta os 4 cilindros em uma saída: um downpipe, do lado direito.",
+"exige_tipos": [
+"downpipe"
+],
+"conflita_tipos": [
+"coletor_dimensionado"
+],
+"fonte": "https://chev76.blogspot.com/2012/09",
+"confianca": "media"
+},
+{
+"id": "chv-turbina-flange",
+"nivel": "obrigatorio",
+"tipos": [
+"turbina"
+],
+"com_tipos": [
+"kit_turbo",
+"coletor_turbo"
+],
+"condicoes": [
+{
+"campo": "flange",
+"op": "!=campo",
+"valor": "kit_turbo.flange"
+}
+],
+"texto": "A flange da turbina tem que ser igual à do coletor (T3 ou T25).",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.spaturbo.com.br/kit-turbo-para-chevette-pulsativo-turbina-para-cima---sem-turbina/p",
+"confianca": "alta"
+},
+{
+"id": "chv-turbo-doc",
+"nivel": "obrigatorio",
+"tipos": [
+"kit_turbo",
+"flange_cambio",
+"motor_troca",
+"cabecote_troca"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Motor trocado ou potência acima de 10%: autorização, inspeção e documento novo.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.detran.sp.gov.br/detransp/pb/regulacao/normas/resolu%C3%A7%C3%A3o-contran-n%C2%BA-916-de-28-de-mar%C3%A7o-de-2022?id=ver_norma&sys_kb_id=b45cde3d3ba8b65018446137f4e45a73",
+"confianca": "media"
+},
+{
+"id": "chv-turbo-carb",
+"nivel": "obrigatorio",
+"tipos": [
+"kit_turbo"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Carburador com turbo precisa de pressurização, dosador e bomba. Ou vá de injeção.",
+"exige_tipos": [
+"pressurizacao"
+],
+"conflita_tipos": [
+"carburador_duplo"
+],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "chv-injecao",
+"nivel": "obrigatorio",
+"tipos": [
+"injecao_programavel"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Precisa de coletor com bicos, roda fônica, bomba elétrica e acerto.",
+"exige_tipos": [
+"coletor_admissao_injecao",
+"roda_fonica"
+],
+"conflita_tipos": [
+"carburador_duplo",
+"coletor_admissao"
+],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "chv-monza-lado",
+"nivel": "obrigatorio",
+"tipos": [
+"cabecote_troca"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Cabeçote de Monza troca os lados: escape na esquerda. Os coletores do Chevette não servem.",
+"exige_tipos": [],
+"conflita_tipos": [
+"coletor_dimensionado",
+"coletor_turbo",
+"kit_turbo",
+"coletor_admissao",
+"carburador_duplo"
+],
+"fonte": "https://brdm.com.br/guia-automotivo/motor-chevette-cabecote-monza-opalinha/",
+"confianca": "media"
+},
+{
+"id": "chv-swap-coletor",
+"nivel": "obrigatorio",
+"tipos": [
+"flange_cambio",
+"motor_troca"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "motor3d",
+"op": "!=",
+"valor": "ohc"
+}
+],
+"texto": "Outro motor pede coletor, escape, suportes e radiador próprios.",
+"exige_tipos": [
+"radiador"
+],
+"conflita_tipos": [
+"coletor_dimensionado",
+"kit_turbo",
+"coletor_turbo"
+],
+"fonte": "https://www.adapbrasil.com.br/flanges-e-adaptadores/flanges-motor-ap/flange-motor-ap-x-cambio-chevette",
+"confianca": "media"
+},
+{
+"id": "chv-concha-cinto",
+"nivel": "obrigatorio",
+"tipos": [
+"cinto_competicao"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Cinto de 4 pontos pede banco concha e fixação na estrutura.",
+"exige_tipos": [
+"banco_concha"
+],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media",
+"some": true
+},
+{
+"id": "chv-gaiola-prova",
+"nivel": "obrigatorio",
+"tipos": [
+"gaiola"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "No Brasileiro de Drift: 6 fixações, padrão Anexo J, banco FIA ou SFI, cinto e extintor válidos.",
+"exige_tipos": [
+"banco_concha",
+"cinto_competicao",
+"extintor"
+],
+"conflita_tipos": [],
+"fonte": "https://cba.org.br/upload/downloads//749/brasileiro-de-drift-ultimate-regulamento-tecnico-2024-.pdf",
+"confianca": "media"
+},
+{
+"id": "chv-gaiola-rua",
+"nivel": "aviso",
+"tipos": [
+"gaiola"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Na rua, tubo perto da cabeça sem capacete machuca. Consulte o Detran antes.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "baixa"
+},
+{
+"id": "chv-widebody",
+"nivel": "aviso",
+"tipos": [
+"alargador"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Precisa cortar para-lama. Pergunte ao Detran como regularizar a largura.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "baixa"
+},
+{
+"id": "chv-alarg-roda",
+"nivel": "recomendado",
+"tipos": [
+"alargador"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Alargador sem roda mais larga ou para fora fica vazio.",
+"exige_tipos": [
+"roda"
+],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media",
+"some": true
+},
+{
+"id": "chv-espacador",
+"nivel": "obrigatorio",
+"tipos": [
+"espacador"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Confira a rosca que sobra: precisa de prisioneiro mais longo ou espaçador com parafuso próprio.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "chv-torre-altura",
+"nivel": "aviso",
+"tipos": [
+"barra_torre"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Meça a folga entre a barra, o filtro de ar e o capô.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "chv-carona-cinto",
+"nivel": "recomendado",
+"tipos": [
+"banco_carona"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "O carona também precisa do próprio cinto.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "chv-ap-flange",
+"nivel": "obrigatorio",
+"tipos": [
+"motor_troca"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "motor3d",
+"op": "==",
+"valor": "ap"
+}
+],
+"texto": "O motor AP precisa da flange para casar com o câmbio do Chevette, e de suportes.",
+"exige_tipos": [
+"flange_cambio",
+"suporte_motor"
+],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media",
+"some": true
+},
+{
+"id": "chv-ap-turbo",
+"nivel": "obrigatorio",
+"tipos": [
+"coletor_turbo_ap"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Este coletor é do motor AP e pede turbina de flange T3.",
+"exige_tipos": [
+"motor_troca",
+"turbina"
+],
+"conflita_tipos": [
+"kit_turbo",
+"coletor_turbo",
+"coletor_dimensionado"
+],
+"fonte": null,
+"confianca": "media",
+"some": true
+}
+]

@@ -1,0 +1,1698 @@
+[
+ {
+  "id": "fus-roda-fuchs-raw",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Jogo estilo Fuchs prata, duas talas",
+  "descricao": "5x205, aro 15, trás mais larga",
+  "loja": "Mercado Livre",
+  "preco": 4189.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/rodas-para-fusca",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 15,
+   "tala": 6,
+   "et": null,
+   "furacao": "5x205",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "fuchs",
+   "cor3d": "#c4c6c8"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "No 3D as quatro têm a mesma tala. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-roda-fuchs-rc",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Raw Classics estilo Fuchs aro 15x6,5",
+  "descricao": "5x205, ET 14",
+  "loja": "Magazine Luiza",
+  "preco": 4529.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://m.magazineluiza.com.br/busca/roda+porsche/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 15,
+   "tala": 6.5,
+   "et": 14,
+   "furacao": "5x205",
+   "borda_externa_a_mais_mm": 35.0,
+   "m3d": "fuchs",
+   "cor3d": "#8d9194"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "A página mostra valores confusos: confirme antes. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-roda-brm",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Estilo BRM preta diamantada, tala 5,5",
+  "descricao": "5x205, aro 15, liga leve",
+  "loja": "CRM Peças",
+  "preco": 3559.6,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.crmpecas.com.br/fusca/roda-fusca-kombi-5-furos-tala-5-5-preta-diamantada-rlw5-brm",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 15,
+   "tala": 5.5,
+   "et": null,
+   "furacao": "5x205",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "r8",
+   "cor3d": "#17181a"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço de 4 rodas, calculado: cada uma 889,90. O desenho no 3D é aproximado.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-roda-graf",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Diamantada grafite aro 15, tala 5,5",
+  "descricao": "5x205, ET 20",
+  "loja": "CRM Peças",
+  "preco": 3591.6,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.crmpecas.com.br/fusca/roda-fusca-5-furos-kombi-82-diamantada-grafite-aro-15-unitaria",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 15,
+   "tala": 5.5,
+   "et": 20,
+   "furacao": "5x205",
+   "borda_externa_a_mais_mm": 16.4,
+   "m3d": "r5",
+   "cor3d": "#4a4d52"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço de 4 rodas, calculado: cada uma 897,90. O desenho no 3D é aproximado.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-roda-aco-10",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Aço 10 janelas, tala 5",
+  "descricao": "5x205, aro 15",
+  "loja": "CRM Peças",
+  "preco": 2599.6,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.crmpecas.com.br/karmann-ghia-tc/roda-fusca-karmann-5-furos-10-janelas-cod139-tala-5-unitaria",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 15,
+   "tala": 5,
+   "et": null,
+   "furacao": "5x205",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "aco",
+   "cor3d": "#c9cbcc"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço de 4 rodas, calculado: cada uma 649,90.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-roda-145-14",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Aço fechada aro 14, tala 6",
+  "descricao": "5x205, cód. 145",
+  "loja": "CRM Peças",
+  "preco": 3559.6,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.crmpecas.com.br/rodas-e-calotas/rodas/roda-kombi-fusca-5-furos-furacao-5x205-tala-6-aro-14-cod-145",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "aro": 14,
+   "tala": 6,
+   "et": null,
+   "furacao": "5x205",
+   "borda_externa_a_mais_mm": null
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço de 4 rodas, calculado: cada uma 889,90.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-roda-castelinho",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Castelinho aro 15x6",
+  "descricao": "5x205, Fusca e Kombi",
+  "loja": "Magazine Luiza",
+  "preco": null,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://m.magazineluiza.com.br/busca/roda+fusca+aro+15/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "aro": 15,
+   "tala": 6,
+   "et": null,
+   "furacao": "5x205",
+   "borda_externa_a_mais_mm": null
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "O preço não apareceu na busca.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-kit-baixo",
+  "categoria": "suspensao",
+  "tipo": "mola_esportiva",
+  "nome": "Catraca na frente e facão regulável atrás",
+  "descricao": "Kit catraca e facão Old'72, par",
+  "loja": "Old'72",
+  "preco": 787.15,
+  "unidade_preco": "só o par de facões",
+  "url": "https://www.old72.com.br/facao-reto",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "rebaixa_3d_mm": {
+    "dianteira": 60,
+    "traseira": 50
+   }
+  },
+  "troca_junto": [
+   "Alinhamento e cambagem",
+   "Batentes e amortecedores no curso certo",
+   "Kit catraca da mesma loja"
+  ],
+  "observacoes": "O preço é só dos facões: R$ 750 no boleto. O do kit catraca não apareceu na busca.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-manga-imohr",
+  "categoria": "suspensao",
+  "tipo": "mola_esportiva",
+  "nome": "Mangas deslocadas 6 cm, pivô e disco",
+  "descricao": "Imohr, com porcas de cambagem",
+  "loja": "Fuscas BR",
+  "preco": 1253.0,
+  "unidade_preco": "par",
+  "url": "https://fuscasbr.com.br/p-5464236-MANGAS-DE-EIXO-VW-FUSCA-DESLOCADAS-6-CM-PIVO-E-DISCO-C_-PORCAS-EXCENTRICAS-IMOHR-",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "rebaixa_3d_mm": {
+    "dianteira": 60,
+    "traseira": 0
+   }
+  },
+  "troca_junto": [
+   "Alinhamento e cambagem",
+   "Batentes e amortecedores no curso certo",
+   "Facão regulável para baixar atrás"
+  ],
+  "observacoes": "Só baixa a frente. Serve no sistema de pivô com disco.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-manga-empi",
+  "categoria": "suspensao",
+  "tipo": "mola_esportiva",
+  "nome": "Mangas deslocadas Empi",
+  "descricao": "Pivô e disco, 22-2951-0",
+  "loja": "Fuscas BR",
+  "preco": 1190.0,
+  "unidade_preco": "par",
+  "url": "https://www.fuscasbr.com.br/p-5464006-MANGAS-DE-EIXO-EMPI-FUSCA-PIVO-E-DISCO-22-2951-0",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "rebaixa_3d_mm": {
+    "dianteira": 60,
+    "traseira": 0
+   }
+  },
+  "troca_junto": [
+   "Alinhamento e cambagem",
+   "Batentes e amortecedores no curso certo",
+   "Facão regulável para baixar atrás"
+  ],
+  "observacoes": "Só baixa a frente.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-facao-air",
+  "categoria": "suspensao",
+  "tipo": "mola_esportiva",
+  "nome": "Facão regulável Air Volks",
+  "descricao": "Modelo original, regula a traseira",
+  "loja": "Air Volks Garage",
+  "preco": 1000.0,
+  "unidade_preco": "par",
+  "url": "https://www.airvolksgarage.com.br/facao-regulavel-modelo-original",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "rebaixa_3d_mm": {
+    "dianteira": 0,
+    "traseira": 50
+   }
+  },
+  "troca_junto": [
+   "Alinhamento e cambagem",
+   "Batentes e amortecedores no curso certo"
+  ],
+  "observacoes": "No Pix apareceu por 950.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-facao-empi",
+  "categoria": "suspensao",
+  "tipo": "mola_esportiva",
+  "nome": "Facão regulável Empi",
+  "descricao": "17-2669-0",
+  "loja": "CRM Peças",
+  "preco": 1669.0,
+  "unidade_preco": "par",
+  "url": "https://www.crmpecas.com.br/fusca/outros/facao-regulavel-fusca-empi-17-2669-0",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "rebaixa_3d_mm": {
+    "dianteira": 0,
+    "traseira": 50
+   }
+  },
+  "troca_junto": [
+   "Alinhamento e cambagem",
+   "Batentes e amortecedores no curso certo"
+  ],
+  "observacoes": "À vista apareceu por 1.535,48.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-estab",
+  "categoria": "suspensao",
+  "tipo": "barra_estabilizadora",
+  "nome": "Barra estabilizadora traseira",
+  "descricao": "Feita na medida do eixo",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-emb-luk",
+  "categoria": "transmissao",
+  "tipo": "embreagem",
+  "nome": "Kit de embreagem LUK",
+  "descricao": "Fusca 1970 a 1996",
+  "loja": "Magazine Luiza",
+  "preco": 435.65,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/motor+fusca",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Para motor anterior a 1970, confirme o diâmetro do volante. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-emb-cer",
+  "categoria": "transmissao",
+  "tipo": "embreagem",
+  "nome": "Embreagem cerâmica",
+  "descricao": "Disco cerâmico e platô mais forte",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Para motor com turbo.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-manopla",
+  "categoria": "transmissao",
+  "tipo": "manopla",
+  "nome": "Bola de câmbio de alumínio",
+  "descricao": "Rosca adaptada na alavanca",
+  "loja": "Loja de acessórios",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-disco-diant",
+  "categoria": "freios",
+  "tipo": "kit_freio_dianteiro",
+  "nome": "Kit de freio com disco dianteiro",
+  "descricao": "Fusca 1300 e 1600 após 1983",
+  "loja": "Magazine Luiza",
+  "preco": 934.5,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/pinca+fusca/",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Mangas de eixo para disco",
+   "Cilindro mestre certo",
+   "Sangrar o freio"
+  ],
+  "observacoes": "No Pix apareceu por 803,67. É para Fusca de 4 furos: no de 5 furos pede adaptação de cubo. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-freio-tras",
+  "categoria": "freios",
+  "tipo": "kit_freio_traseiro",
+  "nome": "Adaptação de disco atrás",
+  "descricao": "Suporte, discos e pinças adaptados",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Regular o freio de mão",
+   "Sangrar o freio"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-filtro-9076",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Filtro redondo cromado Empi",
+  "descricao": "00-9076-0, no lugar do banho de óleo",
+  "loja": "CRM Peças",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.crmpecas.com.br/fusca/outros/filtro-ar-cromado-redondo-papel-empi-fusca-00-9076-0",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "O preço não apareceu na busca.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-filtro-9121",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Filtro de ar Empi 9121",
+  "descricao": "Solex 30, lavável",
+  "loja": "CRM Peças",
+  "preco": 229.9,
+  "unidade_preco": "unidade",
+  "url": "https://www.crmpecas.com.br/fusca/acessorios-externos/filtro-de-ar-fusca-kombi-brasilia-karmann-ghia-empi-9121",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-solex-32",
+  "categoria": "motor_aspirado",
+  "tipo": "carburador_duplo",
+  "nome": "Dupla carburação Solex 32",
+  "descricao": "Um carburador recondicionado em cada lado",
+  "loja": "Mercado Livre",
+  "preco": 299.9,
+  "unidade_preco": "um carburador, confirmar",
+  "url": "https://lista.mercadolivre.com.br/carburador-fusca-1300-recondicionado",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Coletores dos dois lados",
+   "Hastes de acionamento",
+   "Filtros"
+  ],
+  "observacoes": "O preço é do carburador, não do conjunto. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-weber-40",
+  "categoria": "motor_aspirado",
+  "tipo": "carburador_duplo",
+  "nome": "Duas Weber 40 IDF, kit completo",
+  "descricao": "Com coletores, filtros e hastes",
+  "loja": "Mecatechnic (Europa)",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.mecatechnic.com/pt-PT/p/kit-completo-de-2-carburadores-de-corpo-duplo-weber-40-idf-para-volkswagen_VC73220",
+  "url_tipo": "produto",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Acerto dos giclês"
+  ],
+  "observacoes": "Cerca de 1.260 euros lá fora, sem frete e imposto. É para cabeçote de 1500 e 1600.",
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-dim-41",
+  "categoria": "motor_aspirado",
+  "tipo": "coletor_dimensionado",
+  "nome": "Escape 4x1 dimensionado",
+  "descricao": "Sem abafador",
+  "loja": "Magazine Luiza",
+  "preco": 343.49,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/dimensionado+fusca/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Juntas novas"
+  ],
+  "observacoes": "No Pix apareceu por 306,74. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-dim-41-cr",
+  "categoria": "motor_aspirado",
+  "tipo": "coletor_dimensionado",
+  "nome": "Escape 4x1 com ponteira cromada",
+  "descricao": "S51",
+  "loja": "Magazine Luiza",
+  "preco": 374.99,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/dimensionado+fusca/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Juntas novas"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-dim-41-empi",
+  "categoria": "motor_aspirado",
+  "tipo": "coletor_dimensionado",
+  "nome": "Escape Empi GT 4x1 inox",
+  "descricao": "00-3761-0",
+  "loja": "CRM Peças",
+  "preco": 3689.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.crmpecas.com.br/fusca/escapamentos-ponteiras-bengalas-e-coletores/escapamento-fusca-inox-empi-gt-4x1-00-3761-0",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Bengalas, vendidas à parte",
+   "Juntas novas"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "fus-comando-esp",
+  "categoria": "motor_aspirado",
+  "tipo": "comando",
+  "nome": "Comando esportivo",
+  "descricao": "Reperfilado em retífica",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Abrir o motor",
+   "Acerto do carburador"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-radiador-oleo",
+  "categoria": "arrefecimento",
+  "tipo": "radiador_oleo",
+  "nome": "Radiador de óleo universal 10 linhas",
+  "descricao": "Conexões AN10, montado atrás da grade",
+  "loja": "Mercado Livre",
+  "preco": 548.9,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/radiador-de-oleo-universal",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "linhas": 10
+  },
+  "troca_junto": [
+   "Mangueiras AN10",
+   "Adaptador no filtro de óleo"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-polia",
+  "categoria": "motor_aspirado",
+  "tipo": "polia",
+  "nome": "Polia de alumínio com correia Poly-V",
+  "descricao": "Com esticador",
+  "loja": "Mercado Livre",
+  "preco": 899.0,
+  "unidade_preco": "kit",
+  "url": "https://lista.mercadolivre.com.br/kit-polias-fusca",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-col-t2",
+  "categoria": "turbo",
+  "tipo": "coletor_turbo",
+  "nome": "Coletor turbo central, T2",
+  "descricao": "Aranha completa",
+  "loja": "Mercado Livre",
+  "preco": 1516.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/coletor-turbo-fusca-1600-inox",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T2"
+  },
+  "troca_junto": [
+   "Turbina T2",
+   "Downpipe sob medida",
+   "Linha de óleo"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-col-t3",
+  "categoria": "turbo",
+  "tipo": "coletor_turbo",
+  "nome": "Coletor turbo para turbina T3",
+  "descricao": "Fusca a ar",
+  "loja": "Mercado Livre",
+  "preco": 1999.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/coletor-turbo-fusca-1600-inox",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T3"
+  },
+  "troca_junto": [
+   "Turbina T3",
+   "Downpipe sob medida",
+   "Linha de óleo"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-downpipe",
+  "categoria": "turbo",
+  "tipo": "downpipe",
+  "nome": "Saída da turbina",
+  "descricao": "Cano curto da turbina até a ponta",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-caixa-press",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Caixa pressurizada do carburador",
+  "descricao": "E cano da turbina até ela",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-esc-42",
+  "categoria": "escape",
+  "tipo": "escape_completo",
+  "nome": "Escape 4x2 Capetinha",
+  "descricao": "1300, 1500 e 1600, de 1967 a 1986",
+  "loja": "Magazine Luiza",
+  "preco": 275.6,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/escape+fusca+4x2",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Juntas novas"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-esc-42-ab",
+  "categoria": "escape",
+  "tipo": "escape_completo",
+  "nome": "Escape 4x2 Capetinha com abafador",
+  "descricao": "S36",
+  "loja": "Magazine Luiza",
+  "preco": 409.49,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/escape+fusca+4x2",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Juntas novas"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-rack-longlife",
+  "categoria": "exterior",
+  "tipo": "escada",
+  "nome": "Rack de teto Long Life Cargo",
+  "descricao": "Aço, 1,20 m, preso na calha",
+  "loja": "Magazine Luiza",
+  "preco": 298.89,
+  "unidade_preco": "par de barras",
+  "url": "https://www.magazineluiza.com.br/busca/rack+teto+fusca",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "No Pix apareceu por 274,26. No 3D ele aparece com o bagageiro de madeira. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-rack-resistent",
+  "categoria": "exterior",
+  "tipo": "escada",
+  "nome": "Rack de teto Resistent",
+  "descricao": "Fusca e Itamar, LW008",
+  "loja": "Magazine Luiza",
+  "preco": 334.9,
+  "unidade_preco": "par de barras",
+  "url": "https://www.magazineluiza.com.br/busca/rack+teto+fusca",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "No Pix apareceu por 284,91. No 3D ele aparece com o bagageiro de madeira. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-rack-roca",
+  "categoria": "exterior",
+  "tipo": "escada",
+  "nome": "Rack de teto Roca",
+  "descricao": "Cód. 170",
+  "loja": "Magazine Luiza",
+  "preco": 334.9,
+  "unidade_preco": "par de barras",
+  "url": "https://www.magazineluiza.com.br/busca/rack+teto+fusca",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "No Pix apareceu por 318,16. No 3D ele aparece com o bagageiro de madeira. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-ragtop",
+  "categoria": "exterior",
+  "tipo": "teto_solar",
+  "nome": "Teto de lona Ragtop",
+  "descricao": "Kit para Fusca",
+  "loja": "Mercado Livre",
+  "preco": 950.0,
+  "unidade_preco": "kit",
+  "url": "https://lista.mercadolivre.com.br/ragtop",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Cortar o teto",
+   "Mão de obra de funilaria"
+  ],
+  "observacoes": "Há kits até 3.690. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-estribo-empi",
+  "categoria": "exterior",
+  "tipo": "estribo",
+  "nome": "Estribo de alumínio Empi",
+  "descricao": "Todos os anos",
+  "loja": "Magazine Luiza",
+  "preco": 1290.0,
+  "unidade_preco": "par, confirmar",
+  "url": "https://www.magazineluiza.com.br/busca/fusca+1970",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "O anúncio estava junto com outro produto: confirme o que vem. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-sem-pc",
+  "categoria": "exterior",
+  "tipo": "parachoque_fora",
+  "nome": "Tirar os para-choques",
+  "descricao": "Só o visual de rua antiga",
+  "loja": "Você mesmo",
+  "preco": 0.0,
+  "unidade_preco": "sem custo",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Na rua não pode: para-choque é obrigatório.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-pestana",
+  "categoria": "exterior",
+  "tipo": "pestana",
+  "nome": "Pestana de farol",
+  "descricao": "Par de abas cromadas",
+  "loja": "Loja de acessórios de Fusca",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Acessório comum. Não achamos anúncio com preço.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-milha",
+  "categoria": "luzes",
+  "tipo": "milha",
+  "nome": "Kit de farol de milha",
+  "descricao": "Fusca, Brasília e Kombi",
+  "loja": "Magazine Luiza",
+  "preco": 174.9,
+  "unidade_preco": "par",
+  "url": "https://www.magazineluiza.com.br/busca/traseiro+fusca",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Relé e chicote"
+  ],
+  "observacoes": "No Pix apareceu por 157,41. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-lant-fume",
+  "categoria": "luzes",
+  "tipo": "lanterna_traseira",
+  "nome": "Lanternas pintadas de fumê",
+  "descricao": "Verniz fumê nas originais",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "cor": "fume"
+  },
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-farol-negro",
+  "categoria": "luzes",
+  "tipo": "mascara_negra",
+  "nome": "Faróis com fundo preto",
+  "descricao": "Fundo pintado de preto",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Regular os faróis"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-volante-mustang",
+  "categoria": "interior",
+  "tipo": "volante",
+  "nome": "Volante esportivo Mustang com cubo",
+  "descricao": "Fusca 1977",
+  "loja": "Magazine Luiza",
+  "preco": 150.0,
+  "unidade_preco": "kit com cubo",
+  "url": "https://www.magazineluiza.com.br/busca/fusca+dourado",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Conferir o cubo"
+  ],
+  "observacoes": "No Pix apareceu por 149,99. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-volante-rallye",
+  "categoria": "interior",
+  "tipo": "volante",
+  "nome": "Volante Rallye prata com cubo",
+  "descricao": "Linha VW",
+  "loja": "Magazine Luiza",
+  "preco": 189.9,
+  "unidade_preco": "kit com cubo",
+  "url": "https://www.magazineluiza.com.br/busca/acessorios+do+fusca/",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Conferir o cubo"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-alternador",
+  "categoria": "motor_aspirado",
+  "tipo": "alternador",
+  "nome": "Alternador 12 V, 55 A",
+  "descricao": "Fusca, Brasília e Kombi",
+  "loja": "Magazine Luiza",
+  "preco": 522.35,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/motor+fusca",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Carro com sistema de 6 V precisa trocar toda a parte elétrica. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-turbina",
+  "categoria": "turbo",
+  "tipo": "turbina",
+  "nome": "Turbina Master Power R4449-1",
+  "descricao": "Flange T3",
+  "loja": "RS Performance",
+  "preco": 2864.61,
+  "unidade_preco": "unidade",
+  "url": "https://www.rsperformance.com.br/MLB-1594064815-turbina-turbo-master-power-r4449-1-carcaca-quente-48-fria-42-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T3"
+  },
+  "troca_junto": [
+   "Coletor turbo T3",
+   "Linha de óleo e retorno",
+   "Downpipe"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false,
+  "ofertas": [
+   {
+    "loja": "Mercado Livre",
+    "nome": "R4449 .42/.48",
+    "preco": 2349.0,
+    "url": "https://lista.mercadolivre.com.br/turbina-master-power-4449",
+    "url_tipo": "lista"
+   }
+  ]
+ },
+ {
+  "id": "fus-wastegate",
+  "categoria": "turbo",
+  "tipo": "valvulas_turbo",
+  "nome": "Wastegate Beep Turbo básica",
+  "descricao": "Limita a pressão do turbo",
+  "loja": "Mercado Livre",
+  "preco": 295.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/valvula-wastegate-beep-turbo",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Coletor com a mesma flange",
+   "Manômetro de pressão"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Regis Racing",
+    "nome": "Super Flow",
+    "preco": 1195.0,
+    "url": "https://www.regisracing.com.br/valvula-de-alivio-super-flow",
+    "url_tipo": "produto"
+   }
+  ]
+ },
+ {
+  "id": "fus-wg-alivio",
+  "categoria": "turbo",
+  "tipo": "valvulas_turbo",
+  "nome": "Kit válvula de prioridade e alívio Beep Turbo",
+  "descricao": "Espirro e wastegate padrão Larus",
+  "loja": "Full Turbos",
+  "preco": 465.0,
+  "unidade_preco": "kit (2 válvulas)",
+  "url": "https://www.fullturbos.com.br/MLB-1756644164-valvula-prioridade-espirro-alivio-wastegate-beep-turbo-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-cinto",
+  "categoria": "interior_seguranca",
+  "tipo": "cinto_competicao",
+  "nome": "Cinto de 4 pontos",
+  "descricao": "Quatro fixações, soltura única",
+  "loja": "Piramid Parts",
+  "preco": 153.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.piramidparts.com.br/produto-categorias/carros/chevette/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "pontos": 4,
+   "homologado": null
+  },
+  "troca_junto": [
+   "Barra ou pontos de fixação",
+   "Banco concha"
+  ],
+  "observacoes": "Na rua, manter o cinto original de 3 pontos. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Mercado Livre",
+    "nome": "4 pontos estático",
+    "preco": 189.96,
+    "url": "https://lista.mercadolivre.com.br/bancos-concha-com-cinto",
+    "url_tipo": "lista"
+   }
+  ]
+ },
+ {
+  "id": "fus-extintor",
+  "categoria": "interior_seguranca",
+  "tipo": "extintor",
+  "nome": "Suporte de alumínio para extintor",
+  "descricao": "Para extintor de 4 a 6 kg",
+  "loja": "Aerotex",
+  "preco": 142.0,
+  "unidade_preco": "suporte, sem extintor",
+  "url": "https://www.aerotexextintores.com.br/7-suportes-para-extintores/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Extintor carregado e válido",
+   "Parafusar na estrutura, ao alcance do piloto"
+  ],
+  "observacoes": "Suporte de uso geral, não de corrida. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-relogios",
+  "categoria": "interior",
+  "tipo": "relogios",
+  "nome": "Trio de relógios 52 mm",
+  "descricao": "Óleo, água e voltímetro",
+  "loja": "Magazine Luiza",
+  "preco": 144.73,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/manometro+kit",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Sensores de óleo e água",
+   "Chicote"
+  ],
+  "observacoes": "Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-relogio-turbo",
+  "categoria": "turbo",
+  "tipo": "relogio_turbo",
+  "nome": "Manômetro de turbo 1 kg com instalação",
+  "descricao": "52 mm, na coluna",
+  "loja": "Magazine Luiza",
+  "preco": 208.05,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/manometro+kit",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Mangueira até o coletor"
+  ],
+  "observacoes": "Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-letras",
+  "categoria": "rodas",
+  "tipo": "letra_pneu",
+  "nome": "Letras brancas para pneu",
+  "descricao": "Borracha colada, kit para 4 pneus",
+  "loja": "Mercado Livre",
+  "preco": 249.0,
+  "unidade_preco": "kit para 4 pneus",
+  "url": "https://lista.mercadolivre.com.br/adesivo-pneu-letra-branca",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Limpar e lixar a lateral antes de colar"
+  ],
+  "observacoes": "No 3D o texto é genérico. Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-concha",
+  "categoria": "interior_seguranca",
+  "tipo": "banco_concha",
+  "nome": "Banco concha com trilho sob medida",
+  "descricao": "Banco universal; o trilho do Fusca é feito à parte",
+  "loja": "Mercado Livre",
+  "preco": 2719.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
+  "url_tipo": "lista",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "homologado": null
+  },
+  "troca_junto": [
+   "Cinto de 4 pontos ou mais",
+   "Fixação reforçada no assoalho"
+  ],
+  "observacoes": "Para campeonato, pedir etiqueta FIA ou SFI válida. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Bancos Pocar",
+    "nome": "Conchas no trilho original",
+    "preco": 6499.0,
+    "url": "https://www.bancospocar.com.br/MLB-3629081789-bancos-concha-p-chevette-tecido-para-revestimento-_JM",
+    "url_tipo": "produto"
+   }
+  ]
+ },
+ {
+  "id": "fus-concha-carona",
+  "categoria": "interior",
+  "tipo": "banco_carona",
+  "nome": "Segundo banco concha, carona",
+  "descricao": "Mesmo banco, trilho feito à parte",
+  "loja": "Mercado Livre",
+  "preco": 2719.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
+  "url_tipo": "lista",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Trilho do lado direito",
+   "Cinto"
+  ],
+  "observacoes": "Mesmo anúncio do banco do motorista.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-tinta-pinca",
+  "categoria": "freios",
+  "tipo": "pintura_pinca",
+  "nome": "Spray pinça vermelho Colorgin 300 ml",
+  "descricao": "Spray para pintar pinças e tambores",
+  "loja": "Mercado Livre",
+  "preco": 58.3,
+  "unidade_preco": "lata",
+  "url": "https://lista.mercadolivre.com.br/tinta-spray-pintura-de-pinca-de-freio-e-tambor",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "cor": "vermelho"
+  },
+  "troca_junto": [
+   "Limpeza e mascaramento do disco e mangueiras"
+  ],
+  "observacoes": "Várias listas parecidas; não foi possível ligar o preço a um anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-capa-pinca",
+  "categoria": "freios",
+  "tipo": "capa_pinca",
+  "nome": "Capa de pinça vermelha",
+  "descricao": "ABS, só estética, aro 14 ou maior",
+  "loja": "Connect Parts",
+  "preco": 38.16,
+  "unidade_preco": "par, no Pix; cheio 49,90",
+  "url": "https://www.connectparts.com.br/capa-pinca-de-freio-brembo-tuning-vermelha-universal-abs-par-124305/p",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "ABS",
+   "cor": "vermelho"
+  },
+  "troca_junto": [
+   "Cola de alta temperatura"
+  ],
+  "observacoes": "Não muda a frenagem. Conferir folga com a roda.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-hallmeter",
+  "categoria": "turbo",
+  "tipo": "medidor_mistura",
+  "nome": "FuelTech WB-O2 Nano com chicote 2 m",
+  "descricao": "Leitor de mistura, sem sonda",
+  "loja": "Mercado Livre",
+  "preco": 834.1,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/fueltech-wideband-nano",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Sonda Bosch (kit completo por cerca de 1.489)"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-tubo-90",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Tubo de alumínio curva 90 graus",
+  "descricao": "2 polegadas, 500 mm",
+  "loja": "Full Turbos",
+  "preco": 138.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.fullturbos.com.br/MLB-1762147815-tubo-em-aluminio-curva-90-2pol-x-500mm-metal-horse-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 2,
+   "material": "alumínio 6063 T6"
+  },
+  "troca_junto": [
+   "Mangotes e abraçadeiras"
+  ],
+  "observacoes": "Quantidade depende do projeto.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-mangote-25",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Mangote de silicone 2,5 polegadas SPA",
+  "descricao": "Preto e azul",
+  "loja": "Full Turbos",
+  "preco": 72.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.fullturbos.com.br/MLB-1127467366-mangote-pressurizaco-silicone-25-pretoazul-spa-turbo-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 2.5,
+   "material": "silicone"
+  },
+  "troca_junto": [
+   "Abraçadeiras"
+  ],
+  "observacoes": "Combina com o intercooler de 63 mm do catálogo.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-mangote-3",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Mangote de silicone 3 polegadas",
+  "descricao": "Preto, 10 cm",
+  "loja": "M3 Performance",
+  "preco": 69.9,
+  "unidade_preco": "unidade",
+  "url": "https://www.m3performance.com.br/MLB-2223305156-mangote-em-silicone-preto-3-polegadas-x-10cm-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 3,
+   "comprimento_mm": 100,
+   "material": "silicone"
+  },
+  "troca_junto": [
+   "Abraçadeiras"
+  ],
+  "observacoes": "Serve também para intake de 76 mm.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-pintura",
+  "categoria": "pintura_envelopamento",
+  "tipo": "pintura",
+  "nome": "Pintura com mudança de cor",
+  "descricao": "Inclui vãos, batentes e porta-malas",
+  "loja": "Guia Autocidade",
+  "preco": null,
+  "unidade_preco": "serviço, faixa",
+  "url": "https://autocidade.com/guia/quanto-custa-pintar-o-carro",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    5000,
+    15000
+   ]
+  },
+  "troca_junto": [
+   "Atualizar a cor no documento (Detran)"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-envelopamento",
+  "categoria": "pintura_envelopamento",
+  "tipo": "envelopamento",
+  "nome": "Envelopamento completo",
+  "descricao": "Vinil fosco ou brilho. Preço de guia para hatch",
+  "loja": "Guia TorqueBrief",
+  "preco": null,
+  "unidade_preco": "serviço, faixa",
+  "url": "https://torquebrief.com/2026/03/20/quanto-custa-envelopar-um-carro/",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    2500,
+    7000
+   ],
+   "faixa_fosco_ou_brilho": [
+    2500,
+    4000
+   ],
+   "faixa_cromado_camaleao": [
+    4500,
+    7500
+   ]
+  },
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-pelicula",
+  "categoria": "exterior",
+  "tipo": "pelicula_vidro",
+  "nome": "Película de vidro básica",
+  "descricao": "Serviço, faixa de guia de preço",
+  "loja": "Guia Envelopamento Decorativo",
+  "preco": null,
+  "unidade_preco": "serviço, carro completo, faixa",
+  "url": "https://envelopamentodecorativo.com.br/insulfilm-automotivo/",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    450,
+    750
+   ],
+   "faixa_nanoceramica": [
+    1400,
+    2800
+   ],
+   "transparencia_minima_pct": {
+    "para_brisa_e_dianteiros": 70,
+    "demais": 28
+   }
+  },
+  "troca_junto": [],
+  "observacoes": "Serviço, preço de guia. Transparência mínima citada em várias fontes: 70% no para-brisa e vidros dianteiros, 28% nos demais.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "fus-pn-wanli",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Wanli SP026 195/65 R15",
+  "descricao": "195/65 R15, diâmetro -3,2% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1025.52,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 256,38)",
+  "url": "https://www.magazineluiza.com.br/busca/19565r15",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "195/65 R15",
+   "aro": 15,
+   "diferenca_diametro_pct": -3.2,
+   "preco_unitario": 256.38
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Mais largo que o original: confira a folga no para-lama. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-pn-lanv",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Lanvigator Confort II 195/65 R15",
+  "descricao": "195/65 R15, diâmetro -3,2% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1064.48,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 266,12)",
+  "url": "https://www.magazineluiza.com.br/busca/19565r15",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "195/65 R15",
+   "aro": 15,
+   "diferenca_diametro_pct": -3.2,
+   "preco_unitario": 266.12
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Mais largo que o original: confira a folga no para-lama. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "fus-pn-tracmax",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Tracmax X-Privilo TX5 185/65 R15",
+  "descricao": "185/65 R15, diâmetro -5,2% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 951.36,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 237,84)",
+  "url": "https://www.magazineluiza.com.br/busca/18565r15",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "185/65 R15",
+   "aro": 15,
+   "diferenca_diametro_pct": -5.2,
+   "preco_unitario": 237.84
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço no Pix. Mais baixo que o original: o velocímetro marca a mais. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ }
+]

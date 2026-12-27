@@ -1,0 +1,625 @@
+[
+{
+"id": "roda-furacao",
+"nivel": "obrigatorio",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "furacao",
+"op": "!=",
+"valor": "4x100"
+}
+],
+"texto": "Não monta: o Etios usa furação 4x100.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://tirewheelguide.com/sizes/toyota/etios/2013/",
+"confianca": "alta"
+},
+{
+"id": "roda-anel",
+"nivel": "recomendado",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Se o furo central da roda for maior que 54,1 mm, use anel centralizador.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://tirewheelguide.com/sizes/toyota/etios/2013/",
+"confianca": "alta"
+},
+{
+"id": "roda-pneu-novo",
+"nivel": "obrigatorio",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "aro",
+"op": "!=",
+"valor": 15
+}
+],
+"texto": "Aro novo pede 4 pneus novos na medida certa.",
+"exige_tipos": [
+"pneu"
+],
+"conflita_tipos": [],
+"fonte": "https://tirewheelguide.com/sizes/toyota/etios/2013/",
+"confianca": "alta"
+},
+{
+"id": "pneu-diametro",
+"nivel": "obrigatorio",
+"tipos": [
+"pneu"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "diferenca_diametro_pct",
+"op": "abs>",
+"valor": 3
+}
+],
+"texto": "Fora da regra: o diâmetro do pneu muda mais de 3% em relação ao original.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "alta"
+},
+{
+"id": "pneu-carga",
+"nivel": "recomendado",
+"tipos": [
+"pneu"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Confira índice de carga e velocidade: iguais ou maiores que os do manual.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "pneu-aro",
+"nivel": "obrigatorio",
+"tipos": [
+"pneu"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "aro",
+"op": "!=campo",
+"valor": "roda.aro"
+}
+],
+"texto": "Este pneu não serve no aro escolhido.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "roda-para-fora",
+"nivel": "aviso",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "borda_externa_a_mais_mm",
+"op": ">",
+"valor": 10
+}
+],
+"texto": "A roda fica {borda_externa_a_mais_mm} mm mais para fora. Ela não pode passar do para-lama.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "media"
+},
+{
+"id": "roda-para-dentro",
+"nivel": "aviso",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "borda_interna_a_mais_mm",
+"op": ">",
+"valor": 5
+}
+],
+"texto": "A roda entra {borda_interna_a_mais_mm} mm a mais. Confira a folga no amortecedor.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "roda-sem-et",
+"nivel": "aviso",
+"tipos": [
+"roda"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "et",
+"op": "==",
+"valor": null
+}
+],
+"texto": "O anúncio não informa o ET. Peça à loja antes de comprar.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "roda-aro-baixo",
+"nivel": "aviso",
+"tipos": [
+"roda"
+],
+"com_tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"condicoes": [
+{
+"campo": "aro",
+"op": ">=",
+"valor": 16
+}
+],
+"texto": "Carro baixo com aro maior: teste com o volante todo virado e o carro cheio.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "alta"
+},
+{
+"id": "susp-altura-legal",
+"nivel": "obrigatorio",
+"tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "projeto.altura_livre_mm",
+"op": "<",
+"valor": 100
+}
+],
+"texto": "Abaixo de 100 mm do chão, não pode rodar na rua. Só como exposição.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+"confianca": "alta"
+},
+{
+"id": "susp-regularizar",
+"nivel": "obrigatorio",
+"tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Antes de mudar a altura: autorização do Detran. Depois: inspeção (CSV) e altura no documento.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.normasbrasil.com.br/norma/resolucao-916-2022_429751.html",
+"confianca": "media"
+},
+{
+"id": "susp-alinhamento",
+"nivel": "obrigatorio",
+"tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Faça alinhamento depois de mudar a altura.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "susp-batente",
+"nivel": "recomendado",
+"tipos": [
+"mola_esportiva"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Troque batentes e coifas e confira os amortecedores: mola baixa gasta mais.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "susp-excludente",
+"nivel": "obrigatorio",
+"tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Só cabe um tipo: mola, rosca ou ar.",
+"exige_tipos": [],
+"conflita_tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "susp-kit-tem-amortecedor",
+"nivel": "aviso",
+"tipos": [
+"rosca"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "O kit de rosca já traz amortecedor. Não precisa comprar outro.",
+"exige_tipos": [],
+"conflita_tipos": [
+"amortecedor"
+],
+"fonte": "https://macaulay.com.br/produto/suspensao-regulavel-slim-etios-kit-completo/",
+"confianca": "media"
+},
+{
+"id": "susp-frente-baixa",
+"nivel": "recomendado",
+"tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "projeto.diferenca_queda_mm",
+"op": ">=",
+"valor": 25
+}
+],
+"texto": "Com a frente mais baixa, o farol aponta para o chão. Regule o facho.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "lip-altura",
+"nivel": "aviso",
+"tipos": [
+"lip"
+],
+"com_tipos": [
+"mola_esportiva",
+"rosca",
+"suspensao_ar"
+],
+"condicoes": [],
+"texto": "O lip raspa primeiro em lombada e rampa. Meça a altura livre com ele montado.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "farol-led",
+"nivel": "obrigatorio",
+"tipos": [
+"lampada_led"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Visual, não regular para a rua: LED no lugar de lâmpada comum espalha a luz e pode dar multa.",
+"exige_tipos": [],
+"conflita_tipos": [
+"lampada_halogena"
+],
+"fonte": "https://www.portaldotransito.com.br/noticias/fiscalizacao-e-legislacao/farol-de-led-instalado-fora-do-padrao-pode-gerar-multa-e-comprometer-a-seguranca/",
+"confianca": "media"
+},
+{
+"id": "farol-regular",
+"nivel": "recomendado",
+"tipos": [
+"lampada_halogena",
+"mascara_negra"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Regule o facho depois da troca.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "alta"
+},
+{
+"id": "lanterna-fume",
+"nivel": "aviso",
+"tipos": [
+"lanterna_fume"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Lente escura só vale na rua se for homologada. Película ou tinta sobre a lanterna é vedada.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.portaldotransito.com.br/noticias/fiscalizacao-e-legislacao/farol-de-led-instalado-fora-do-padrao-pode-gerar-multa-e-comprometer-a-seguranca/",
+"confianca": "media"
+},
+{
+"id": "vidro-pelicula",
+"nivel": "obrigatorio",
+"tipos": [
+"pelicula_vidro"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Transparência mínima: 70% no para-brisa e vidros da frente, 28% nos outros.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.despachantedok.com.br/blog/noticias/insulfilm-no-carro-o-que-a-lei-permite-nos-vidros-e-o-que-da-multa/",
+"confianca": "media"
+},
+{
+"id": "cor-documento",
+"nivel": "obrigatorio",
+"tipos": [
+"pintura",
+"envelopamento"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "projeto.area_cor_pct",
+"op": ">",
+"valor": 50
+}
+],
+"texto": "Mudou a cor de mais da metade do carro: avise o Detran antes e atualize o documento.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.portaldotransito.com.br/noticias/mobilidade-e-tecnologia/veiculos/o-que-diz-a-lei-sobre-envelopamento-de-carros/",
+"confianca": "alta"
+},
+{
+"id": "visual-detran",
+"nivel": "aviso",
+"tipos": [
+"aerofolio",
+"saia",
+"grade",
+"lip",
+"difusor",
+"scoop"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Se o carro ficar bem diferente do original, o Detran pode pedir inspeção. Consulte o do seu estado.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://homologacao.seveninovacoes.com.br/parecer-detran-gpa-20990-211-2023",
+"confianca": "baixa"
+},
+{
+"id": "escape-silencio",
+"nivel": "obrigatorio",
+"tipos": [
+"abafador",
+"valvula_escape"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Mantenha o silenciador: rodar sem ele, ou com ele ruim, dá multa.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://autopapo.com.br/noticia/escapamento-esportivo-multa/",
+"confianca": "media"
+},
+{
+"id": "ponteira-som",
+"nivel": "aviso",
+"tipos": [
+"ponteira"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Ponteira muda o visual, não o ronco.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": null,
+"confianca": "media"
+},
+{
+"id": "intake-calor",
+"nivel": "aviso",
+"tipos": [
+"intake"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Muda mais o som que a força. Proteja o filtro do calor do motor e da água.",
+"exige_tipos": [],
+"conflita_tipos": [
+"filtro_inbox"
+],
+"fonte": "https://www.mishimoto.com/engineering/2020/09/air-intake-myths-part-1",
+"confianca": "alta"
+},
+{
+"id": "turbo-conjunto",
+"nivel": "obrigatorio",
+"tipos": [
+"turbina"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Turbina não anda sozinha. Além destas peças, some tubos, óleo e mão de obra: peça orçamento fechado.",
+"exige_tipos": [
+"coletor_turbo",
+"valvulas_turbo",
+"bicos",
+"bomba",
+"injecao_programavel",
+"medidor_mistura",
+"intercooler",
+"downpipe"
+],
+"conflita_tipos": [],
+"fonte": "https://www.jegs.com/tech-articles/beginners-guide-turbo-kit-basics/",
+"confianca": "alta"
+},
+{
+"id": "turbo-risco",
+"nivel": "aviso",
+"tipos": [
+"turbina"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "O motor já tem taxa alta (12,1:1). Pressão mal acertada pode quebrar. Não há pressão segura publicada.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.fichacompleta.com.br/en/carros/comparativo/etios-xls-1-5-2013-vs-etios-xls-1-5-2016",
+"confianca": "alta"
+},
+{
+"id": "turbo-legal",
+"nivel": "aviso",
+"tipos": [
+"turbina"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Aumentar potência mexe no documento. Consulte o Detran antes de comprar qualquer peça.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "https://www.normasbrasil.com.br/norma/resolucao-916-2022_429751.html",
+"confianca": "baixa"
+},
+{
+"id": "cor-excludente",
+"nivel": "aviso",
+"tipos": [
+"pintura"
+],
+"com_tipos": [
+"envelopamento"
+],
+"condicoes": [],
+"texto": "Escolha pintura ou envelopamento, não os dois.",
+"exige_tipos": [],
+"conflita_tipos": [
+"envelopamento"
+],
+"fonte": "",
+"confianca": "alta"
+},
+{
+"id": "intake-tubo",
+"nivel": "obrigatorio",
+"tipos": [
+"intake"
+],
+"com_tipos": [],
+"condicoes": [
+{
+"campo": "tubo",
+"op": "==",
+"valor": false
+}
+],
+"texto": "Este filtro vem sem tubo. O tubo até o motor é feito sob medida.",
+"exige_tipos": [
+"tubo_intake"
+],
+"conflita_tipos": [],
+"fonte": "",
+"confianca": "alta"
+},
+{
+"id": "lanterna-uma",
+"nivel": "aviso",
+"tipos": [
+"lanterna_fume"
+],
+"com_tipos": [
+"lanterna_traseira"
+],
+"condicoes": [],
+"texto": "Escolha uma lanterna só.",
+"exige_tipos": [],
+"conflita_tipos": [
+"lanterna_traseira"
+],
+"fonte": "",
+"confianca": "alta"
+},
+{
+"id": "pinca-uma",
+"nivel": "aviso",
+"tipos": [
+"pintura_pinca"
+],
+"com_tipos": [
+"capa_pinca"
+],
+"condicoes": [],
+"texto": "Escolha pintura ou capa de pinça.",
+"exige_tipos": [],
+"conflita_tipos": [
+"capa_pinca"
+],
+"fonte": "",
+"confianca": "alta"
+},
+{
+"id": "espacador-cuidado",
+"nivel": "aviso",
+"tipos": [
+"espacador"
+],
+"com_tipos": [],
+"condicoes": [],
+"texto": "Espaçador joga a roda para fora e exige parafuso com rosca suficiente. Confirme em oficina.",
+"exige_tipos": [],
+"conflita_tipos": [],
+"fonte": "",
+"confianca": "alta"
+}
+]

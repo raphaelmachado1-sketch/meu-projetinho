@@ -1,0 +1,2581 @@
+[
+ {
+  "id": "bmw-roda-monarch-18",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Raw Monarch estilo M3 aro 18",
+  "descricao": "5x120, ET35, anunciada para E36 e F30",
+  "loja": "Mercado Livre",
+  "preco": 5819.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.mercadolivre.com.br/loja/rodas-de-liga-leve",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 18,
+   "tala": null,
+   "et": 35,
+   "furacao": "5x120",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "d5",
+   "cor3d": "#1c1d1f"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-roda-fifth-17",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Raw Euro Fifth estilo M5 aro 17",
+  "descricao": "5x120, duas talas, anunciada para E34",
+  "loja": "Mercado Livre",
+  "preco": 4929.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.mercadolivre.com.br/loja/rodas-de-liga-leve",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 17,
+   "tala": null,
+   "et": null,
+   "furacao": "5x120",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "t10",
+   "cor3d": "#c4c6c8"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-roda-rpf1-18",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Enkei RPF1 18x8,5",
+  "descricao": "A original, leve, 5x120",
+  "loja": "Mercado Livre",
+  "preco": 6990.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/rodas-enkei",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 18,
+   "tala": 8.5,
+   "et": null,
+   "furacao": "5x120",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "rpf",
+   "cor3d": "#c4c6c8"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-roda-ivr-18",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "IVR estilo Alpina aro 18",
+  "descricao": "5x120, muitos raios finos",
+  "loja": "Mercado Livre",
+  "preco": 7490.0,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://lista.mercadolivre.com.br/rodas-enkei",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aro": 18,
+   "tala": null,
+   "et": null,
+   "furacao": "5x120",
+   "borda_externa_a_mais_mm": null,
+   "m3d": "r12",
+   "cor3d": "#c4c6c8"
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-roda-raw-b06",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "Raw B06 17x8",
+  "descricao": "5x120, ET35, anunciada para 318 a 328",
+  "loja": "Magazine Luiza",
+  "preco": null,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+4",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "aro": 17,
+   "tala": 8,
+   "et": 35,
+   "furacao": "5x120",
+   "borda_externa_a_mais_mm": 23.7
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-roda-r56",
+  "categoria": "rodas",
+  "tipo": "roda",
+  "nome": "KR R56 17x7",
+  "descricao": "5x120, ET40",
+  "loja": "Magazine Luiza",
+  "preco": null,
+  "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+4",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {
+   "aro": 17,
+   "tala": 7,
+   "et": 40,
+   "furacao": "5x120",
+   "borda_externa_a_mais_mm": 6.0
+  },
+  "troca_junto": [
+   "4 pneus novos no aro certo",
+   "Balanceamento e alinhamento",
+   "Medir o cubo do carro e usar anel se sobrar"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-maxzez",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Maxzez Turbomax 225/45 R17",
+  "descricao": "225/45 R17, diâmetro 0,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1391.8,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 347,95)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0.5,
+   "preco_unitario": 347.95
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-golden",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Golden Crown RP68 225/45 R17",
+  "descricao": "225/45 R17, diâmetro 0,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1523.2,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 380,80)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0.5,
+   "preco_unitario": 380.8
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-kelly",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Kelly Edge Sport 2 225/45 R17",
+  "descricao": "225/45 R17, diâmetro 0,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1896.2,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 474,05)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0.5,
+   "preco_unitario": 474.05
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-t005",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Bridgestone Turanza T005 225/45 R17",
+  "descricao": "225/45 R17, diâmetro 0,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 2158.64,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 539,66)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0.5,
+   "preco_unitario": 539.66
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-primacy",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Michelin Primacy 4+ 225/45 R17",
+  "descricao": "225/45 R17, diâmetro 0,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 2737.56,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 684,39)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0.5,
+   "preco_unitario": 684.39
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-p7",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Pirelli P7 KS 225/45 R17",
+  "descricao": "225/45 R17, diâmetro 0,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 2899.04,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 724,76)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0.5,
+   "preco_unitario": 724.76
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-ps5",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Michelin Pilot Sport 5 225/45 R17",
+  "descricao": "225/45 R17, diâmetro 0,5% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 3449.2,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 862,30)",
+  "url": "https://www.magazineluiza.com.br/busca/pneu+45",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/45 R17",
+   "aro": 17,
+   "diferenca_diametro_pct": 0.5,
+   "preco_unitario": 862.3
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-westlake-18",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Westlake Z-108 225/40 R18",
+  "descricao": "225/40 R18, diâmetro 0,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1748.06,
+  "unidade_preco": "jogo de 4",
+  "url": "https://www.magazineluiza.com.br/busca/165+40r18",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/40 R18",
+   "aro": 18,
+   "diferenca_diametro_pct": 0.9,
+   "preco_unitario": null
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-golden-18",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Golden Crown RP68 225/40 R18",
+  "descricao": "225/40 R18, diâmetro 0,9% diferente do original",
+  "loja": "Magazine Luiza",
+  "preco": 1767.52,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 441,88)",
+  "url": "https://www.magazineluiza.com.br/busca/165+40r18",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/40 R18",
+   "aro": 18,
+   "diferenca_diametro_pct": 0.9,
+   "preco_unitario": 441.88
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": "Vendido em kit de 2 por 883,75. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pneu-conti-18",
+  "categoria": "pneus",
+  "tipo": "pneu",
+  "nome": "Continental SportContact 5 225/40 R18",
+  "descricao": "225/40 R18, diâmetro 0,9% diferente do original",
+  "loja": "Extra",
+  "preco": 5239.6,
+  "unidade_preco": "jogo de 4, calculado (cada pneu 1309,90)",
+  "url": "https://www.extra.com.br/pneu-continental-aro-18-225-40r18-92y-sport-contact-5/p/1560318709",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "medida": "225/40 R18",
+   "aro": 18,
+   "diferenca_diametro_pct": 0.9,
+   "preco_unitario": 1309.9
+  },
+  "troca_junto": [
+   "Montagem, balanceamento e alinhamento"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-mola-eibach",
+  "categoria": "suspensao",
+  "tipo": "mola_esportiva",
+  "nome": "Molas Eibach Pro-Kit E36",
+  "descricao": "4 molas, 320i a 328i",
+  "loja": "Magazine Luiza",
+  "preco": 2114.0,
+  "unidade_preco": "kit (4 molas)",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e36/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "rebaixa_3d_mm": {
+    "dianteira": 30,
+    "traseira": 25
+   }
+  },
+  "troca_junto": [
+   "Alinhamento",
+   "Batentes e coifas"
+  ],
+  "observacoes": "O anúncio não diz quanto baixa: a altura no 3D é só uma referência. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-rosca-mecatechnic",
+  "categoria": "suspensao",
+  "tipo": "rosca",
+  "nome": "Rosca Mecatechnic E36",
+  "descricao": "4 e 6 cilindros, baixa de 40 a 80 mm. € 199,92 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.mecatechnic.com/pt-PT/p/kit-de-combinacao-roscada-para-bmw-3-series-e36-touring-sedan-coupe-e-convertible-4-e-6-cilindros-06-1992-10-1999-seleccao-mecatechnic_BJ77025",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 199.92
+  },
+  "troca_junto": [
+   "Alinhamento"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-rosca-extrem",
+  "categoria": "suspensao",
+  "tipo": "rosca",
+  "nome": "Rosca Extremsport E36",
+  "descricao": "Homologada pela TÜV. € 449,90 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.mecatechnic.com/pt-PT/p/kit-de-combinacao-roscada-ajustavel-extremsport-para-bmw-3-series-e36-sedan-touring-coupe-e-conversivel-4-e-6-cilindros-06-1992-10-1999_BJ77031",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 449.9
+  },
+  "troca_junto": [
+   "Alinhamento"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-rosca-feal",
+  "categoria": "suspensao",
+  "tipo": "rosca",
+  "nome": "Coilover Feal E36",
+  "descricao": "Regulagem de altura e carga, para M3; confirme no seu. US$ 1.999 lá fora, sem frete e imposto",
+  "loja": "Drift HQ",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://drifthq.com/pt/products/feal-coilover-92-98-bmw-m3-e36-1",
+  "url_tipo": "produto",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 1999
+  },
+  "troca_junto": [
+   "Alinhamento"
+  ],
+  "observacoes": "Estava esgotado quando vimos. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-amort-diant",
+  "categoria": "suspensao",
+  "tipo": "amortecedor",
+  "nome": "Par de amortecedores dianteiros",
+  "descricao": "320i, 325i e 328i, reposição",
+  "loja": "Magazine Luiza",
+  "preco": 273.84,
+  "unidade_preco": "par",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e36/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-estab-eibach",
+  "categoria": "suspensao",
+  "tipo": "barra_estabilizadora",
+  "nome": "Barras Eibach, frente e trás",
+  "descricao": "318i a 328i",
+  "loja": "Magazine Luiza",
+  "preco": 5690.5,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e36/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-estab-turner",
+  "categoria": "suspensao",
+  "tipo": "barra_estabilizadora",
+  "nome": "Barras Turner 30 e 24 mm",
+  "descricao": "325i, 328i e M3. US$ 664,99 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.turnermotorsport.com/BMW-E36-Parts/c-13-bmw-suspension/m-1016-turner-motorsport?Nrpp=50",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 664.99
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-camber-turner",
+  "categoria": "suspensao",
+  "tipo": "braco_camber",
+  "nome": "Braços de cambagem traseiros Turner",
+  "descricao": "Com bucha, para rua. US$ 509,99 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": "https://www.turnermotorsport.com/n-TMS_Top_Suspension_Camber_Products_E36",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 509.99
+  },
+  "troca_junto": [
+   "Alinhamento"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-camber-uniball",
+  "categoria": "suspensao",
+  "tipo": "braco_camber",
+  "nome": "Braços de cambagem com rótula",
+  "descricao": "Mais firme, para pista. US$ 474,32 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": "https://www.turnermotorsport.com/n-TMS_Top_Suspension_Camber_Products_E36",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 474.32
+  },
+  "troca_junto": [
+   "Alinhamento"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-barra-torre",
+  "categoria": "suspensao",
+  "tipo": "barra_torre",
+  "nome": "Barra entre as torres",
+  "descricao": "Não achamos preço de uma pronta",
+  "loja": "Serralheria ou oficina",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Desenho de exemplo.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-angulo-irp",
+  "categoria": "drift",
+  "tipo": "kit_angulo",
+  "nome": "Kit ângulo IRP V1",
+  "descricao": "Cerca de 65 graus, segundo a loja. US$ 1.567,99 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.turnermotorsport.com/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "graus": 65,
+   "preco_usd": 1567.99
+  },
+  "troca_junto": [
+   "Coilover",
+   "Alinhamento de drift"
+  ],
+  "observacoes": "Para pista. Na Europa aparece por € 1.236,93. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-angulo-turner",
+  "categoria": "drift",
+  "tipo": "kit_angulo",
+  "nome": "Kit ângulo Turner",
+  "descricao": "Mais simples. US$ 783,19 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.turnermotorsport.com/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 783.19
+  },
+  "troca_junto": [
+   "Alinhamento de drift"
+  ],
+  "observacoes": "Para pista. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-angulo-slr",
+  "categoria": "drift",
+  "tipo": "kit_angulo",
+  "nome": "Braços de drift SLR Speed",
+  "descricao": "Braços dianteiros com cambagem negativa. US$ 1.384,85 lá fora, sem frete e imposto",
+  "loja": "SLR Speed",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 1384.85
+  },
+  "troca_junto": [
+   "Coilover",
+   "Alinhamento de drift"
+  ],
+  "observacoes": "Preço a partir de. Para pista. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-angulo-adaptador",
+  "categoria": "drift",
+  "tipo": "manga_eixo",
+  "nome": "Adaptador de ângulo de alumínio",
+  "descricao": "Avança o batente da direção, E36",
+  "loja": "Magazine Luiza",
+  "preco": 159.8,
+  "unidade_preco": "par",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e36/",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Alinhamento"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-blocante-racing",
+  "categoria": "drift",
+  "tipo": "blocante",
+  "nome": "Blocante RacingDiffs 188 mm",
+  "descricao": "Transforma o diferencial aberto original. € 361,79 lá fora, sem frete e imposto",
+  "loja": "Racestage",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.racestage.eu/lsd-conversion-set-188mm-for-bmw",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 361.79
+  },
+  "troca_junto": [
+   "Óleo de diferencial",
+   "Mão de obra de diferencial"
+  ],
+  "observacoes": "Confira se o seu é o de 188 mm. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-blocante-pronto",
+  "categoria": "drift",
+  "tipo": "blocante",
+  "nome": "Diferencial blocante pronto 188 mm",
+  "descricao": "Já montado, é só trocar. Preço na loja",
+  "loja": "RacingDiffs",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://racingdiffs.com/products/bmw-e30-e36-e34-z3-ready-to-mount-lsd-differential-188-mm",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Óleo de diferencial"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-dif-soldado",
+  "categoria": "drift",
+  "tipo": "blocante",
+  "nome": "Diferencial soldado",
+  "descricao": "Trava de vez, só para pista",
+  "loja": "Oficina",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Arrasta pneu em curva fechada.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-embreagem-fx400",
+  "categoria": "drift",
+  "tipo": "embreagem",
+  "nome": "Embreagem Clutch Masters FX400",
+  "descricao": "328i de 1996 a 1999. US$ 584,14 lá fora, sem frete e imposto",
+  "loja": "BimmerWorld",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.bimmerworld.com/Driveline-Shifter/BMW-Race-Clutch/Clutch-Masters-FX400-Clutch-kit-E36-328i.html",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "preco_usd": 584.14
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-embreagem-dkm",
+  "categoria": "drift",
+  "tipo": "embreagem",
+  "nome": "Embreagem DKM Stage 1",
+  "descricao": "Com volante do motor. US$ 749,99 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.turnermotorsport.com/BMW-E36-Parts/c-1055-bmw-performance-clutch-kits",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "preco_usd": 749.99
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-disco-zimmermann",
+  "categoria": "freios",
+  "tipo": "disco",
+  "nome": "Discos Zimmermann 286x22 mm, par",
+  "descricao": "Dianteiros ventilados, E36. Preço na loja",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": "https://www.mecatechnic.com/pt-PT/p/discos-de-travao-dianteiros-ventilados-zimmermann-286x22mm-para-bmw-serie-3-e36-sedan-coupe-touring-compact-e-convertible-11-1989-08-2000-par_BH30100Z",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "posicao": "dianteiro"
+  },
+  "troca_junto": [
+   "Pastilhas novas"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-disco-original",
+  "categoria": "freios",
+  "tipo": "disco",
+  "nome": "Disco dianteiro BMW 286x22 mm",
+  "descricao": "Código 34-11-6-864-060. Preço na loja",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.mecatechnic.com/pt-PT/p/disco-de-travao-dianteiro-original-286-x-22-mm-para-bmw-e36_BH30100",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {
+   "posicao": "dianteiro"
+  },
+  "troca_junto": [
+   "Pastilhas novas"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-sensor-pastilha",
+  "categoria": "freios",
+  "tipo": "pastilha",
+  "nome": "Sensor de desgaste da pastilha traseira",
+  "descricao": "Original BMW E36",
+  "loja": "Magazine Luiza",
+  "preco": 206.38,
+  "unidade_preco": "unidade",
+  "url": "https://m.magazineluiza.com.br/busca/bmw+e36+m3",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-kn-57",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Intake K&N 57-1001",
+  "descricao": "Cone e tubo, 6 cilindros. US$ 419,99 lá fora, sem frete e imposto",
+  "loja": "Drift HQ",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 419.99
+  },
+  "troca_junto": [
+   "Proteger do calor"
+  ],
+  "observacoes": "Estava esgotado quando vimos. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-kn-fipk",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Intake K&N FIPK E36",
+  "descricao": "US$ 325 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.turnermotorsport.com/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 325
+  },
+  "troca_junto": [
+   "Proteger do calor"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-injen",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Intake curto Injen E36",
+  "descricao": "US$ 350,33 lá fora, sem frete e imposto",
+  "loja": "BimmerWorld",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.bimmerworld.com/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 350.33
+  },
+  "troca_junto": [
+   "Proteger do calor"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-afe",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Intake aFe Stage 2 E36",
+  "descricao": "US$ 387 lá fora, sem frete e imposto",
+  "loja": "BimmerWorld",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.bimmerworld.com/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 387
+  },
+  "troca_junto": [
+   "Proteger do calor"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-pipercross",
+  "categoria": "motor_aspirado",
+  "tipo": "intake",
+  "nome": "Filtro esportivo Pipercross M50",
+  "descricao": "Código BC45135. € 165,75 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.mecatechnic.com/pt-PT/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 165.75
+  },
+  "troca_junto": [
+   "Proteger do calor"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-radiador-reposicao",
+  "categoria": "motor_aspirado",
+  "tipo": "radiador",
+  "nome": "Radiador E36 com reservatório",
+  "descricao": "318, 323 e 325, reposição",
+  "loja": "Magazine Luiza",
+  "preco": 1144.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+318",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-radiador-racing",
+  "categoria": "motor_aspirado",
+  "tipo": "radiador",
+  "nome": "Radiador Racing E30 e E36",
+  "descricao": "1992 a 1999",
+  "loja": "Magazine Luiza",
+  "preco": 2447.64,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e36/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-radiador-mishimoto",
+  "categoria": "motor_aspirado",
+  "tipo": "radiador",
+  "nome": "Radiador Mishimoto alumínio",
+  "descricao": "E36 manual, 1992 a 1999. US$ 349,95 lá fora, sem frete e imposto",
+  "loja": "Drift HQ",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://drifthq.com/pt/products/mishimoto-92-99-bmw-e36-manual-aluminum-radiator-1",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 349.95
+  },
+  "troca_junto": [],
+  "observacoes": "Preço visto na FCP Euro. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-radiador-cr",
+  "categoria": "motor_aspirado",
+  "tipo": "radiador",
+  "nome": "Radiador C&R BimmerWorld",
+  "descricao": "Leve, 325i, 328i e M3. US$ 1.086 lá fora, sem frete e imposto",
+  "loja": "BimmerWorld",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.bimmerworld.com/Cooling/Radiators/BimmerWorld-C-R-Racing-Lightweight-E36-Aluminum-Radiator.html",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_usd": 1086
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-dimensionado",
+  "categoria": "escape",
+  "tipo": "coletor_dimensionado",
+  "nome": "Coletor 6 em 2 inox M50 e M52",
+  "descricao": "€ 249,92 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.mecatechnic.com/pt-PT/p/coletor-de-escape-desportivo-6-em-2-em-aco-inoxidavel-para-bmw-serie-3-e36-berlina-touring-coupe-e-cabriolet-de-6-cilindros-motores-m50-e-m52_BC50203",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 249.92
+  },
+  "troca_junto": [
+   "Junta nova",
+   "Acerto da injeção"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-linha-inox",
+  "categoria": "escape",
+  "tipo": "escape_completo",
+  "nome": "Linha inox depois do catalisador",
+  "descricao": "M50B25 e M52B28, código BC21008. € 344,08 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.mecatechnic.com/pt-PT/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 344.08
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-powersprint",
+  "categoria": "escape",
+  "tipo": "abafador",
+  "nome": "Abafador traseiro Powersprint 2x76 mm",
+  "descricao": "Código BC10547. A loja diz: só para pista. € 339,08 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.mecatechnic.com/pt-PT/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 339.08
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-luzian-25",
+  "categoria": "escape",
+  "tipo": "abafador",
+  "nome": "Abafador Luzian inox 2,5\"",
+  "descricao": "Anunciado para BMW",
+  "loja": "Magazine Luiza",
+  "preco": 1181.78,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e46",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-luzian-3",
+  "categoria": "escape",
+  "tipo": "abafador",
+  "nome": "Abafador Luzian inox 3\"",
+  "descricao": "Anunciado para BMW",
+  "loja": "Magazine Luiza",
+  "preco": 1870.53,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e46",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-kit-turbo",
+  "categoria": "turbo",
+  "tipo": "kit_turbo",
+  "nome": "Kit turbo E36 325i e 328i",
+  "descricao": "Coletor e turbina, compra internacional",
+  "loja": "Magazine Luiza",
+  "preco": 10259.0,
+  "unidade_preco": "kit",
+  "url": "https://m.magazineluiza.com.br/busca/bmw+e36+m3",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T3"
+  },
+  "troca_junto": [
+   "Acerto da injeção",
+   "Embreagem",
+   "Bicos e bomba"
+  ],
+  "observacoes": "O anúncio não informa a flange: confirme. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-kit-spa",
+  "categoria": "turbo",
+  "tipo": "coletor_turbo",
+  "nome": "Kit turbo SPA com intercooler, sem turbina",
+  "descricao": "Código KTB01T3. US$ 2.414,90 lá fora, sem frete e imposto",
+  "loja": "UroTuning",
+  "preco": null,
+  "unidade_preco": "kit",
+  "url": "https://www.urotuning.com/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T3",
+   "preco_usd": 2414.9
+  },
+  "troca_junto": [
+   "Turbina T3",
+   "Downpipe",
+   "Linha de óleo"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-coletor-inox",
+  "categoria": "turbo",
+  "tipo": "coletor_turbo",
+  "nome": "Coletor turbo T3 inox M50 e M52",
+  "descricao": "Código BC50214. € 249,92 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://mecatechnic.com/en-GB/stainless-steel-turbo-exhaust-manifold-with-t3-flange-for-6-cylinders_BC50214.htm",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T3",
+   "preco_eur": 249.92
+  },
+  "troca_junto": [
+   "Turbina T3",
+   "Downpipe",
+   "Linha de óleo"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-coletor-turboworks",
+  "categoria": "turbo",
+  "tipo": "coletor_turbo",
+  "nome": "Coletor turbo TurboWorks Extreme",
+  "descricao": "T3/T4, com banho cerâmico. € 562,22 lá fora, sem frete e imposto",
+  "loja": "TurboWorks",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://turboworks.pl/product-eng-292497-Exhaust-manifold-BMW-M50-M52-S50-S52-T3-T4-EXTREME-Ceramic-Coating.html",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T3",
+   "preco_eur": 562.22
+  },
+  "troca_junto": [
+   "Turbina T3",
+   "Downpipe",
+   "Linha de óleo"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-downpipe",
+  "categoria": "turbo",
+  "tipo": "downpipe",
+  "nome": "Downpipe do turbo",
+  "descricao": "Da turbina ao escape, na medida do seu carro",
+  "loja": "Oficina de escape",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-parachoque-m3",
+  "categoria": "exterior",
+  "tipo": "para_choque_dianteiro",
+  "nome": "Para-choque dianteiro estilo M3",
+  "descricao": "ABS com spoiler, código BK50333. € 66,58 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.mecatechnic.com/pt-PT/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 66.58
+  },
+  "troca_junto": [
+   "Pintura na cor"
+  ],
+  "observacoes": "No 3D aparece o spoiler; o desenho das entradas de ar não muda. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-lip-ebay",
+  "categoria": "exterior",
+  "tipo": "lip",
+  "nome": "Lip dianteiro E36",
+  "descricao": "Peça importada anunciada em reais",
+  "loja": "eBay",
+  "preco": 812.89,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-saia-m3",
+  "categoria": "exterior",
+  "tipo": "saia",
+  "nome": "Saias laterais estilo M3",
+  "descricao": "Código BK45004. € 91,58 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": "https://www.mecatechnic.com/pt-PT/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 91.58
+  },
+  "troca_junto": [
+   "Pintura na cor"
+  ],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-difusor-m3",
+  "categoria": "exterior",
+  "tipo": "difusor",
+  "nome": "Difusor traseiro estilo M3",
+  "descricao": "Código BK51220. € 15,75 lá fora, sem frete e imposto",
+  "loja": "Mecatechnic",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.mecatechnic.com/pt-PT/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "preco_eur": 15.75
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-aero-m3",
+  "categoria": "exterior",
+  "tipo": "aerofolio",
+  "nome": "Aerofólio traseiro E36 ABS",
+  "descricao": "Vários modelos, de 290 a 640",
+  "loja": "eBay",
+  "preco": 290.0,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aero3d": "m3"
+  },
+  "troca_junto": [
+   "Pintura na cor"
+  ],
+  "observacoes": "Só serve o do cupê no cupê.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-aero-highkick",
+  "categoria": "exterior",
+  "tipo": "aerofolio",
+  "nome": "Aerofólio Turner High Kick cupê",
+  "descricao": "Rabo de pato em ABS. Preço na loja",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.turnermotorsport.com/p-25009258-e36-ltw-style-front-lip-high-kick-trunk-spoiler/",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aero3d": "duck"
+  },
+  "troca_junto": [
+   "Pintura na cor"
+  ],
+  "observacoes": "Vendido em conjunto com o lip LTW. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-aero-ltw",
+  "categoria": "exterior",
+  "tipo": "aerofolio",
+  "nome": "Aerofólio Turner LTW de carbono",
+  "descricao": "Cupê, com base e calços. US$ 1.605,59 lá fora, sem frete e imposto",
+  "loja": "Turner Motorsport",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": "https://www.turnermotorsport.com/p-28358183-e36-ltw-inspired-carbon-spoiler-coupe/",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "aero3d": "asa",
+   "preco_usd": 1605.59
+  },
+  "troca_junto": [],
+  "observacoes": "Estava sob encomenda. No 3D usamos uma asa parecida. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-amort-capo",
+  "categoria": "exterior",
+  "tipo": "capo_amortecedor",
+  "nome": "Par de amortecedores do capô",
+  "descricao": "320i a 328i",
+  "loja": "Magazine Luiza",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": "https://www.magazineluiza.com.br/busca/bmw+e36/",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-angel",
+  "categoria": "luzes",
+  "tipo": "angel_eyes",
+  "nome": "Angel eyes universal",
+  "descricao": "Anéis de luz dentro do farol",
+  "loja": "Mercado Livre",
+  "preco": 189.9,
+  "unidade_preco": "par",
+  "url": "https://lista.mercadolivre.com.br/angel-eyes",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Abrir e vedar o farol"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-lanterna-specd",
+  "categoria": "luzes",
+  "tipo": "lanterna_traseira",
+  "nome": "Lanternas Spec-D vermelho e cristal",
+  "descricao": "Cupê, duas portas. US$ 72,95 lá fora, sem frete e imposto",
+  "loja": "Spec-D",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "lant3d": "led",
+   "preco_usd": 72.95
+  },
+  "troca_junto": [],
+  "observacoes": "Vimos o preço em buscador; confirme a loja. Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-lanterna-3dled",
+  "categoria": "luzes",
+  "tipo": "lanterna_traseira",
+  "nome": "Lanternas fumê com LED 3D",
+  "descricao": "Cupê, 1992 a 1999. Preço na loja",
+  "loja": "ProTuningLab",
+  "preco": null,
+  "unidade_preco": "par",
+  "url": "https://protuninglab.com/tl-led-3d-e3692-2d-sr.html",
+  "url_tipo": "produto",
+  "selo": "especifico",
+  "visual3d": "sim",
+  "especificacoes": {
+   "lant3d": "fume"
+  },
+  "troca_junto": [],
+  "observacoes": "Produto importado: some frete e imposto antes de decidir.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-volante-lotse",
+  "categoria": "interior",
+  "tipo": "volante",
+  "nome": "Volante Lotse WRC",
+  "descricao": "Universal, precisa de cubo",
+  "loja": "Mercado Livre",
+  "preco": 889.0,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Cubo do volante"
+  ],
+  "observacoes": "Perde o airbag original.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-volante-lotse-cubo",
+  "categoria": "interior",
+  "tipo": "volante",
+  "nome": "Volante Lotse WRC com cubo",
+  "descricao": "Couro preto, tarja amarela",
+  "loja": "Magazine Luiza",
+  "preco": 1035.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.magazineluiza.com.br/marcas/lotse",
+  "url_tipo": "lista",
+  "selo": "a_confirmar",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Total das parcelas (10 de 103,50). Confirme se o cubo serve na E36. Perde o airbag original. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-cubo",
+  "categoria": "interior",
+  "tipo": "cubo_volante",
+  "nome": "Cubo curto com engate rápido E36",
+  "descricao": "Alumínio, E36, E39 e Z3",
+  "loja": "Magazine Luiza",
+  "preco": 159.54,
+  "unidade_preco": "unidade",
+  "url": "https://m.magazineluiza.com.br/busca/bmw+e36+m3",
+  "url_tipo": "lista",
+  "selo": "especifico",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-freio-mao",
+  "categoria": "freios",
+  "tipo": "freio_mao_hidraulico",
+  "nome": "Freio de mão hidráulico de drift",
+  "descricao": "Alavanca vertical que trava as rodas de trás",
+  "loja": "MMP Performance",
+  "preco": 499.0,
+  "unidade_preco": "unidade",
+  "url": "https://wwwmmpperformance.com/collections/chevette",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "trava_estacionamento": false
+  },
+  "troca_junto": [
+   "Linha hidráulica traseira",
+   "Reservatório, se não vier",
+   "Disco traseiro com boa pastilha"
+  ],
+  "observacoes": "Não substitui o freio de estacionamento na rua.",
+  "visto_em": "2026-12-26",
+  "conferir": false,
+  "ofertas": [
+   {
+    "loja": "Epman (Mercado Livre)",
+    "nome": "Race King universal",
+    "preco": 399.9,
+    "url": "https://produto.mercadolivre.com.br/MLB-1243748224-freio-de-mo-hidraulico-drift-arrancada-universal-epman-_JM",
+    "url_tipo": "produto"
+   },
+   {
+    "loja": "Over Custom",
+    "nome": "Universal drift e arrancada",
+    "preco": 489.0,
+    "url": "https://www.overcustom.com.br/MLB-3392617315-freio-de-mo-hidraulico-universaldriftarrancada-brinde-_JM",
+    "url_tipo": "produto"
+   }
+  ]
+ },
+ {
+  "id": "bmw-ft450",
+  "categoria": "motor_aspirado",
+  "tipo": "injecao_programavel",
+  "nome": "FuelTech FT450",
+  "descricao": "Central que comanda injeção e ignição",
+  "loja": "Toretto Drag Race",
+  "preco": 4390.0,
+  "unidade_preco": "módulo",
+  "url": "https://www.torettodragrace.com/fueltech-ft450-/prod-6316425/",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Coletor com bicos",
+   "Roda fônica e sensor",
+   "Bomba elétrica e retorno",
+   "Acerto em dinamômetro"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false,
+  "ofertas": [
+   {
+    "loja": "Piramid Parts",
+    "nome": "FT450 com chicote de 3 m",
+    "preco": 4606.55,
+    "url": "https://www.piramidparts.com.br/produto-categorias/fueltech/injecao-ft/",
+    "url_tipo": "lista"
+   }
+  ]
+ },
+ {
+  "id": "bmw-radiador-oleo",
+  "categoria": "arrefecimento",
+  "tipo": "radiador_oleo",
+  "nome": "Radiador de óleo universal 10 linhas",
+  "descricao": "Conexões AN10, montado atrás da grade",
+  "loja": "Mercado Livre",
+  "preco": 548.9,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/radiador-de-oleo-universal",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "linhas": 10
+  },
+  "troca_junto": [
+   "Mangueiras AN10",
+   "Adaptador no filtro de óleo"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-turbina",
+  "categoria": "turbo",
+  "tipo": "turbina",
+  "nome": "Turbina Master Power R4449-1",
+  "descricao": "T3, caixa quente .48 e fria .42",
+  "loja": "RS Performance",
+  "preco": 2864.61,
+  "unidade_preco": "unidade",
+  "url": "https://www.rsperformance.com.br/MLB-1594064815-turbina-turbo-master-power-r4449-1-carcaca-quente-48-fria-42-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T3"
+  },
+  "troca_junto": [
+   "Coletor turbo T3",
+   "Linha de óleo e retorno",
+   "Downpipe"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false,
+  "ofertas": [
+   {
+    "loja": "Mercado Livre",
+    "nome": "R4449 .42/.48",
+    "preco": 2349.0,
+    "url": "https://lista.mercadolivre.com.br/turbina-master-power-4449",
+    "url_tipo": "lista"
+   }
+  ]
+ },
+ {
+  "id": "bmw-turbina-r3843",
+  "categoria": "turbo",
+  "tipo": "turbina",
+  "nome": "Turbina Master Power R384-3 com kit de lubrificação",
+  "descricao": "Turbina pequena, flange T25",
+  "loja": "M3 Performance",
+  "preco": 3049.9,
+  "unidade_preco": "kit",
+  "url": "https://www.m3performance.com.br/MLB-3316199813-turbina-r384-3-master-power-t25-kit-de-lubrificaco-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "flange": "T25"
+  },
+  "troca_junto": [
+   "Coletor turbo sob medida",
+   "Linha de óleo e retorno",
+   "Escape novo a partir da turbina"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-wastegate",
+  "categoria": "turbo",
+  "tipo": "valvulas_turbo",
+  "nome": "Wastegate Beep Turbo básica",
+  "descricao": "Limita a pressão do turbo",
+  "loja": "Mercado Livre",
+  "preco": 295.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/valvula-wastegate-beep-turbo",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Coletor com a mesma flange",
+   "Manômetro de pressão"
+  ],
+  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Regis Racing",
+    "nome": "Super Flow",
+    "preco": 1195.0,
+    "url": "https://www.regisracing.com.br/valvula-de-alivio-super-flow",
+    "url_tipo": "produto"
+   }
+  ]
+ },
+ {
+  "id": "bmw-wg-alivio",
+  "categoria": "turbo",
+  "tipo": "valvulas_turbo",
+  "nome": "Kit válvula de prioridade e alívio Beep Turbo",
+  "descricao": "Espirro e wastegate padrão Larus",
+  "loja": "Full Turbos",
+  "preco": 465.0,
+  "unidade_preco": "kit (2 válvulas)",
+  "url": "https://www.fullturbos.com.br/MLB-1756644164-valvula-prioridade-espirro-alivio-wastegate-beep-turbo-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-intercooler",
+  "categoria": "turbo",
+  "tipo": "intercooler",
+  "nome": "Intercooler frontal com 8 tubos",
+  "descricao": "Alumínio polido, 71 x 17,8 x 6,3 cm",
+  "loja": "Amazon Brasil",
+  "preco": 1111.92,
+  "unidade_preco": "kit",
+  "url": "https://www.amazon.com.br/intercooler-universal-dobrados-acopladores-bra%C3%A7adeiras/dp/B08XQVT6RF",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "medidas_cm": [
+    71,
+    17.8,
+    6.3
+   ]
+  },
+  "troca_junto": [
+   "Medir o vão atrás do para-choque",
+   "Recortar a frente, se preciso"
+  ],
+  "observacoes": "Com carburador pressurizado o uso é menos comum: conversar com o preparador.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-cinto",
+  "categoria": "interior_seguranca",
+  "tipo": "cinto_competicao",
+  "nome": "Cinto de 4 pontos",
+  "descricao": "Quatro fixações, soltura única",
+  "loja": "Piramid Parts",
+  "preco": 153.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.piramidparts.com.br/produto-categorias/carros/chevette/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "pontos": 4,
+   "homologado": null
+  },
+  "troca_junto": [
+   "Barra ou pontos de fixação",
+   "Banco concha"
+  ],
+  "observacoes": "Na rua, manter o cinto original de 3 pontos. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Mercado Livre",
+    "nome": "4 pontos estático",
+    "preco": 189.96,
+    "url": "https://lista.mercadolivre.com.br/bancos-concha-com-cinto",
+    "url_tipo": "lista"
+   }
+  ]
+ },
+ {
+  "id": "bmw-extintor",
+  "categoria": "interior_seguranca",
+  "tipo": "extintor",
+  "nome": "Suporte de alumínio para extintor",
+  "descricao": "Para extintor de 4 a 6 kg",
+  "loja": "Aerotex",
+  "preco": 142.0,
+  "unidade_preco": "suporte, sem extintor",
+  "url": "https://www.aerotexextintores.com.br/7-suportes-para-extintores/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Extintor carregado e válido",
+   "Parafusar na estrutura, ao alcance do piloto"
+  ],
+  "observacoes": "Suporte de uso geral, não de corrida. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-relogios",
+  "categoria": "interior",
+  "tipo": "relogios",
+  "nome": "Trio de relógios 52 mm",
+  "descricao": "Óleo, água e voltímetro",
+  "loja": "Magazine Luiza",
+  "preco": 144.73,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/manometro+kit",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Sensores de óleo e água",
+   "Chicote"
+  ],
+  "observacoes": "Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-relogio-turbo",
+  "categoria": "turbo",
+  "tipo": "relogio_turbo",
+  "nome": "Manômetro de turbo 1 kg com instalação",
+  "descricao": "52 mm, na coluna",
+  "loja": "Magazine Luiza",
+  "preco": 208.05,
+  "unidade_preco": "kit",
+  "url": "https://www.magazineluiza.com.br/busca/manometro+kit",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Mangueira até o coletor"
+  ],
+  "observacoes": "Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-letras",
+  "categoria": "rodas",
+  "tipo": "letra_pneu",
+  "nome": "Letras brancas para pneu",
+  "descricao": "Borracha colada, kit para 4 pneus",
+  "loja": "Mercado Livre",
+  "preco": 249.0,
+  "unidade_preco": "kit para 4 pneus",
+  "url": "https://lista.mercadolivre.com.br/adesivo-pneu-letra-branca",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Limpar e lixar a lateral antes de colar"
+  ],
+  "observacoes": "No 3D o texto é genérico. Preço visto em resultado de busca: confirme no anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-concha",
+  "categoria": "interior_seguranca",
+  "tipo": "banco_concha",
+  "nome": "Banco concha com trilho sob medida",
+  "descricao": "O banco é o mesmo do Chevette; o trilho da E36 é feito à parte",
+  "loja": "Mercado Livre",
+  "preco": 2719.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
+  "url_tipo": "lista",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "homologado": null
+  },
+  "troca_junto": [
+   "Cinto de 4 pontos ou mais",
+   "Fixação reforçada no assoalho"
+  ],
+  "observacoes": "Para campeonato, pedir etiqueta FIA ou SFI válida. Preço visto em página de lista: confirme o anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": [
+   {
+    "loja": "Bancos Pocar",
+    "nome": "Conchas no trilho original",
+    "preco": 6499.0,
+    "url": "https://www.bancospocar.com.br/MLB-3629081789-bancos-concha-p-chevette-tecido-para-revestimento-_JM",
+    "url_tipo": "produto"
+   }
+  ]
+ },
+ {
+  "id": "bmw-concha-carona",
+  "categoria": "interior",
+  "tipo": "banco_carona",
+  "nome": "Segundo banco concha, carona",
+  "descricao": "Mesmo banco, trilho feito à parte",
+  "loja": "Mercado Livre",
+  "preco": 2719.0,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
+  "url_tipo": "lista",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Trilho do lado direito",
+   "Cinto"
+  ],
+  "observacoes": "Mesmo anúncio do banco do motorista.",
+  "visto_em": "2026-12-26",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "bmw-tinta-pinca",
+  "categoria": "freios",
+  "tipo": "pintura_pinca",
+  "nome": "Spray pinça vermelho Colorgin 300 ml",
+  "descricao": "Spray para pintar pinças e tambores",
+  "loja": "Mercado Livre",
+  "preco": 58.3,
+  "unidade_preco": "lata",
+  "url": "https://lista.mercadolivre.com.br/tinta-spray-pintura-de-pinca-de-freio-e-tambor",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "cor": "vermelho"
+  },
+  "troca_junto": [
+   "Limpeza e mascaramento do disco e mangueiras"
+  ],
+  "observacoes": "Várias listas parecidas; não foi possível ligar o preço a um anúncio.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-capa-pinca",
+  "categoria": "freios",
+  "tipo": "capa_pinca",
+  "nome": "Capa de pinça vermelha",
+  "descricao": "ABS, só estética, aro 14 ou maior",
+  "loja": "Connect Parts",
+  "preco": 38.16,
+  "unidade_preco": "par, no Pix; cheio 49,90",
+  "url": "https://www.connectparts.com.br/capa-pinca-de-freio-brembo-tuning-vermelha-universal-abs-par-124305/p",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "ABS",
+   "cor": "vermelho"
+  },
+  "troca_junto": [
+   "Cola de alta temperatura"
+  ],
+  "observacoes": "Não muda a frenagem. Conferir folga com a roda.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-capa-pinca-4",
+  "categoria": "freios",
+  "tipo": "capa_pinca",
+  "nome": "Capa de pinça, 4 peças",
+  "descricao": "Só estética",
+  "loja": "WebContinental",
+  "preco": 77.31,
+  "unidade_preco": "kit (4), no Pix; cheio 85,90",
+  "url": "https://www.webcontinental.com.br/capa-pinca-de-freio-automotivo-4un-brembo-004345000330/p",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {},
+  "troca_junto": [
+   "Cola de alta temperatura"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-ponteira-carbono",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira P009 inox e fibra de carbono",
+  "descricao": "Entrada 2,5 e saída 3,5 polegadas",
+  "loja": "VL Scapp",
+  "preco": 495.0,
+  "unidade_preco": "unidade, no Pix",
+  "url": "https://www.vlscapp.com.br/ponteira-de-escapamento-inox-e-fibra-de-carbono",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "inox e carbono",
+   "entrada_pol": 2.5,
+   "saida_pol": 3.5,
+   "forma3d": 4
+  },
+  "troca_junto": [
+   "Medir o tubo do carro",
+   "Redução, se preciso"
+  ],
+  "observacoes": "",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-ponteira-hp",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira HP Racing V2 inox",
+  "descricao": "Uma saída",
+  "loja": "HP Racing",
+  "preco": 359.99,
+  "unidade_preco": "unidade",
+  "url": "https://www.loja.hpracing.com.br/MLB-1253859613-ponteira-esportiva-escapamento-carro-universal-inox-v2-hp-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "inox",
+   "forma3d": 3
+  },
+  "troca_junto": [
+   "Medir o tubo do carro"
+  ],
+  "observacoes": "",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-ponteira-queimada",
+  "categoria": "escape",
+  "tipo": "ponteira",
+  "nome": "Ponteira inox queimada (azulada)",
+  "descricao": "Encaixe de 1 a 2 polegadas",
+  "loja": "Gustacarparts",
+  "preco": 249.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.gustacarparts.com.br/escapamento-esportivo/ponteiras-esportivas/",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "inox",
+   "cor": "azulada",
+   "entrada_pol": [
+    1,
+    2
+   ],
+   "forma3d": 5
+  },
+  "troca_junto": [
+   "Medir o tubo do carro"
+  ],
+  "observacoes": "A loja também tem uma curva queimada por 79,90.",
+  "visto_em": "2026-12-26",
+  "conferir": true
+ },
+ {
+  "id": "bmw-bomba",
+  "categoria": "turbo",
+  "tipo": "bomba",
+  "nome": "Bomba GTI 12 bar 220 l/h Dinâmica",
+  "descricao": "Interna",
+  "loja": "Dinâmica Bombas",
+  "preco": 350.0,
+  "unidade_preco": "unidade, à vista",
+  "url": "https://loja.dinamicabombas.com.br/produtos/bomba-de-combustivel-gti-12-bar-dinamica-bombas220l-h/",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "vazao_l_h": 220
+  },
+  "troca_junto": [],
+  "observacoes": "Uso flex citado por outra loja.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-bicos",
+  "categoria": "turbo",
+  "tipo": "bicos",
+  "nome": "4 bicos Bosch 65 lb/h",
+  "descricao": "Alta vazão",
+  "loja": "Turbo Garage",
+  "preco": 855.5,
+  "unidade_preco": "jogo (4)",
+  "url": "https://turbogarage.com.br/produto/jogo-de-4-bicos-injetores-de-alta-vazao-65-lbs-h-bosch/",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "vazao_lb_h": 65
+  },
+  "troca_junto": [
+   "Conectores",
+   "Acerto de injeção"
+  ],
+  "observacoes": "O anúncio é de 4 bicos. O motor de 6 cilindros precisa de 6.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-hallmeter",
+  "categoria": "turbo",
+  "tipo": "medidor_mistura",
+  "nome": "FuelTech WB-O2 Nano com chicote 2 m",
+  "descricao": "Leitor de mistura, sem sonda",
+  "loja": "Mercado Livre",
+  "preco": 834.1,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/fueltech-wideband-nano",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Sonda Bosch (kit completo por cerca de 1.489)"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-booster",
+  "categoria": "turbo",
+  "tipo": "controlador_pressao",
+  "nome": "Kit booster com chave",
+  "descricao": "Regulador, solenoide, manômetro e mangueira",
+  "loja": "Full Turbos",
+  "preco": 275.5,
+  "unidade_preco": "kit, à vista; cheio 290,00",
+  "url": "https://www.fullturbos.com.br/kit-booster-modelo-01-unique1.html",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {},
+  "troca_junto": [
+   "Acerto de injeção"
+  ],
+  "observacoes": "Só faz sentido com turbo montado e acertado.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-tubo-90",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Tubo de alumínio curva 90 graus",
+  "descricao": "2 polegadas, 500 mm",
+  "loja": "Full Turbos",
+  "preco": 138.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.fullturbos.com.br/MLB-1762147815-tubo-em-aluminio-curva-90-2pol-x-500mm-metal-horse-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 2,
+   "material": "alumínio 6063 T6"
+  },
+  "troca_junto": [
+   "Mangotes e abraçadeiras"
+  ],
+  "observacoes": "Quantidade depende do projeto.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-mangote-25",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Mangote de silicone 2,5 polegadas SPA",
+  "descricao": "Preto e azul",
+  "loja": "Full Turbos",
+  "preco": 72.0,
+  "unidade_preco": "unidade",
+  "url": "https://www.fullturbos.com.br/MLB-1127467366-mangote-pressurizaco-silicone-25-pretoazul-spa-turbo-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 2.5,
+   "material": "silicone"
+  },
+  "troca_junto": [
+   "Abraçadeiras"
+  ],
+  "observacoes": "Combina com o intercooler de 63 mm do catálogo.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-mangote-3",
+  "categoria": "turbo",
+  "tipo": "pressurizacao",
+  "nome": "Mangote de silicone 3 polegadas",
+  "descricao": "Preto, 10 cm",
+  "loja": "M3 Performance",
+  "preco": 69.9,
+  "unidade_preco": "unidade",
+  "url": "https://www.m3performance.com.br/MLB-2223305156-mangote-em-silicone-preto-3-polegadas-x-10cm-_JM",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "nao",
+  "especificacoes": {
+   "diametro_pol": 3,
+   "comprimento_mm": 100,
+   "material": "silicone"
+  },
+  "troca_junto": [
+   "Abraçadeiras"
+  ],
+  "observacoes": "Serve também para intake de 76 mm.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-pintura",
+  "categoria": "pintura_envelopamento",
+  "tipo": "pintura",
+  "nome": "Pintura com mudança de cor",
+  "descricao": "Inclui vãos, batentes e porta-malas",
+  "loja": "Guia Autocidade",
+  "preco": null,
+  "unidade_preco": "serviço, faixa",
+  "url": "https://autocidade.com/guia/quanto-custa-pintar-o-carro",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    5000,
+    15000
+   ]
+  },
+  "troca_junto": [
+   "Atualizar a cor no documento (Detran)"
+  ],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-envelopamento",
+  "categoria": "pintura_envelopamento",
+  "tipo": "envelopamento",
+  "nome": "Envelopamento completo",
+  "descricao": "Vinil fosco ou brilho. Preço de guia para hatch; cupê custa mais",
+  "loja": "Guia TorqueBrief",
+  "preco": null,
+  "unidade_preco": "serviço, faixa",
+  "url": "https://torquebrief.com/2026/03/20/quanto-custa-envelopar-um-carro/",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    2500,
+    7000
+   ],
+   "faixa_fosco_ou_brilho": [
+    2500,
+    4000
+   ],
+   "faixa_cromado_camaleao": [
+    4500,
+    7500
+   ]
+  },
+  "troca_junto": [],
+  "observacoes": null,
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-pelicula",
+  "categoria": "exterior",
+  "tipo": "pelicula_vidro",
+  "nome": "Película de vidro básica",
+  "descricao": "Serviço, faixa de guia de preço",
+  "loja": "Guia Envelopamento Decorativo",
+  "preco": null,
+  "unidade_preco": "serviço, carro completo, faixa",
+  "url": "https://envelopamentodecorativo.com.br/insulfilm-automotivo/",
+  "url_tipo": "guia",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    450,
+    750
+   ],
+   "faixa_nanoceramica": [
+    1400,
+    2800
+   ],
+   "transparencia_minima_pct": {
+    "para_brisa_e_dianteiros": 70,
+    "demais": 28
+   }
+  },
+  "troca_junto": [],
+  "observacoes": "Serviço, preço de guia. Transparência mínima citada em várias fontes: 70% no para-brisa e vidros dianteiros, 28% nos demais.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-lip-tg",
+  "categoria": "exterior",
+  "tipo": "lip",
+  "nome": "Lip/spoiler 3 peças black piano",
+  "descricao": "Polipropileno, 10 parafusos",
+  "loja": "General Car",
+  "preco": 218.68,
+  "unidade_preco": "kit (3 peças)",
+  "url": "https://www.generalcar.com.br/spoiler-parachoque-dianteiro-ou-traseiro-universal-3-pecas-black-piano",
+  "url_tipo": "produto",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "material": "polipropileno"
+  },
+  "troca_junto": [
+   "Furação do para-choque"
+  ],
+  "observacoes": "Preço de abril de 2026. Diminui a altura livre.",
+  "visto_em": "2026-12-26",
+  "conferir": false
+ },
+ {
+  "id": "bmw-lip-ajustavel",
+  "categoria": "exterior",
+  "tipo": "lip",
+  "nome": "Front lip ajustável black piano",
+  "descricao": "Lip universal",
+  "loja": "Mercado Livre (vários)",
+  "preco": 163.99,
+  "unidade_preco": "unidade",
+  "url": "https://lista.mercadolivre.com.br/front-lip-spoiler-universal",
+  "url_tipo": "lista",
+  "selo": "universal",
+  "visual3d": "sim",
+  "especificacoes": {
+   "faixa_preco": [
+    163.99,
+    217
+   ],
+   "cor": "black piano"
+  },
+  "troca_junto": [
+   "Furação do para-choque"
+  ],
+  "observacoes": "",
+  "visto_em": "2026-12-26",
+  "conferir": true
+ }
+]

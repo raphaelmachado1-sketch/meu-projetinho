@@ -1,0 +1,787 @@
+[
+ {
+  "id": "opa-roda-furacao",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "furacao",
+    "op": "!=",
+    "valor": "5x114,3"
+   }
+  ],
+  "texto": "Não monta: o Opala usa furação 5x114,3.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "opa-roda-pneu",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=",
+    "valor": 14
+   }
+  ],
+  "texto": "Aro diferente de 14 pede 4 pneus novos.",
+  "exige_tipos": [
+   "pneu"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "opa-roda-anel",
+  "nivel": "recomendado",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Meça o cubo do carro. Se o furo da roda for maior, use anel centralizador.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-pneu-aro",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pneu"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=campo",
+    "valor": "roda.aro"
+   }
+  ],
+  "texto": "Este pneu não serve no aro escolhido.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "opa-roda-sem-et",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "et",
+    "op": "==",
+    "valor": null
+   }
+  ],
+  "texto": "O anúncio não informa o ET. Peça à loja antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "opa-roda-larga",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "tala",
+    "op": ">=",
+    "valor": 8.5
+   }
+  ],
+  "texto": "Roda bem mais larga que a original (7 polegadas). Pode raspar no para-lama ou no amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-roda-fora",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "borda_externa_a_mais_mm",
+    "op": ">",
+    "valor": 10
+   }
+  ],
+  "texto": "A roda fica {borda_externa_a_mais_mm} mm mais para fora. Ela não pode passar do para-lama.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "opa-altura-legal",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "projeto.altura_livre_mm",
+    "op": "<",
+    "valor": 100
+   }
+  ],
+  "texto": "Abaixo de 100 mm do chão, não pode rodar na rua.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "alta"
+ },
+ {
+  "id": "opa-altura-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a altura: autorização do Detran, inspeção e altura no documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "opa-alinhamento",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar",
+   "braco_camber"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Faça alinhamento depois da montagem.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "opa-susp-uma",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Só cabe um tipo: mola, rosca ou ar.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-rosca-amort",
+  "nivel": "aviso",
+  "tipos": [
+   "rosca"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O kit de rosca já traz amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "amortecedor"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-intake-calor",
+  "nivel": "aviso",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Muda mais o som que a força. Proteja o filtro do calor e da água.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-intake-caixa",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O intake tira a caixa original: o filtro de caixa não é usado.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "filtro_inbox"
+  ],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "opa-turbo-embreagem",
+  "nivel": "recomendado",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Com mais força, a embreagem original tende a patinar.",
+  "exige_tipos": [
+   "embreagem"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "opa-turbo-risco",
+  "nivel": "aviso",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Motor original com turbo pede pressão baixa. Pressão mal acertada quebra motor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-turbo-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Aumentar potência mexe no documento. Consulte o Detran antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "opa-escape-silencio",
+  "nivel": "aviso",
+  "tipos": [
+   "abafador",
+   "escape_completo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mantenha o silenciador: escape barulhento dá multa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-farol-regular",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mascara_negra",
+   "angel_eyes"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Regule o facho depois da troca.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-lanterna-fume",
+  "nivel": "aviso",
+  "tipos": [
+   "lanterna_traseira"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Lente escura só vale na rua se for homologada.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-pelicula",
+  "nivel": "aviso",
+  "tipos": [
+   "pelicula_vidro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Transparência mínima: 70% no para-brisa e vidros da frente, 28% nos outros.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-cor-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a cor de mais da metade do carro: avise o Detran antes e atualize o documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-lip-altura",
+  "nivel": "aviso",
+  "tipos": [
+   "lip"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O lip raspa primeiro em lombada e rampa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-cinto-concha",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "cinto_competicao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Cinto de 4 pontos pede banco concha e fixação na estrutura.",
+  "exige_tipos": [
+   "banco_concha"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "opa-pinca-uma",
+  "nivel": "aviso",
+  "tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Escolha pintura ou capa de pinça.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-motor-41",
+  "nivel": "aviso",
+  "tipos": [
+   "coletor_dimensionado",
+   "comando",
+   "tampa_valvulas",
+   "radiador",
+   "kit_turbo",
+   "coletor_turbo",
+   "coletor_admissao",
+   "coletor_admissao_injecao",
+   "ignicao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Peça do 6 cilindros 4.1. Muitos Opalas saíram com o 4 cilindros 2.5, e nele não serve.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-acerto",
+  "nivel": "recomendado",
+  "tipos": [
+   "coletor_dimensionado",
+   "coletor_admissao",
+   "carburador_duplo",
+   "comando"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a entrada ou a saída de ar: refaça o acerto do carburador e do ponto.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-turbo-acerto",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Precisa de acerto de combustível e de ponto por quem faz turbo.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-coletor-turbo",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Coletor turbo pede turbina com o mesmo flange e downpipe.",
+  "exige_tipos": [
+   "turbina",
+   "downpipe"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "kit_turbo",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "opa-turbina-coletor",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "turbina"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A turbina precisa de um coletor com o mesmo flange.",
+  "exige_tipos": [
+   "coletor_turbo"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "opa-kit-sem-turbina",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "turbina_inclusa",
+    "op": "==",
+    "valor": false
+   }
+  ],
+  "texto": "Este kit vem sem a turbina: compre uma T3.",
+  "exige_tipos": [
+   "turbina"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "opa-kit-um",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Confirme no pedido tudo o que vem no kit. O coletor de turbo toma o lugar do 6x2 e do filtro esportivo.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "coletor_turbo",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-turbo-carb",
+  "nivel": "aviso",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Carburador com turbo precisa ser vedado para pressão, com bomba e dosador. Injeção é o caminho mais seguro.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-turbo-dupla",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Com turbo, use um carburador só ou injeção.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "carburador_duplo",
+   "coletor_admissao"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-inj-modulo",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_admissao_injecao"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "modulo",
+    "op": "==",
+    "valor": null
+   }
+  ],
+  "texto": "O coletor de injeção pede módulo programável e bomba de combustível.",
+  "exige_tipos": [
+   "injecao_programavel",
+   "bomba"
+  ],
+  "conflita_tipos": [
+   "carburador_duplo",
+   "coletor_admissao"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "opa-inj-carb",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_admissao_injecao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A injeção toma o lugar do carburador. Precisa de acerto em dinamômetro ou na rua.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "carburador_duplo",
+   "coletor_admissao"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-dim-duplo",
+  "nivel": "aviso",
+  "tipos": [
+   "coletor_dimensionado"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O 6x2 termina em dois canos. Combine com escape duplo.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-dupla",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_admissao"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "dupla",
+    "op": "==",
+    "valor": true
+   }
+  ],
+  "texto": "Coletor para dois carburadores pede dois 446 iguais e sincronizados.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-disco-tras",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_freio_traseiro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Disco atrás muda o equilíbrio da freada e o freio de mão. Monte com quem já fez.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-vinil",
+  "nivel": "aviso",
+  "tipos": [
+   "vinil_teto"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Vinil segura água na chapa. Trate a ferrugem antes de colar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-faixa-uma",
+  "nivel": "aviso",
+  "tipos": [
+   "faixa"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Aplique a faixa em pintura lisa e curada.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "faixa"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-scoop-capo",
+  "nivel": "aviso",
+  "tipos": [
+   "scoop"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Abrir o capô enfraquece a chapa. Se for só visual, cole sem cortar.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "capo"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "opa-gaiola",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "gaiola"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Gaiola na rua, sem capacete, machuca a cabeça. Use só em pista, com banco concha e cinto.",
+  "exige_tipos": [
+   "banco_concha",
+   "cinto_competicao"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "opa-dana",
+  "nivel": "aviso",
+  "tipos": [
+   "blocante"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O eixo muda furo, freio e cardã. Meça o seu antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ }
+]

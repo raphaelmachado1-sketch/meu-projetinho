@@ -1,0 +1,6307 @@
+[
+{
+"id": "roda-m28-15-prata",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M28 aro 15 prata",
+"descricao": "Raios finos em V, estilo CI-R, 15x6",
+"loja": "Rodas e Cia",
+"preco": 2469.05,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasecia.com.br/jogo-de-roda-kr-m28-bbs.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 13.3,
+"borda_interna_a_mais_mm": -0.7,
+"m3d": "v"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Escolher a versão 4x100 no pedido: o modelo também existe em 4x98, 4x108 e 5x100. Outras lojas: de 2.823 a 2.990.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m28-15-gloss",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M28 aro 15 grafite",
+"descricao": "A mesma M28 na cor Gloss Shadow",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://ceriollirodasepneus.com.br/produtos/jogo-de-rodas-aro154x100-bbs-ci-r-m28-krmai-liga-leve-cor-gloss-shadow-g4a6/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor3d": "#3b3d41",
+"borda_externa_a_mais_mm": 13.3,
+"borda_interna_a_mais_mm": -0.7,
+"m3d": "v"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Tala e ET vêm do mesmo modelo em outra loja: confirmar.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-te37-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Réplica estilo TE37 aro 15",
+"descricao": "Seis raios grossos, 15x6",
+"loja": "Mercado Livre",
+"preco": 2427.0,
+"unidade_preco": "jogo (4 rodas), com 9% de desconto; cheio 2667",
+"url": "https://lista.mercadolivre.com.br/rodas-aro-15-4x100",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"furacao": "4x100",
+"et": null,
+"cor3d": "#2b2c2f",
+"m3d": "te"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Preço de um anúncio de lista: pode sumir. Preferir tala 6. A Krmai K57, parecida, é 15x7,5 ET32: sai 38 mm a mais que a original, provável que passe do para-lama. Conferir selo do Inmetro.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-rpf1-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Rodera RPF1 aro 15x7 preta",
+"descricao": "Seis raios duplos, desenho da RPF1, 4x100",
+"loja": "Magazine Luiza",
+"preco": 3689.4,
+"unidade_preco": "jogo (4 rodas), no Pix",
+"url": "https://www.magazineluiza.com.br/busca/rodas+15+polegadas/",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": null,
+"furacao": "4x100",
+"cor3d": "#141416",
+"m3d": "rpf"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "ET não informado: sem ele não dá para saber quanto a roda sai para fora. Outro anúncio do mesmo jogo: 3.823,88.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-r81-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai R81 aro 15",
+"descricao": "Desenho da roda do Etios Cross/Platinum, 4x100",
+"loja": "Rodolfo Rodas",
+"preco": 2320.2,
+"unidade_preco": "jogo (4 rodas), com 10% de desconto; cheio 2578",
+"url": "https://www.rodolforodas.com.br/MLB-5293158354-4-rodas-krmai-r81-aro-15-4100-etios-yaris-corolla-4-furos-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"furacao": "4x100",
+"tala": null,
+"et": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Anúncio cita Etios sem ano. Tala e ET não informados. No Magalu o mesmo modelo estava por 1.916,55.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-s24-16-preta",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai S24 aro 16 preto diamantado",
+"descricao": "Modelo do Yaris, 16x6, 4x100",
+"loja": "Rodas Online Shop",
+"preco": 2469.0,
+"unidade_preco": "jogo (4 rodas), com bicos",
+"url": "https://www.rodasonlineshop.com.br/MLB-2647596207-4-rodas-toyota-yaris-etios-aro-16-s24-4x100-bicos-gratis-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 16,
+"tala": 6,
+"et": 36,
+"furacao": "4x100",
+"acabamentos_fabricante": [
+"preto diamantado",
+"grafite diamantado",
+"grafite fosco diamantado"
+],
+"peso_kg_roda": 12,
+"borda_externa_a_mais_mm": 15.3,
+"borda_interna_a_mais_mm": -2.7,
+"pneu_id": "pneu-195-50-16-westlake"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)",
+"4 pneus aro 16"
+],
+"observacoes": "O fabricante lista 16x6 ET36, sem versão prata.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-s49-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai S49 Altis aro 17",
+"descricao": "Desenho Corolla Altis para Etios/Yaris/City",
+"loja": "Rodas de Liga Leve",
+"preco": 3491.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-s49-altis-aro-17-4x100-toyota-etios-yaris-honda-city",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0,
+"pneu_id": "pneu-205-40-17-pirelli"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)",
+"4 pneus aro 17"
+],
+"observacoes": "Pela conta, fica 24 mm mais para fora e 14 mm mais para dentro que a original: medir folga para o para-lama e o amortecedor. Outras lojas: de 3.242 a 4.189.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pneu-185-60-15-westlake",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Westlake RP18 185/60 R15",
+"descricao": "Diâmetro externo: 603 mm, medida de fábrica",
+"loja": "Pneus.org (comparador)",
+"preco": 904.0,
+"unidade_preco": "jogo de 4, calculado (cada pneu 226,00)",
+"url": "https://www.pneus.org/pneu-185-60-r15-westlake-rp18",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "185/60 R15",
+"preco_unitario": 226.0,
+"diametro_mm": 603.0,
+"diferenca_diametro_pct": 0.0,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pneu-185-60-15-pirelli",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Pirelli 185/60 R15",
+"descricao": "Diâmetro externo: 603 mm, medida de fábrica",
+"loja": "Pneus.org (comparador)",
+"preco": 1639.96,
+"unidade_preco": "jogo de 4, calculado (cada pneu 409,99)",
+"url": "https://www.pneus.org/pneu-185-60-r15-pirelli",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "185/60 R15",
+"preco_unitario": 409.99,
+"diametro_mm": 603.0,
+"diferenca_diametro_pct": 0.0,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Conferir índice de carga e velocidade no manual. Preço médio visto: 587,62 por pneu.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pneu-195-55-15-pirelli",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Pirelli 195/55 R15",
+"descricao": "Diâmetro externo: 595,5 mm (-1,2%)",
+"loja": "Pneus.org (comparador)",
+"preco": 1912.0,
+"unidade_preco": "jogo de 4, calculado (cada pneu 478,00)",
+"url": "https://www.pneus.org/pneu-195-55-r15-pirelli",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/55 R15",
+"preco_unitario": 478.0,
+"diametro_mm": 595.5,
+"diferenca_diametro_pct": -1.2,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pneu-195-50-16-westlake",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Westlake 195/50 R16",
+"descricao": "Diâmetro externo: 601,4 mm (-0,3%)",
+"loja": "Pneus.org (comparador)",
+"preco": 1452.44,
+"unidade_preco": "jogo de 4, calculado (cada pneu 363,11)",
+"url": "https://www.pneus.org/pneu-195-50-r16-westlake-84v",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/50 R16",
+"preco_unitario": 363.11,
+"diametro_mm": 601.4,
+"diferenca_diametro_pct": -0.3,
+"aro": 16
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Conferir índice de carga e velocidade no manual. ",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pneu-205-40-17-pirelli",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Pirelli 205/40 R17",
+"descricao": "Diâmetro externo: 595,8 mm (-1,2%)",
+"loja": "Pneus.org (comparador)",
+"preco": 2196.0,
+"unidade_preco": "jogo de 4, calculado (cada pneu 549,00)",
+"url": "https://www.pneus.org/pneu-205-40-r17-pirelli",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "205/40 R17",
+"preco_unitario": 549.0,
+"diametro_mm": 595.8,
+"diferenca_diametro_pct": -1.2,
+"aro": 17
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-pintura-servico",
+"categoria": "pintura_roda",
+"tipo": "pintura_roda",
+"nome": "Pintura e desempeno de rodas aro 15",
+"descricao": "Serviço em Belo Horizonte, preço inicial",
+"loja": "Anunciante OLX (BH)",
+"preco": 550.0,
+"unidade_preco": "serviço, jogo de 4 rodas, 'a partir de'",
+"url": "https://mg.olx.com.br/belo-horizonte-e-regiao/servicos/desempeno-pintura-de-rodas-liga-leve-aro-diversos-615088818",
+"url_tipo": "servico",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15
+},
+"troca_junto": [
+"Desmontar pneus e balancear de novo"
+],
+"observacoes": "Preço de anúncio antigo de Belo Horizonte, só referência: pedir orçamento local.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-envelop-liquido",
+"categoria": "pintura_roda",
+"tipo": "pintura_roda",
+"nome": "Kit 4 sprays de envelopamento líquido preto fosco",
+"descricao": "Película removível, 4 latas de 400 ml; uma lata cobre uma roda aro 15, segundo o anúncio",
+"loja": "Mercado Livre",
+"preco": 337.72,
+"unidade_preco": "kit (4 latas)",
+"url": "https://produto.mercadolivre.com.br/MLB-1824378745-kit-4-spray-de-envelopamento-liquido-preto-fosco-s10-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"volume_ml": 400,
+"latas": 4
+},
+"troca_junto": [
+"Limpeza e mascaramento"
+],
+"observacoes": "O título cita S10; é spray genérico.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "mola-redcoil",
+"categoria": "suspensao",
+"tipo": "mola_esportiva",
+"nome": "Molas Red Coil RC-803 Etios Hatch",
+"descricao": "4 molas; hatch, todos os anos",
+"loja": "Red Coil (site oficial)",
+"preco": 753.16,
+"unidade_preco": "kit (4 molas)",
+"url": "https://redcoil.com.br/produto/toyota-etios-hatch-todos-kit-mola-esportiva-red-coil-rc-803/",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"rebaixa_dianteira_mm": null,
+"rebaixa_traseira_mm": null,
+"rebaixa_geral_mm": "40 a 60 (fabricante); 40 a 50 (revendedor)",
+"codigo": "RC-803",
+"rebaixa_3d_mm": {
+"dianteira": 45,
+"traseira": 35
+}
+},
+"troca_junto": [
+"Batentes e coifas",
+"Alinhamento",
+"Amortecedores, se gastos"
+],
+"observacoes": "Código do hatch: RC-803 (RC-804 é do sedã). Fabricante fala em 4 a 6 cm: se baixar mais que 50 mm, pode ficar abaixo do mínimo legal de 100 mm. Nenhuma fonte separa frente e traseira.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "mola-jj",
+"categoria": "suspensao",
+"tipo": "mola_esportiva",
+"nome": "Molas esportivas JJ Especiais",
+"descricao": "Baixa cerca de 50 mm na frente e atrás, segundo a loja",
+"loja": "JJ Especiais",
+"preco": 531,
+"unidade_preco": "kit",
+"url": "https://www.jjespeciais.com.br/Molas-esportivas/ESPORTIVAS/esportivas-etios-2013-___1494962-SIT.html",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"rebaixa_dianteira_mm": 50,
+"rebaixa_traseira_mm": 50,
+"rebaixa_3d_mm": {
+"dianteira": 50,
+"traseira": 50
+}
+},
+"troca_junto": [
+"Batentes e coifas",
+"Alinhamento",
+"Amortecedores, se gastos"
+],
+"observacoes": "Página parecia antiga: confirme se ainda vende e o preço. Um comprador comentou que a traseira ficou mais alta que a frente.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "rosca-sport",
+"categoria": "suspensao",
+"tipo": "rosca",
+"nome": "Rosca Sport Macaulay Etios",
+"descricao": "Altura regulável, kit completo",
+"loja": "Macaulay",
+"preco": 1191.78,
+"unidade_preco": "kit completo, no Pix",
+"url": "https://macaulay.com.br/produto/suspensao-rosca-sport-etios-kit-completo/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50
+},
+"troca_junto": [
+"Alinhamento a cada mudança de altura",
+"Batentes e coxins, se gastos"
+],
+"observacoes": "O anúncio não diz o ano do carro. Faixa de regulagem não informada.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "rosca-slim",
+"categoria": "suspensao",
+"tipo": "rosca",
+"nome": "Rosca Slim Macaulay Etios",
+"descricao": "4 amortecedores, 4 molas, 4 flanges e tubos com rosca",
+"loja": "Macaulay",
+"preco": 1577.57,
+"unidade_preco": "kit completo; 1340,93 no Pix",
+"url": "https://macaulay.com.br/produto/suspensao-regulavel-slim-etios-kit-completo/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"rebaixa_max_mm": 180,
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50
+},
+"troca_junto": [
+"Alinhamento a cada mudança de altura",
+"Batentes e coxins, se gastos"
+],
+"observacoes": "Anúncio parecia antigo: confirme o preço. 'Até 18 cm' é alegação da loja e é o curso máximo, não altura de uso.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "ar-universal",
+"categoria": "suspensao",
+"tipo": "suspensao_ar",
+"nome": "Kit suspensão a ar universal",
+"descricao": "Compressor, válvulas, bolsas e controle",
+"loja": "Mercado Livre",
+"preco": null,
+"unidade_preco": "kit, faixa vista 1690 a 4250",
+"url": "https://lista.mercadolivre.com.br/kit-suspens%C3%A3o-a-ar-universal",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"faixa_preco": [
+1690,
+4250
+],
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50,
+"instalacao_faixa": [
+800,
+1500
+]
+},
+"troca_junto": [
+"Bolsas e suportes adaptados ao Etios",
+"Reservatório no porta-malas",
+"Regularização da suspensão"
+],
+"observacoes": "Nenhum kit pronto para Etios encontrado.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "amort-cofap",
+"categoria": "suspensao",
+"tipo": "amortecedor",
+"nome": "Kit 4 amortecedores Cofap Turbogás",
+"descricao": "Etios 2013 a 2018, com kit de batentes",
+"loja": "Hiper Varejo",
+"preco": 1385.15,
+"unidade_preco": "kit (4), no Pix",
+"url": "https://hipervarejo.com.br/4-amortecedor-etios-2013-a-2018-dianteiro-traseiro-cofap-turbogas-e-kit/p",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [
+"Coxins e batentes",
+"Alinhamento"
+],
+"observacoes": "Reposição, na altura original.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "tinta-pinca-colorgin",
+"categoria": "freios",
+"tipo": "pintura_pinca",
+"nome": "Spray pinça vermelho Colorgin 300 ml",
+"descricao": "Spray para pintar pinças e tambores",
+"loja": "Mercado Livre",
+"preco": 58.3,
+"unidade_preco": "lata",
+"url": "https://lista.mercadolivre.com.br/tinta-spray-pintura-de-pinca-de-freio-e-tambor",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "vermelho"
+},
+"troca_junto": [
+"Limpeza e mascaramento do disco e mangueiras"
+],
+"observacoes": "Várias listas parecidas; não foi possível ligar o preço a um anúncio.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "disco-hipper",
+"categoria": "freios",
+"tipo": "disco",
+"nome": "Par de discos Hipper HF513",
+"descricao": "Dianteiro ventilado, Etios 1.3/1.5 2013 a 2018",
+"loja": "Hiper Varejo",
+"preco": 334.89,
+"unidade_preco": "par dianteiro, no Pix",
+"url": "https://hipervarejo.com.br/par-disco-freio-etios-1-3-1-5-2013-a-2018-dianteiro-ventilado-hipper-freios/p",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"tipo": "liso ventilado",
+"posicao": "dianteiro"
+},
+"troca_junto": [
+"Pastilhas dianteiras novas",
+"Assentamento das pastilhas"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pastilha-frasle",
+"categoria": "freios",
+"tipo": "pastilha",
+"nome": "Pastilha Fras-le dianteira",
+"descricao": "Etios Sedan 1.5 16V após 2012",
+"loja": "BrunoCar",
+"preco": 152.88,
+"unidade_preco": "jogo dianteiro",
+"url": "https://www.brunocar.com.br/jogo-pastilha-freio-dianteiro-etios-sedan-15-apos-2012",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"posicao": "dianteiro"
+},
+"troca_junto": [
+"Verificar espessura dos discos"
+],
+"observacoes": "Anunciada para o sedã. Confirmar no hatch.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "farol-led-h4",
+"categoria": "luzes",
+"tipo": "lampada_led",
+"nome": "Kit LED H4 Etios 2013 a 2016",
+"descricao": "2 lâmpadas H4 (baixo e alto juntos) e 2 de farolete",
+"loja": "Golden Partes",
+"preco": 139.8,
+"unidade_preco": "kit (2 H4 + 2 faroletes); 125,82 no Pix em outras lojas",
+"url": "https://www.goldenpartes.com.br/product-page/kit-l%C3%A2mpadas-super-led-farol-alto-baixo-etios-2013-%C3%A0-2016",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"encaixe": "H4",
+"funcao": "baixo e alto"
+},
+"troca_junto": [
+"Regular o facho"
+],
+"observacoes": "Irregular na rua: a Resolução Contran 970/2022, art. 11, veda trocar a tecnologia da lâmpada, segundo o Portal do Trânsito. Farol usa H4 única para baixo e alto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "farol-crystal",
+"categoria": "luzes",
+"tipo": "lampada_halogena",
+"nome": "Philips Crystal Vision H4",
+"descricao": "Halógena mais branca, 4300K",
+"loja": "Magazine Luiza",
+"preco": null,
+"unidade_preco": "visto a 189,90, sem dizer se é unidade ou par",
+"url": "https://www.magazineluiza.com.br/busca/lampada+super+branca+philips+h4/",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"encaixe": "H4",
+"temperatura_k": 4300,
+"preco_visto": 189.9
+},
+"troca_junto": [
+"Regular o facho"
+],
+"observacoes": "Há versão de moto com nome igual e preço menor.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "farol-mascara-negra",
+"categoria": "luzes",
+"tipo": "mascara_negra",
+"nome": "Par de faróis máscara negra Etios 2013 a 2019",
+"descricao": "Interior do farol escuro",
+"loja": "Mercado Livre (On Action)",
+"preco": 499.84,
+"unidade_preco": "par; cerca de 446,19 com desconto",
+"url": "https://www.mercadolivre.com.br/loja/on-action",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"encaixe": "H4 (a confirmar)"
+},
+"troca_junto": [
+"Regular o facho",
+"Lâmpadas, se não vierem"
+],
+"observacoes": "Outros pares até 1.300.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "seta-sequencial",
+"categoria": "luzes",
+"tipo": "seta_lateral",
+"nome": "Par de setas sequenciais de para-lama",
+"descricao": "Pisca lateral LED, Etios",
+"loja": "Americanas Empresas",
+"preco": 119.53,
+"unidade_preco": "par, no Pix",
+"url": "https://empresas.americanas.com.br/produto/7482851241/par-de-pisca-seta-sequencial-toyota-etios-para-lama-led-luz",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"tipo": "LED"
+},
+"troca_junto": [],
+"observacoes": "Encaixe anunciado, ano a confirmar.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "lanterna-fume",
+"categoria": "luzes",
+"tipo": "lanterna_fume",
+"nome": "Lanterna traseira fumê hatch 2012 a 2016",
+"descricao": "Reposição com lente fumê",
+"loja": "Fuscão Branco",
+"preco": 644.28,
+"unidade_preco": "par, calculado (cada lado 322,14)",
+"url": "https://www.fuscaobranco.com.br/iluminacao/lanternas/lanterna-traseira/lanterna-traseira-etios-hatch-2012-2013-2014-2015-2016-fume",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"tipo": "fumê",
+"preco_unitario": 322.14
+},
+"troca_junto": [
+"Lâmpadas, se não vierem"
+],
+"observacoes": "O total já conta os dois lados. Conferir se a lente tem homologação antes de usar na rua.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "placa-led",
+"categoria": "luzes",
+"tipo": "luz_placa",
+"nome": "Par LED T10 canbus Etios",
+"descricao": "5 LEDs, para placa e teto",
+"loja": "Mercado Livre",
+"preco": 34.1,
+"unidade_preco": "par",
+"url": "https://produto.mercadolivre.com.br/MLB-948723037-par-led-pingo-t10-5leds-com-canbus-toyota-etios-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"encaixe": "T10 (W5W)"
+},
+"troca_junto": [],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "scoop-amazon",
+"categoria": "exterior",
+"tipo": "scoop",
+"nome": "Scoop universal de capô (decorativo)",
+"descricao": "Tomada de ar preta, fita dupla face",
+"loja": "Amazon Brasil",
+"preco": 81.41,
+"unidade_preco": "unidade",
+"url": "https://www.amazon.com.br/Entrada-Esportivo-Universal-Tomada-Superior/dp/B0GT3Z9BNW",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "ABS",
+"fixacao": "fita dupla face"
+},
+"troca_junto": [
+"Vedação e pintura, se quiser na cor"
+],
+"observacoes": "Só decorativo: colado, sem abertura no capô.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "aero-universal",
+"categoria": "exterior",
+"tipo": "aerofolio",
+"nome": "Aerofólio universal acrílico para hatch",
+"descricao": "Autocolante, transparente ou black piano",
+"loja": "Mercado Livre",
+"preco": null,
+"unidade_preco": "unidade, faixa",
+"url": "https://lista.mercadolivre.com.br/aerofolio-etios",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"faixa_preco": [
+215.95,
+264.37
+]
+},
+"troca_junto": [],
+"observacoes": "Só há faixa de preço.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "lip-tgpoli",
+"categoria": "exterior",
+"tipo": "lip",
+"nome": "Lip/spoiler 3 peças black piano",
+"descricao": "Polipropileno, 10 parafusos",
+"loja": "General Car",
+"preco": 218.68,
+"unidade_preco": "kit (3 peças)",
+"url": "https://www.generalcar.com.br/spoiler-parachoque-dianteiro-ou-traseiro-universal-3-pecas-black-piano",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "polipropileno"
+},
+"troca_junto": [
+"Furação do para-choque"
+],
+"observacoes": "Preço de abril de 2026. Diminui a altura livre.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "saia-original",
+"categoria": "exterior",
+"tipo": "saia",
+"nome": "Saia lateral original Toyota hatch",
+"descricao": "Etios até 2014, segundo o anúncio",
+"loja": "Mercado Livre",
+"preco": null,
+"unidade_preco": "visto a 795,99, sem dizer se é um lado ou o par",
+"url": "https://produto.mercadolivre.com.br/MLB-1272205257-saia-lateral-etios-hatch-original-toyota-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"preco_visto": 795.99
+},
+"troca_junto": [
+"12 presilhas (33,90 na Clickpresilhas)",
+"Pintura, se vier sem cor"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "saia-tgpoli",
+"categoria": "exterior",
+"tipo": "saia",
+"nome": "Spoiler lateral TG Poli",
+"descricao": "Preto acetinado com prata",
+"loja": "Jocar",
+"preco": 472.0,
+"unidade_preco": "par; 424,80 no Pix",
+"url": "https://www.jocar.com.br/toyota/etios/acessorios/spoiler-lateral/",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Furação e ajuste"
+],
+"observacoes": "A própria loja marca como universal.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "difusor-amazon",
+"categoria": "exterior",
+"tipo": "difusor",
+"nome": "Difusor traseiro de três aletas",
+"descricao": "ABS, fita e 6 parafusos",
+"loja": "Amazon Brasil",
+"preco": 167.55,
+"unidade_preco": "unidade",
+"url": "https://www.amazon.com.br/Difusor-Para-choque-Traseiro-Material-Universal/dp/B0D178CYRP",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "ABS"
+},
+"troca_junto": [
+"Furação do para-choque"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "grade-blackpiano",
+"categoria": "exterior",
+"tipo": "grade",
+"nome": "Grade dianteira black piano 2013 a 2017",
+"descricao": "Troca a grade cromada",
+"loja": "House Auto Parts",
+"preco": 199.8,
+"unidade_preco": "unidade",
+"url": "https://www.houseautoparts.com.br/MLB-3370641803-grade-dianteira-toyota-etios-13-14-15-16-17-black-piano-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Emblema, se não vier"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "retro-capa",
+"categoria": "exterior",
+"tipo": "capa_retrovisor",
+"nome": "Capa de retrovisor preta texturizada",
+"descricao": "Etios 2012/2013, lado à escolha",
+"loja": "Radar Distribuidora",
+"preco": 146.2,
+"unidade_preco": "par, calculado (cada lado 73,10)",
+"url": "https://www.radardistribuidora.com.br/produtos/capa-retrovisor-etios-2012-2013-preta-texturizado-metagal/",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"preco_unitario": 73.1
+},
+"troca_junto": [],
+"observacoes": "Jocar tem capa lisa a 40,50 a unidade. Capa em fibra de carbono não foi encontrada.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "antena-shark",
+"categoria": "exterior",
+"tipo": "antena",
+"nome": "Antena tubarão receptiva AM/FM",
+"descricao": "Anúncio cita Etios",
+"loja": "Mercado Livre",
+"preco": 52.99,
+"unidade_preco": "unidade; 47,69 com desconto",
+"url": "https://produto.mercadolivre.com.br/MLB-1294303556-antena-shark-tubaro-receptiva-amfm-toyota-etios-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"material": "ABS"
+},
+"troca_junto": [
+"Pintura, se quiser na cor"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pelicula-fume",
+"categoria": "exterior",
+"tipo": "pelicula_vidro",
+"nome": "Película de vidro básica, hatch compacto",
+"descricao": "Serviço, faixa de guia de preço",
+"loja": "Guia Envelopamento Decorativo",
+"preco": null,
+"unidade_preco": "serviço, carro completo, faixa",
+"url": "https://envelopamentodecorativo.com.br/insulfilm-automotivo/",
+"url_tipo": "guia",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"faixa_preco": [
+450,
+750
+],
+"faixa_nanoceramica": [
+1400,
+2800
+],
+"transparencia_minima_pct": {
+"para_brisa_e_dianteiros": 70,
+"demais": 28
+}
+},
+"troca_junto": [],
+"observacoes": "Serviço, preço de guia. Transparência mínima citada em várias fontes: 70% no para-brisa e vidros dianteiros, 28% nos demais.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pintura-troca-cor",
+"categoria": "pintura_envelopamento",
+"tipo": "pintura",
+"nome": "Pintura com mudança de cor",
+"descricao": "Inclui vãos, batentes e porta-malas",
+"loja": "Guia Autocidade",
+"preco": null,
+"unidade_preco": "serviço, faixa",
+"url": "https://autocidade.com/guia/quanto-custa-pintar-o-carro",
+"url_tipo": "guia",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"faixa_preco": [
+5000,
+15000
+]
+},
+"troca_junto": [
+"Atualizar a cor no documento (Detran)"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "envelopamento",
+"categoria": "pintura_envelopamento",
+"tipo": "envelopamento",
+"nome": "Envelopamento completo, hatch compacto",
+"descricao": "Vinil fosco ou brilho",
+"loja": "Guia TorqueBrief",
+"preco": null,
+"unidade_preco": "serviço, faixa",
+"url": "https://torquebrief.com/2026/03/20/quanto-custa-envelopar-um-carro/",
+"url_tipo": "guia",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"faixa_preco": [
+2500,
+7000
+],
+"faixa_fosco_ou_brilho": [
+2500,
+4000
+],
+"faixa_cromado_camaleao": [
+4500,
+7500
+]
+},
+"troca_junto": [],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "faixa-et3",
+"categoria": "pintura_envelopamento",
+"tipo": "faixa",
+"nome": "Faixa lateral adesiva ET3 Etios Hatch",
+"descricao": "Kit para os dois lados, cores à escolha",
+"loja": "X11Auto",
+"preco": 76.0,
+"unidade_preco": "kit (2 lados); 72,20 no boleto",
+"url": "https://x11auto.lojaintegrada.com.br/produto/adesivo-lateral-etios-hatch-et3-toyota-faixa-colante-fita.html",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "faixa-decalx",
+"categoria": "pintura_envelopamento",
+"tipo": "faixa",
+"nome": "Faixa lateral Sport Etios Hatch",
+"descricao": "Vinil 3M preto fosco, 12 cm de largura",
+"loja": "Decalx",
+"preco": 103.79,
+"unidade_preco": "kit",
+"url": "https://www.decalx.com.br/MLB-837649977-adesivo-faixa-lateral-toyota-etios-hatch-sport-3m-etios5-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"largura_cm": 12
+},
+"troca_junto": [],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "esc-amam",
+"categoria": "escape",
+"tipo": "abafador",
+"nome": "Abafador esportivo Amam",
+"descricao": "Etios 1.5 16V 2013 a 2021, ponteira cromada",
+"loja": "Webescap",
+"preco": 221.98,
+"unidade_preco": "unidade",
+"url": "https://www.webescap.net/MLB-3690422029-escapamento-abafador-esportivo-etios-15-16v-2013-a-2021-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Abraçadeiras e coxins de borracha",
+"Conferir ruído permitido"
+],
+"observacoes": "Anúncio não reencontrado: confirme se ainda vende e se serve no hatch.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "esc-traseira",
+"categoria": "escape",
+"tipo": "abafador",
+"nome": "Traseira esportiva para o hatch",
+"descricao": "Etios Hatch 2012 a 2022",
+"loja": "LMR Distribuidora",
+"preco": 329.99,
+"unidade_preco": "unidade",
+"url": "https://www.loja.lmrdistribuidora.com.br/escape-descarga-abafador-traseira-esportivo-toyota-etios-hatch-de-2012-at-2022",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Abraçadeiras e coxins de borracha",
+"Conferir ruído permitido"
+],
+"observacoes": "Anúncio não reencontrado: confirme se ainda vende.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "ponteira-dupla",
+"categoria": "escape",
+"tipo": "ponteira",
+"nome": "Ponteira dupla inox",
+"descricao": "Serve em tubo de 43 a 61 mm",
+"loja": "Mercado Livre",
+"preco": 139.55,
+"unidade_preco": "unidade, com 5% de desconto",
+"url": "https://produto.mercadolivre.com.br/MLB-1457833258-ponteira-dupla-escapamento-esportivo-aco-inox-promoco-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"diametro_mm": "43 a 61",
+"material": "inox",
+"forma3d": 2
+},
+"troca_junto": [
+"Medir o tubo do carro"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "esc-valvula",
+"categoria": "escape",
+"tipo": "valvula_escape",
+"nome": "Difusor de escape THO com controle",
+"descricao": "Válvula eletrônica inox 304, abre e fecha por controle",
+"loja": "Mercado Livre",
+"preco": 650.0,
+"unidade_preco": "unidade",
+"url": "https://www.mercadolivre.com.br/difusor-escape-esportivo-toyota-etios-sedan-2--inox-controle/up/MLBU1456222130",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"material": "inox 304",
+"diametro_pol": 2
+},
+"troca_junto": [
+"Corte e solda no tubo",
+"Abraçadeiras e coxins de borracha",
+"Conferir ruído permitido"
+],
+"observacoes": "Anúncio do Etios sedã, 2 polegadas. No hatch exige corte e solda.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "filtro-kn-rg1001",
+"categoria": "motor_aspirado",
+"tipo": "intake",
+"nome": "Filtro cônico K&N RG-1001RD",
+"descricao": "Só o filtro: o tubo é feito sob medida",
+"loja": "Lap7",
+"preco": 469.99,
+"unidade_preco": "unidade; 422,99 no Pix",
+"url": "https://www.lap7.com.br/filtro-de-ar-esportivo-conico-kn-vermelho-rg-1001rd",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"boca_mm": 76,
+"tubo": false
+},
+"troca_junto": [
+"Tubo de admissão sob medida",
+"Suporte do sensor MAF, se o carro usar",
+"Proteção contra calor e água"
+],
+"observacoes": "Filtro universal, não é kit pronto para Etios: precisa de tubo e suporte sob medida. Outra loja: 414,32.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "filtro-inflow",
+"categoria": "motor_aspirado",
+"tipo": "filtro_inbox",
+"nome": "Filtro inbox Inflow HPF7400",
+"descricao": "Lavável, no lugar do filtro original; Etios 1.3/1.5 16V 2013 a 2016",
+"loja": "Tuning Parts",
+"preco": 268.41,
+"unidade_preco": "unidade; cheio 383,44",
+"url": "https://www.tuningparts.com.br/filtro-ar-esportivo/etios/",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "HPF7400"
+},
+"troca_junto": [],
+"observacoes": "Único filtro inbox com aplicação declarada para 2013 a 2016. O HPF7410 é de 2017 em diante.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "velas-ngk",
+"categoria": "motor_aspirado",
+"tipo": "vela",
+"nome": "Jogo de velas NGK Laser Iridium DILFR6D11D",
+"descricao": "Etios 1.3/1.5 16V 09/2012 a 04/2016",
+"loja": "Mira Car",
+"preco": 424.1,
+"unidade_preco": "jogo (4)",
+"url": "https://www.miracarautopecas.com.br/ignicao/jogo-de-vela-de-ignicao/jogo-de-vela-do-etios-1-3-1-5-16v",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "DILFR6D11D"
+},
+"troca_junto": [],
+"observacoes": "É a vela de fábrica: manutenção, não ganho. Outra loja: 475,90.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "remap-ep",
+"categoria": "motor_aspirado",
+"tipo": "remap",
+"nome": "Remap Etios 1.3/1.5 2013 a 2016",
+"descricao": "Reprogramação da central original",
+"loja": "Engenharia da Preparação",
+"preco": 1400.0,
+"unidade_preco": "serviço",
+"url": "https://engenhariadapreparacao.com.br/produtos/etios/",
+"url_tipo": "servico",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [
+"Velas e filtro em dia"
+],
+"observacoes": "Pedir gráfico de dinamômetro antes e depois.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "ft450",
+"categoria": "motor_aspirado",
+"tipo": "injecao_programavel",
+"nome": "FuelTech FT450",
+"descricao": "Injeção programável",
+"loja": "FuelTech Brasil",
+"preco": 3690.0,
+"unidade_preco": "unidade, promocional; cheio 4390",
+"url": "https://www.fueltech.com.br/collections/vcus-1",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [
+"Chicote (459 com 3 m, ligação em aberto)",
+"Acerto em dinamômetro",
+"Sonda wideband"
+],
+"observacoes": "Preço de promoção: pode ter voltado a 4.390. O motor de 2013 (96,5 cv) não é o Dual VVT-i de 2017. Confirmar com a FuelTech o controle do acelerador eletrônico.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-r3843",
+"categoria": "turbo",
+"tipo": "turbina",
+"nome": "Turbina Master Power R384-3 com kit de lubrificação",
+"descricao": "Turbina pequena, flange T25",
+"loja": "M3 Performance",
+"preco": 3049.9,
+"unidade_preco": "kit",
+"url": "https://www.m3performance.com.br/MLB-3316199813-turbina-r384-3-master-power-t25-kit-de-lubrificaco-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"flange": "T25"
+},
+"troca_junto": [
+"Coletor turbo sob medida",
+"Linha de óleo e retorno",
+"Escape novo a partir da turbina"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-coletor",
+"categoria": "turbo",
+"tipo": "coletor_turbo",
+"nome": "Cano da saída do motor até a turbina, sob medida",
+"descricao": "Uma saída só: o coletor já faz parte do cabeçote",
+"loja": "Sob medida em oficina",
+"preco": null,
+"unidade_preco": "orçamento",
+"url": null,
+"url_tipo": "nenhuma",
+"selo": "sob_medida",
+"visual3d": "sim",
+"especificacoes": {
+"flange": "T25"
+},
+"troca_junto": [],
+"observacoes": "No Etios 1.5 os quatro cilindros se juntam dentro do cabeçote. Peça na oficina uma flange igual à da saída original, um cano até a flange T25 e a tomada da wastegate.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-wg-espirro",
+"categoria": "turbo",
+"tipo": "valvulas_turbo",
+"nome": "Kit válvula de prioridade e alívio Beep Turbo",
+"descricao": "Espirro e wastegate padrão Larus",
+"loja": "Full Turbos",
+"preco": 465.0,
+"unidade_preco": "kit (2 válvulas)",
+"url": "https://www.fullturbos.com.br/MLB-1756644164-valvula-prioridade-espirro-alivio-wastegate-beep-turbo-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-intercooler-ml",
+"categoria": "turbo",
+"tipo": "intercooler",
+"nome": "Intercooler universal frontal 63 mm",
+"descricao": "Importado",
+"loja": "Mercado Livre",
+"preco": null,
+"unidade_preco": "unidade, faixa",
+"url": "https://lista.mercadolivre.com.br/kit-intercooler-universal-turbo",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"faixa_preco": [
+523,
+882
+],
+"bocal_mm": 63
+},
+"troca_junto": [
+"Tubos, mangotes e abraçadeiras"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-bomba",
+"categoria": "turbo",
+"tipo": "bomba",
+"nome": "Bomba GTI 12 bar 220 l/h Dinâmica",
+"descricao": "Interna",
+"loja": "Dinâmica Bombas",
+"preco": 350.0,
+"unidade_preco": "unidade, à vista",
+"url": "https://loja.dinamicabombas.com.br/produtos/bomba-de-combustivel-gti-12-bar-dinamica-bombas220l-h/",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"vazao_l_h": 220
+},
+"troca_junto": [
+"Adaptação no copo da bomba do Etios"
+],
+"observacoes": "Uso flex citado por outra loja.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-bicos-65",
+"categoria": "turbo",
+"tipo": "bicos",
+"nome": "4 bicos Bosch 65 lb/h",
+"descricao": "Alta vazão",
+"loja": "Turbo Garage",
+"preco": 855.5,
+"unidade_preco": "jogo (4)",
+"url": "https://turbogarage.com.br/produto/jogo-de-4-bicos-injetores-de-alta-vazao-65-lbs-h-bosch/",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"vazao_lb_h": 65
+},
+"troca_junto": [
+"Conectores",
+"Acerto de injeção"
+],
+"observacoes": "Preço com cerca de 255 dias. Encaixe na flauta não verificado. Vazão certa depende do acerto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-hallmeter",
+"categoria": "turbo",
+"tipo": "medidor_mistura",
+"nome": "FuelTech WB-O2 Nano com chicote 2 m",
+"descricao": "Leitor de mistura, sem sonda",
+"loja": "Mercado Livre",
+"preco": 834.1,
+"unidade_preco": "unidade",
+"url": "https://lista.mercadolivre.com.br/fueltech-wideband-nano",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [
+"Sonda Bosch (kit completo por cerca de 1.489)"
+],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-manometro",
+"categoria": "turbo",
+"tipo": "manometro",
+"nome": "Manômetro de turbo ODG 52 mm",
+"descricao": "Pressão do turbo",
+"loja": "Mercado Livre",
+"preco": 149.99,
+"unidade_preco": "unidade",
+"url": "https://lista.mercadolivre.com.br/manometro-turbo-odg",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"diametro_mm": 52
+},
+"troca_junto": [],
+"observacoes": null,
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-r94-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R94 GTI aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas de Liga Leve",
+"preco": 2492.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r94-gti-aro-15-4x100-vw-gol-saveiro-up-tsi",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 13.4,
+"borda_interna_a_mais_mm": -0.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s48-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR S48 Extreme aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas de Liga Leve",
+"preco": 2636.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-s48-extreme-aro-15-4x100-vw-gol-polo-onix-hb20",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 13.4,
+"borda_interna_a_mais_mm": -0.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r15-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R15 Sport aro 15",
+"descricao": "15x6, 5 raios robustos, prata",
+"loja": "Rodas de Liga Leve",
+"preco": 2636.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r15-sport-aro-15-4x100-onix-hb20-gol-etios",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 45,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 6.4,
+"borda_interna_a_mais_mm": 6.4,
+"m3d": "r5"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Mesmo ET da roda original.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-k63-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR K63 Eclipse aro 15",
+"descricao": "15x6, raios com efeito de profundidade; número não informado",
+"loja": "Rodas de Liga Leve",
+"preco": 2492.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-k63-eclipse-aro-15-4x100-vw-gm-fiat-hyundai",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 32,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 19.4,
+"borda_interna_a_mais_mm": -6.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r06-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R06 Orbital aro 15",
+"descricao": "Aro 15, disco quase fechado com furos em volta, estilo VW Orbital",
+"loja": "Rodas de Liga Leve",
+"preco": 2609.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r06-orbital-aro-15-4x100-vw-gol-voyage-saveiro-santana-up",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"m3d": "orb"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Falta tala ou ET no resultado: pedir à loja antes de comprar. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r10-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R10 Power aro 15",
+"descricao": "15x6, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 2609.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r10-power-aro-15-4x100-vw-gol-voyage-onix-hb20",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 13.4,
+"borda_interna_a_mais_mm": -0.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s42-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR S42 Platinum aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 2492.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-s42-platinum-aro-15-4x100-hyundai-hb20-onix-gol",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Também vista em grafite diamantado na Ceriolli. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r26-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R26 Sport aro 15",
+"descricao": "Aro 15, 5 raios robustos, prata",
+"loja": "Rodas de Liga Leve",
+"preco": 2609.1,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r26-sport-aro-15-4x100-gm-onix-prisma-celta-corsa",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 49,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2",
+"m3d": "r5"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Raios vazados. ET 49 entra mais que a original: conferir folga por dentro. Falta tala ou ET no resultado: pedir à loja antes de comprar. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s40-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai S40 aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "Rodolfo Rodas",
+"preco": 2169.9,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodolforodas.com.br/MLB-3420496925-jg-de-roda-toyota-yaris-etios-2023-s40-aro-15-tala-6-4x100-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 42,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 9.4,
+"borda_interna_a_mais_mm": 3.4
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica Toyota. Outras lojas: 2.527,89 (Ceriolli) e 2.609,10 (Rodas de Liga Leve). Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-jerez-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Raw Jerez aro 15 titânio",
+"descricao": "15x7, 6 raios, estilo SSR Type-C, titânio",
+"loja": "Rodas de Liga Leve",
+"preco": 2987.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3319,00",
+"url": "https://rodasdeligaleve.com.br/produtos/jogo-4-rodas-raw-jerez-ssr-type-c-15x7-4x100-et35",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "titânio",
+"cor3d": "#77736c",
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0,
+"m3d": "r6"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-rgd2-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Raw 6024 RG-D2 aro 15 titânio",
+"descricao": "15x7, desenho a conferir na foto, titânio",
+"loja": "Rodas de Liga Leve",
+"preco": 2987.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3319,00",
+"url": "https://rodasdeligaleve.com.br/produtos/jogo-4-rodas-raw-6024-rg-d2-15x7-4x100-et35",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "titânio",
+"cor3d": "#77736c",
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-vors-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Raw Vors Deep aro 15",
+"descricao": "15x7, desenho a conferir na foto, preto fosco, borda diamantada",
+"loja": "Rodas de Liga Leve",
+"preco": 2987.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3319,00",
+"url": "https://rodasdeligaleve.com.br/produtos/4-rodas-raw-vors-deep-aro-15x7-4x100-et35-cor-preta-fosca-borda-diamantada",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "preto fosco, borda diamantada",
+"cor3d": "#1e1f20",
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-evo-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Raw Evo aro 15",
+"descricao": "15x7, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 2987.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3319,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-raw-evo-aro-15-tala-7-4x100-et30-vw-gol-gm-toyota",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": 30,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 34.0,
+"borda_interna_a_mais_mm": 4.0
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Restavam 3 unidades. Borda externa sai cerca de 34 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-equip01-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Raw estilo Work Equip 01 aro 15",
+"descricao": "15x7, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 3752.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 4169,00",
+"url": "https://rodasdeligaleve.com.br/produtos/4-rodas-raw-modelo-work-equip-01-aro-15x7-4x100-et30",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": 30,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 34.0,
+"borda_interna_a_mais_mm": 4.0
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Borda externa sai cerca de 34 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-cspec2-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "GT7 C-Spec 2 aro 15",
+"descricao": "15x6, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 2672.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 2969,00",
+"url": "https://rodasdeligaleve.com.br/4-rodas-gt7-modelo-c-spec-2-aro-15x6-4x100-et35",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 35,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 16.4,
+"borda_interna_a_mais_mm": -3.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "8,5 kg por roda, segundo a loja. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m28-16",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M28 CI-R aro 16",
+"descricao": "Aro 16, raios finos cruzados em Y, estilo BBS CI-R",
+"loja": "Rodas de Liga Leve",
+"preco": 3086.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3429,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-m28-ci-r-bbs-style-aro-16-4x100-onix-hb20-gol-et42",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 16,
+"tala": null,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"m3d": "v"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m21-16",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR M21 estilo Corsa SS aro 16",
+"descricao": "16x6, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 3122.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3469,00",
+"url": "https://rodasdeligaleve.com.br/4-rodas-kr-m21-modelo-corsa-ss-aro-16x6-4x100-et42",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 16,
+"tala": 6,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 9.4,
+"borda_interna_a_mais_mm": 3.4
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s33-16",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR S33 Advance aro 16",
+"descricao": "Aro 16, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 2951.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3279,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-s33-advance-aro-16-4x100-nissan-march-versa-kicks",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 16,
+"tala": null,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "A Ceriolli vende a S33 para Yaris com calota Toyota. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-as2-16",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "YKW AS2 aro 16",
+"descricao": "16x7, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 3176.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3529,00",
+"url": "https://rodasdeligaleve.com.br/4-rodas-importada-modelo-ykw-as2-aro-16x7-4x100-et35",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 16,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "6,2 kg por roda, segundo a loja. Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m16rs-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR M16 RS aro 17",
+"descricao": "17x7, malha (colmeia)",
+"loja": "Rodas de Liga Leve",
+"preco": 3491.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3879,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-m16-rs-classics-style-aro-17-17x7-4x100-onix-hb20-gol-et42",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 22.0,
+"borda_interna_a_mais_mm": 16.0,
+"m3d": "bbs"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Outra loja anuncia a M16 aro 17 para Etios a 3.989,25.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r93-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R93 TSI aro 17",
+"descricao": "Aro 17, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 3879.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r93-tsi-pepper-aro-17-4x100-vw-up-gol-saveiro",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": 38,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Preço calculado de 12 x 323,25; há 10% de desconto à vista. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-k73-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR K73 R aro 17",
+"descricao": "Aro 17, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 3599.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3999,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-k73-r-aro-17-4x100-vw-chevrolet",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-f1-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR F1 estilo RPF1 aro 17 black piano",
+"descricao": "17x7, 6 pares de raios finos (12 no total), estilo Enkei RPF1, black piano",
+"loja": "Rodas de Liga Leve",
+"preco": 3941.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 4379,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-f1-rpf1-enkei-aro-17x7-4x100-vw-gol-gm-onix-hb20-et40",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "black piano",
+"cor3d": "#0e0f10",
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0,
+"m3d": "rpf"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r26-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R26 Sport aro 17",
+"descricao": "Aro 17, 5 raios robustos, prata",
+"loja": "Rodas de Liga Leve",
+"preco": 3491.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3879,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r26-sport-aro-17-4x100-gm-onix-prisma-celta-corsa",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": 43,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2",
+"m3d": "r5"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Raios vazados. Falta tala ou ET no resultado: pedir à loja antes de comprar. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-te37-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "BAR TE37 aro 17",
+"descricao": "17x7, 6 raios retos e largos, estilo Volk TE37",
+"loja": "Rodas de Liga Leve",
+"preco": 3419.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3799,00",
+"url": "https://rodasdeligaleve.com.br/catalog/product/view/_ignore_category/1/id/14548/s/4-rodas-kr-modelo-rays-volk-te37-aro-17x7-4x100-et-35/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0,
+"m3d": "te"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Mais de uma cor: escolher pela foto. Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s46-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR S46 Yaris/Etios aro 17",
+"descricao": "17x6, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": 3185.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3539,00",
+"url": "https://rodasdeligaleve.com.br/4-rodas-kr-s46-toyota-yaris-etios-aro-17x6-4x100-et42",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 9.4,
+"borda_interna_a_mais_mm": 3.4
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Das aro 17, é a que menos sai para fora. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-r15-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R15 Sport aro 17",
+"descricao": "17x7, 5 raios robustos, prata",
+"loja": "Rodas de Liga Leve",
+"preco": 3491.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3879,00",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r15-sport-aro-17-4x100-onix-hb20-gol-etios-voyage",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 41,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 23.0,
+"borda_interna_a_mais_mm": 15.0,
+"m3d": "r5"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. ",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-cir-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "GT7 BBS CI-R aro 17",
+"descricao": "17x7, raios finos cruzados em Y, estilo BBS CI-R",
+"loja": "Rodas de Liga Leve",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://rodasdeligaleve.com.br/4-rodas-gt7-bbs-cir-toyota-yaris-aro-17x7-4x100-et32",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 32,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 32.0,
+"borda_interna_a_mais_mm": 6.0,
+"m3d": "v"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "A mesma roda, na página para Honda City/Fit, custa 3.644,10 à vista. Borda externa sai cerca de 32 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-brw-pingo-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "BRW Pingo d'Água aro 17",
+"descricao": "17x7, disco com aberturas em gota, estilo Pingo d'Água",
+"loja": "Rodas de Liga Leve",
+"preco": 3329.1,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3699,00",
+"url": "https://rodasdeligaleve.com.br/4-rodas-brw-modelo-pingo-d-agua-aro-17x7-4x100-et35",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0,
+"m3d": "pingo"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Título diz ET 40, o link diz ET 35. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r83-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R83 Snowflake aro 17",
+"descricao": "Aro 17, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r83-snowflake-aro-17-4x100-et42-vw-gol-gti-euro-look",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r75-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R75 G7 aro 17",
+"descricao": "Aro 17, desenho a conferir na foto",
+"loja": "Rodas de Liga Leve",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r75-g7-aro-17-4x100-vw-saveiro-cross-pepper-gol-et38",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": 38,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s242-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Scorro S242 Madrid aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas e Cia",
+"preco": 1851.55,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 1949,00",
+"url": "https://www.rodasecia.com.br/jogo-de-rodas-madrid-c-logo-p-vw-gm-ford-fiat-ford-nissan-hyundai-renault-scorro-s242.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 40,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 11.4,
+"borda_interna_a_mais_mm": 1.4
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-p9070-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Ramlow P9070 aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas e Cia",
+"preco": 2089.05,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 2199,00",
+"url": "https://www.rodasecia.com.br/roda-vw-polo-track-p9070.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 13.4,
+"borda_interna_a_mais_mm": -0.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica VW Polo Track. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-p3000-15-bronze",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Ramlow P3000 TE37 aro 15 bronze",
+"descricao": "15x6, 6 raios retos e largos, estilo Volk TE37, bronze diamantado",
+"loja": "Rodas e Cia",
+"preco": 2279.05,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasecia.com.br/jogo-de-roda-racing-ramlow-p3000.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 36,
+"furacao": "4x100",
+"cor": "bronze diamantado",
+"cor3d": "#8a6239",
+"borda_externa_a_mais_mm": 15.4,
+"borda_interna_a_mais_mm": -2.6,
+"m3d": "te"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. TE37 com tala 6: cabe melhor que as réplicas de tala 7 a 8. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-p3000-15-preta",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Ramlow P3000 TE37 aro 15 preta",
+"descricao": "15x6, 6 raios retos e largos, estilo Volk TE37, preto diamantado",
+"loja": "Rodas e Cia",
+"preco": 2279.05,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasecia.com.br/jogo-de-roda-racing-ramlow-p3000.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 36,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 15.4,
+"borda_interna_a_mais_mm": -2.6,
+"m3d": "te"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Mesma página da bronze; escolher a cor. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-p3000-15-grafite",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Ramlow P3000 TE37 aro 15 grafite",
+"descricao": "15x6, 6 raios retos e largos, estilo Volk TE37, grafite diamantada",
+"loja": "Rodas e Cia",
+"preco": 2279.05,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasecia.com.br/jogo-de-roda-racing-ramlow-p3000.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 36,
+"furacao": "4x100",
+"cor": "grafite diamantada",
+"cor3d": "#5a5d61",
+"borda_externa_a_mais_mm": 15.4,
+"borda_interna_a_mais_mm": -2.6,
+"m3d": "te"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Mesma página da bronze; escolher a cor. Também em prata diamantada. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-p9080-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Ramlow P9080 aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas e Cia",
+"preco": 3230.0,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 3400,00",
+"url": "https://www.rodasecia.com.br/jogo-de-rodas-nova-saveiro-cross-2023-aro-15-p9080-black-piano-ramlow-wheels-15-4x100-6.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 13.4,
+"borda_interna_a_mais_mm": -0.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica Saveiro Cross 2023. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-p7030-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Ramlow P7030 aro 15",
+"descricao": "15x6, desenho a conferir na foto, prata",
+"loja": "Rodas e Cia",
+"preco": 2040.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasecia.com.br/jogo-de-rodas-novo-onix-plus-ltz-ramlow-p7030.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 40,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 11.4,
+"borda_interna_a_mais_mm": 1.4
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Página vende aro 14 e 15: confirmar o preço do 15. Réplica Onix Plus. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r83-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR R83 Snowflake aro 15",
+"descricao": "15x6, desenho a conferir na foto",
+"loja": "Rodas e Cia",
+"preco": 3890.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasecia.com.br/kr-r83-snowflake-gol-gt.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 36,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 15.4,
+"borda_interna_a_mais_mm": -2.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Página com mais de um aro: confirmar o preço do 15. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m16-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M16 aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Rodas e Cia",
+"preco": 2374.05,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasecia.com.br/jogo-de-roda-ford-fiesta-rs-ka-focus-ecosport-sandero-rs-kr-m16.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Vendida em 4x100 e 4x108: pedir 4x100. Outra loja: 2.609,10. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-p9010-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Ramlow P9010 aro 17",
+"descricao": "17x6, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas e Cia",
+"preco": 2849.05,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 2999,00",
+"url": "https://www.rodasecia.com.br/jogo-de-rodas-volkswagen-golf-gti-mk8-ramlow-p9010-preto-diamantado-17-4x100-6.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": 28,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 23.4,
+"borda_interna_a_mais_mm": -10.6
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica Golf GTI Mk8. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-s195-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Scorro S195 Toyota aro 15",
+"descricao": "15x6, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 2257.5,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3354989964-rodas-aro-15-4x100-toyota-etios-yaris-s195-bicos-jogo-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 36,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 15.4,
+"borda_interna_a_mais_mm": -2.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Vem com calotas Toyota e bicos. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-s264-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Scorro S264 Toyota aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 2242.8,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3433469407-jg-rodas-toyota-aro-15-etios-yaris-s264-porcas-cromadas-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Vem com porcas cromadas. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-trackstar-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "BBS Trackstar aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 2925.09,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3615112361-4-rodas-aro-15-bbs-trackstar-vw-gm-toyota-renault-4x100-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Título cita Toyota, não Etios. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s251-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Scorro Racing S251 aro 15",
+"descricao": "15x6, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 2308.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/lista/acessorios-veiculos/_NoIndex_True_RIM*DIAMETER_15%22-15%22",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Três cores. Confirmar a versão 4x100: há outra 5x100. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-rseven-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Scorro R-Seven aro 15",
+"descricao": "Aro 15, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas Online",
+"preco": 2092.44,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-2868701384-4-rodas-r-seven-aro-15-jogo-novas-parafusos-cromados-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Vem com 16 parafusos; o Etios usa porca. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m16-16",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M16 aro 16",
+"descricao": "16x6, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 2620.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-2647530909-4-rodas-aro-16-onix-spin-vectra-montana-krmai-m16-4x100-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 16,
+"tala": 6,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 9.4,
+"borda_interna_a_mais_mm": 3.4
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "A Ceriolli anuncia a mesma roda para Etios, sem preço visto. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s277-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Scorro S277 Toyota aro 17",
+"descricao": "17x6.5, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 3148.95,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3654693700-rodas-toyota-aro-17-4x100-yaris-etios-jogo-bicos-s277-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6.5,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 17.7,
+"borda_interna_a_mais_mm": 7.7
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Visto também a 2.990 na lista da loja. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-zk110-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK110 Track Field aro 17",
+"descricao": "Aro 17, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 2749.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3251519067-rodas-aro-17-4x100-vw-track-field-zk110-bicos-jogo-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-brw1340-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "BRW 1340 Long Beach aro 17",
+"descricao": "Aro 17, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 3462.9,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3302232654-jogo-de-rodas-aro-17-4x100-vw-long-beach-brw1340-bicos-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk928-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK928 Ralinho aro 17",
+"descricao": "17x7, desenho a conferir na foto, preto diamantado",
+"loja": "Rodas Online",
+"preco": 3969.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3559745938-jogo-de-rodas-aro-17-4x100-ralinho-chevette-chevy-zk928-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-barbieri-pingo-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Barbieri Pingo d'Água aro 17",
+"descricao": "17x7, disco com aberturas em gota, estilo Pingo d'Água",
+"loja": "Rodas Online",
+"preco": 3279.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3307985610-jogo-de-rodas-aro-17-4x100-pingo-dagua-bicos-_JM?variation=177161419963",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"m3d": "pingo"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Falta tala ou ET no resultado: pedir à loja antes de comprar. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-evidence-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Volcano Evidence aro 17",
+"descricao": "17x6, desenho a conferir na foto",
+"loja": "Rodas Online",
+"preco": 3411.45,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodasonlineshop.com.br/MLB-3036592261-jogo-rodas-volcano-evidence-aro-17-x6-novas-4x100mm-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m17-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M17 BBS com borda aro 17",
+"descricao": "17x7, malha (colmeia) clássica, estilo BBS RS, com borda, prata diamantada",
+"loja": "Rodolfo Rodas",
+"preco": 3451.05,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodolforodas.com.br/MLB-3289950035-jogo-de-roda-bbs-cborda-m17-aro-17-tala-7-4x100-4x108-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 32,
+"furacao": "4x100",
+"cor": "prata diamantada",
+"cor3d": "#b9bcbe",
+"borda_externa_a_mais_mm": 32.0,
+"borda_interna_a_mais_mm": 6.0,
+"m3d": "bbs"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Vem com bicos e anéis centralizadores. Também em 4x108. Borda externa sai cerca de 32 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-zk10-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Orbital ZK10 aro 17",
+"descricao": "17x6, disco quase fechado com furos em volta, estilo VW Orbital",
+"loja": "Rodolfo Rodas",
+"preco": 3099.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodolforodas.com.br/MLB-3482230252-jogo-de-roda-orbital-zk10-aro-17-tata-6-4x100-frete-gratis-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": 35,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 16.4,
+"borda_interna_a_mais_mm": -3.6,
+"m3d": "orb"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m20-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M20 Clássica aro 17",
+"descricao": "17x6, desenho a conferir na foto",
+"loja": "Rodolfo Rodas",
+"preco": 3322.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.rodolforodas.com.br/MLB-4237186314-roda-krmai-m20-classica-antiga-aro-17x6-4x100-gol-chevette-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 9.4,
+"borda_interna_a_mais_mm": 3.4
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-r63-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai R63 aro 15 prata",
+"descricao": "Aro 15, desenho a conferir na foto, prata",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 2552.94,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 2715,89",
+"url": "https://www.ceriollirodasepneus.com.br/produtos/jogo-de-rodas-aro154x100-vw-r63-krmai-voyage-comfortline-bnoz/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 38,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Última peça, segundo a loja. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-m20-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai M20 aro 15 prata",
+"descricao": "15x7, desenho a conferir na foto, prata diamantada",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 2997.89,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.ceriollirodasepneus.com.br/jogo-de-rodas-aro-15-4x100-gol-saveiro-chevette-monza-m20-cor-prata-diamante-4x100/p/MLB35567574",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "prata diamantada",
+"cor3d": "#b9bcbe",
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-k15-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR K15 aro 15 preta",
+"descricao": "Aro 15, desenho a conferir na foto, preto",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 2090.54,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.ceriollirodasepneus.com.br/MLB-2176160726-jogo-rodas-esportivas-kr-aro15-multifuro-4x1004x108-k15-15-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 36,
+"furacao": "4x100",
+"cor": "preto",
+"cor3d": "#1a1b1d"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Multifuro 4x100 e 4x108. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-k71-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai K71 aro 15",
+"descricao": "Aro 15, desenho a conferir na foto, preto diamantado",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 2433.89,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.ceriollirodasepneus.com.br/MLB-1826129952-jogo-roda-aro-15-4x100-gol-g5-g6-g7-g8-g9-2021-bicos-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 38,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-k60-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR K60 aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 2131.6,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.ceriollirodasepneus.com.br/MLB-2830155340-jogo-de-rodas-aro-15-4x100-audi-esportivas-k60-bicos-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-tarantula-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR Tarantula aro 17",
+"descricao": "17x6, desenho a conferir na foto",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 3249.76,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.ceriollirodasepneus.com.br/MLB-1370628951-jogo-de-rodas-aro-17-tarantula-4x100-kr-tala-6-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s19-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai S19 aro 17",
+"descricao": "17x7, desenho a conferir na foto, preto diamantado",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://ceriollirodasepneus.com.br/produtos/jogo-de-rodas-aro174x100-honda-fit-honda-city-s19-krmai-41la/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": null,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica Honda. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-f3-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai F3 Tubolar aro 17",
+"descricao": "17x6, desenho a conferir na foto, prata hiper gloss",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://ceriollirodasepneus.com.br/produtos/jogo-de-rodas-aro17-gol-gti-tubolar4x100-f3-krmai-hg-iyjh/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "prata hiper gloss",
+"cor3d": "#c0c3c5"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-k63-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai K63 Eclipse côncava aro 17",
+"descricao": "17x7, raios com efeito de profundidade; número não informado, preto diamantado",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://ceriollirodasepneus.com.br/produtos/jogo-de-rodas-aro17-eclipse4x100-concavas-bicos-t8sy/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 32,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 32.0,
+"borda_interna_a_mais_mm": 6.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Título do anúncio diz côncavas. Borda externa sai cerca de 32 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-c10-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "KR C10 Weld Magnum aro 17",
+"descricao": "17x7, estilo arrancada, Weld Magnum, preto diamantado",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://ceriollirodasepneus.com.br/produtos/jogo-de-rodas-weld-magnum-aro174x10017x7-kr-c10-mmkj/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 37,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 27.0,
+"borda_interna_a_mais_mm": 11.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "14 kg por roda: pesada. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-advance-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Volcano Advance aro 17",
+"descricao": "17x6, desenho a conferir na foto",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 3749.89,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://ceriollirodasepneus.com.br/produtos/rodas-aro174x100-tala6-advance-volcano-jogo4-rodas-r6j0/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Última peça, segundo a loja. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s283-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "S283 Toyota aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "TDX Distribuição",
+"preco": 1928.99,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.tdxdistribuicao.com.br/MLB-3862646015-rodas-toyota-etios-yaris-aro-15-4x100-jogo-bicos-s283-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "A mais barata que cita Etios. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s35-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai S35 aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "TDX Distribuição",
+"preco": 2338.5,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.tdxdistribuicao.com.br/MLB-2172791650-rodas-toyota-yaris-etios-s35-aro-15-4x100-jogo-bicos-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-k72-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai K72 aro 17",
+"descricao": "17x7, desenho a conferir na foto",
+"loja": "TDX Distribuição",
+"preco": 3248.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.tdxdistribuicao.com.br/MLB-2636445056-rodas-toyota-etios-yaris-aro-17-4x100-jogo-k72-bicos-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Tala e ET vistos em outra loja para a mesma K72. Desenho sem descrição: conferir a foto.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-orbital-volcano-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Volcano Orbital aro 15",
+"descricao": "15x6, disco quase fechado com furos em volta, estilo VW Orbital",
+"loja": "TDX Distribuição",
+"preco": 2100.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.tdxdistribuicao.com.br/MLB-2019364584-rodas-volcano-orbital-voyage-aro-15-4x100-jogo-bicos-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"m3d": "orb"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Falta tala ou ET no resultado: pedir à loja antes de comprar. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk630-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK630 aro 15",
+"descricao": "Aro 15, desenho a conferir na foto, preto diamantado",
+"loja": "TDX Distribuição",
+"preco": 1978.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.tdxdistribuicao.com.br/MLB-2144253009-rodas-volkswagen-zunky-saveiro-aro-15-4x100-jogo-bicos-_JM",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 30,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica Saveiro Cross. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zunky-rseven-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky R-Seven aro 15",
+"descricao": "Aro 15, desenho a conferir na foto, preto diamantado",
+"loja": "TDX Distribuição",
+"preco": 1929.0,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://tdxdistribuicao.com.br/produto/rodas-zunky-r-seven-gol-voyage-aro-15-4x100-jogo-bicos/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 38,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-snowflake-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Volcano Snowflakes aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "Hiro Rodas",
+"preco": 2088.82,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://hirorodas.mercadoshops.com.br/MLB-2780697617-jogo-de-rodas-volcano-snow-flakes-aro-15-tala-6-4x100-vw-_JM?searchVariation=175152710963&pdp_filters=seller_id:260067355",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 40,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 11.4,
+"borda_interna_a_mais_mm": 1.4
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-zk500-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK500 Ferrari Rocket aro 15 prata",
+"descricao": "15x6, desenho a conferir na foto, prata",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-de-rodas-ferrari-rocket-aro-15-4x100-zk500-prata",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 40,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 11.4,
+"borda_interna_a_mais_mm": 1.4
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk752-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK752 Pingo d'Água aro 15",
+"descricao": "15x6, disco com aberturas em gota, estilo Pingo d'Água",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-4-rodas-pingo-d-agua-gol-quadrado-aro-15-4x100-zk752-di",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 38,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": "#adb0b2",
+"borda_externa_a_mais_mm": 13.4,
+"borda_interna_a_mais_mm": -0.6,
+"m3d": "pingo"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk260-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK260 aro 15 grafite",
+"descricao": "15x6, desenho a conferir na foto, grafite diamantada",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-de-rodas-gol-highline-aro-15-4x100-zk260-gd",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 35,
+"furacao": "4x100",
+"cor": "grafite diamantada",
+"cor3d": "#5a5d61",
+"borda_externa_a_mais_mm": 16.4,
+"borda_interna_a_mais_mm": -3.6
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Cor deduzida do código GD. Réplica Gol Highline. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk500-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK500 Ferrari Rocket aro 17 preta",
+"descricao": "17x7, desenho a conferir na foto, preto",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-de-rodas-ferrari-rocket-aro-17-4x100-zk500-black",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "preto",
+"cor3d": "#1a1b1d",
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk765-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK765 Ultraleggera aro 17",
+"descricao": "17x7, muitos raios finos, estilo OZ Ultraleggera, black piano",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-de-rodas-ultraleggera-aro-17-tala-7-4x100-zk765-bp",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "black piano",
+"cor3d": "#0e0f10",
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0,
+"m3d": "r12"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk740-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK740 Powertech aro 17",
+"descricao": "17x7, desenho a conferir na foto",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-de-rodas-omega-cd-powertech-aro-17-4x100-zk740",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk780-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK780 R-Seven aro 17",
+"descricao": "17x6, desenho a conferir na foto, preto diamantado",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-4-rodas-zk780-r-seven-aro-17-4x100-bd",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Cor deduzida do código BD. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-zk800-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Zunky ZK800 aro 17 grafite",
+"descricao": "17x7, desenho a conferir na foto, grafite diamantada",
+"loja": "STO Rodas e Pneus",
+"preco": null,
+"unidade_preco": "jogo (4 rodas), preço não encontrado",
+"url": "https://www.storodasepneus.com.br/rodas/jogo-de-rodas-polo-2018-17x7-0-4x100-dg-vw-zk800",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 40,
+"furacao": "4x100",
+"cor": "grafite diamantada",
+"cor3d": "#5a5d61",
+"borda_externa_a_mais_mm": 24.0,
+"borda_interna_a_mais_mm": 14.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica Polo 2018. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-rodera-oz-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Rodera Forged estilo OZ aro 15 preta",
+"descricao": "15x7, desenho a conferir na foto, preto fosco",
+"loja": "Ala Rodas",
+"preco": 3923.5,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 4130,00",
+"url": "https://www.alarodas.com.br/rodas/roda-aro-15/jogo-rodas-ozr-o-s-racing-aro-15-rodera-forged-4x100-et35-pf",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "preto fosco",
+"cor3d": "#1e1f20",
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Furo central 73,1: precisa de anel para 54,1. O desenho exato da OZ não foi descrito. Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-dq005-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "DQ005 Flow Forged aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Ala Rodas",
+"preco": 3895.0,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 4100,00",
+"url": "https://www.alarodas.com.br/rodas/roda-aro-15/jogo-rodas-racing-aro-15-dq005-flow-forged-4x100",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s17-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai S17 Yaris aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Ala Rodas",
+"preco": 2702.75,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 2845,00",
+"url": "https://www.alarodas.com.br/rodas/roda-aro-15/jogo-rodas-esportiva-toyota-yaris-aro-15-krmai-s17",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 42,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s04-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Krmai S04 aro 15",
+"descricao": "Aro 15, desenho a conferir na foto",
+"loja": "Ala Rodas",
+"preco": 2840.5,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 2990,00",
+"url": "https://www.alarodas.com.br/rodas/roda-aro-15/jogo-rodas-esportiva-honda-city-aro-15-krmai-s04",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": 50,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Réplica Honda City. ET 50 entra mais: conferir folga por dentro. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-cspec2-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "GT7 C-Spec 2 aro 17",
+"descricao": "17x7, desenho a conferir na foto",
+"loja": "Ala Rodas",
+"preco": 4237.0,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 4460,00",
+"url": "https://www.alarodas.com.br/rodas/roda-aro-17/jogo-rodas-esportiva-c-spec-2-aro-17-gt7-4x100-et35",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": 7,
+"et": 35,
+"furacao": "4x100",
+"cor": "não informada",
+"cor3d": null,
+"borda_externa_a_mais_mm": 29.0,
+"borda_interna_a_mais_mm": 9.0
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Tala vista em outra loja, onde estava esgotada. Borda externa sai cerca de 29 mm a mais que a original: risco de passar do para-lama ou raspar com o carro baixo. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-orbital-volcano-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Volcano Orbital aro 17 prata",
+"descricao": "17x6, disco quase fechado com furos em volta, estilo VW Orbital, prata",
+"loja": "Michel Pneus & Rodas",
+"preco": 3394.71,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 4369,00",
+"url": "https://www.michelpneuserodas.com.br/rodas/rodas-aro-17/jogo-de-roda-orbital-aro-17-prata",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"aro": 17,
+"tala": 6,
+"et": null,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2",
+"m3d": "orb"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "No 3D o desenho é aproximado: conferir a foto. Falta tala ou ET no resultado: pedir à loja antes de comprar. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-s215-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Scorro S215 aro 15",
+"descricao": "15x6, desenho a conferir na foto, preto diamantado",
+"loja": "RR Rodas",
+"preco": 1744.32,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 1896,00",
+"url": "https://www.lojarr.com.br/Rodas/15/4X100/jogo-de-roda-s215-esportiva-scorro-15x6-diamantado-preto-4x100-et-40-s-215___1282555-SIT.html",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": 6,
+"et": 40,
+"furacao": "4x100",
+"cor": "preto diamantado",
+"cor3d": "#1c1d1f",
+"borda_externa_a_mais_mm": 11.4,
+"borda_interna_a_mais_mm": 1.4
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "roda-mangels-elite-15",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Mangels Elite aro 15 prata",
+"descricao": "Aro 15, desenho a conferir na foto, prata",
+"loja": "Pneu Center",
+"preco": 2198.4,
+"unidade_preco": "jogo (4 rodas)",
+"url": "https://www.pneucenter.com.br/rodas/aro-15/jogo-de-rodas-esportiva-aro-15-4x100108-mangels-elite-prata-claro-04und",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 15,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2"
+},
+"troca_junto": [
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Preço calculado de 12 x 183,20. Furação dupla 4x100/108. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "roda-prz1382-17",
+"categoria": "rodas",
+"tipo": "roda",
+"nome": "Presenza PRZ 1382 aro 17 prata",
+"descricao": "Aro 17, desenho a conferir na foto, prata",
+"loja": "Leandrini Store",
+"preco": 4846.2,
+"unidade_preco": "jogo (4 rodas), à vista; cheio 5910,00",
+"url": "https://www.leandrinistore.com.br/rodas/aro-17/4x100/prata/lojas",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"aro": 17,
+"tala": null,
+"et": null,
+"furacao": "4x100",
+"cor": "prata",
+"cor3d": "#adb0b2"
+},
+"troca_junto": [
+"Pneus no aro novo",
+"Balanceamento e alinhamento",
+"Anel centralizador se o furo da roda for maior que 54,1 mm",
+"Conferir se as porcas servem na roda nova (M12x1.5, segundo a Manfor)"
+],
+"observacoes": "Única Presenza 4x100 encontrada. Falta tala ou ET no resultado: pedir à loja antes de comprar. Desenho sem descrição: conferir a foto. O anúncio não cita Etios; a furação 4x100 confere.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-185-60-15-continental",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Continental 185/60 R15",
+"descricao": "Diâmetro externo: 603 mm, +0% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 2047.6,
+"unidade_preco": "jogo de 4, calculado (cada pneu 511,90)",
+"url": "https://www.pneus.org/pneu-185-60-r15-continental-bravuris-88h",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "185/60 R15",
+"preco_unitario": 511.9,
+"diametro_mm": 603.0,
+"diferenca_diametro_pct": 0.0,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-185-60-15-goodyear",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Goodyear EfficientGrip 185/60 R15",
+"descricao": "Diâmetro externo: 603 mm, +0% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 2032.96,
+"unidade_preco": "jogo de 4, calculado (cada pneu 508,24)",
+"url": "https://www.pneus.org/pneu-185-60-r15-goodyear-efficientgrip",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "185/60 R15",
+"preco_unitario": 508.24,
+"diametro_mm": 603.0,
+"diferenca_diametro_pct": 0.0,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-185-60-15-michelin",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Michelin 185/60 R15",
+"descricao": "Diâmetro externo: 603 mm, +0% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 2346.28,
+"unidade_preco": "jogo de 4, calculado (cada pneu 586,57)",
+"url": "https://www.pneus.org/pneu-185-60-r15-michelin-88",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "185/60 R15",
+"preco_unitario": 586.57,
+"diametro_mm": 603.0,
+"diferenca_diametro_pct": 0.0,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-195-55-15-racemax",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Speedmax Racemax semi slick 195/55 R15",
+"descricao": "Diâmetro externo: 595,5 mm, -1,2% do original",
+"loja": "PneuStore",
+"preco": 1740.04,
+"unidade_preco": "jogo de 4, calculado (cada pneu 435,01)",
+"url": "https://www.pneustore.com.br/pneu-speedmax-aro-15-racemax-195-55r15-85v-semi-slick-16008792",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/55 R15",
+"preco_unitario": 435.01,
+"diametro_mm": 595.5,
+"diferenca_diametro_pct": -1.2,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Preço no Pix. Semi slick: pior na chuva. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-195-55-15-suzuka",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Itaro Suzuka semi slick 195/55 R15",
+"descricao": "Diâmetro externo: 595,5 mm, -1,2% do original",
+"loja": "PneuStore",
+"preco": 1485.84,
+"unidade_preco": "jogo de 4, calculado (cada pneu 371,46)",
+"url": "https://www.pneustore.com.br/pneu-itaro-aro-15-suzuka-195-55r15-85v-semi-slick-16007292",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/55 R15",
+"preco_unitario": 371.46,
+"diametro_mm": 595.5,
+"diferenca_diametro_pct": -1.2,
+"aro": 15
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Preço no Pix. Semi slick: pior na chuva. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-195-50-16-speedmax",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Speedmax 195/50 R16",
+"descricao": "Diâmetro externo: 601,4 mm, -0,3% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 1296.4,
+"unidade_preco": "jogo de 4, calculado (cada pneu 324,10)",
+"url": "https://www.pneus.org/pneu-195-50-r16-speedmax",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/50 R16",
+"preco_unitario": 324.1,
+"diametro_mm": 601.4,
+"diferenca_diametro_pct": -0.3,
+"aro": 16
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-195-50-16-onyx",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Onyx NY-901 195/50 R16",
+"descricao": "Diâmetro externo: 601,4 mm, -0,3% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 1119.6,
+"unidade_preco": "jogo de 4, calculado (cada pneu 279,90)",
+"url": "https://www.pneus.org/pneu-195-50-r16-onyx-ny-901",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/50 R16",
+"preco_unitario": 279.9,
+"diametro_mm": 601.4,
+"diferenca_diametro_pct": -0.3,
+"aro": 16
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-195-50-16-michelin",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Michelin 195/50 R16",
+"descricao": "Diâmetro externo: 601,4 mm, -0,3% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 3196.0,
+"unidade_preco": "jogo de 4, calculado (cada pneu 799,00)",
+"url": "https://www.pneus.org/pneu-195-50-r16-michelin",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/50 R16",
+"preco_unitario": 799.0,
+"diametro_mm": 601.4,
+"diferenca_diametro_pct": -0.3,
+"aro": 16
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-205-45-16-roadx",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "RoadX 205/45 R16",
+"descricao": "Diâmetro externo: 590,9 mm, -2% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 1276.0,
+"unidade_preco": "jogo de 4, calculado (cada pneu 319,00)",
+"url": "https://www.pneus.org/pneu-205-45-r16",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "205/45 R16",
+"preco_unitario": 319.0,
+"diametro_mm": 590.9,
+"diferenca_diametro_pct": -2.0,
+"aro": 16
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-205-45-16-momo",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Momo 205/45 R16",
+"descricao": "Diâmetro externo: 590,9 mm, -2% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 1556.0,
+"unidade_preco": "jogo de 4, calculado (cada pneu 389,00)",
+"url": "https://www.pneus.org/pneu-205-45-r16-momo",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "205/45 R16",
+"preco_unitario": 389.0,
+"diametro_mm": 590.9,
+"diferenca_diametro_pct": -2.0,
+"aro": 16
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-195-45-17-landsail",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Landsail LS388 195/45 R17",
+"descricao": "Diâmetro externo: 607,3 mm, +0,7% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 1828.08,
+"unidade_preco": "jogo de 4, calculado (cada pneu 457,02)",
+"url": "https://www.pneus.org/pneu-195-45-r17-landsail",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/45 R17",
+"preco_unitario": 457.02,
+"diametro_mm": 607.3,
+"diferenca_diametro_pct": 0.7,
+"aro": 17
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Mais estreito que o 205/40: sai menos do para-lama. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "pneu-195-45-17-continental",
+"categoria": "pneus",
+"tipo": "pneu",
+"nome": "Continental ContiSportContact 5 195/45 R17",
+"descricao": "Diâmetro externo: 607,3 mm, +0,7% do original",
+"loja": "Pneus.org (comparador)",
+"preco": 4380.16,
+"unidade_preco": "jogo de 4, calculado (cada pneu 1095,04)",
+"url": "https://www.pneus.org/pneu-195-45-r17-continental",
+"url_tipo": "lista",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"medida": "195/45 R17",
+"preco_unitario": 1095.04,
+"diametro_mm": 607.3,
+"diferenca_diametro_pct": 0.7,
+"aro": 17
+},
+"troca_junto": [
+"Montagem, balanceamento e alinhamento"
+],
+"observacoes": "Menor preço visto no comparador. Conferir índice de carga e velocidade no manual.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "calha-marcon",
+"categoria": "exterior",
+"tipo": "calha_chuva",
+"nome": "Calha de chuva Marçon TO-212",
+"descricao": "Acrílica, colada, 4 portas",
+"loja": "Jocar",
+"preco": 147.15,
+"unidade_preco": "jogo (4), no Pix",
+"url": "https://www.jocar.com.br/produto/toyota/etios/2019/hatch-x-1.3-16v-flex-4p-2012-9999/frisos/calha-de-chuva/59731-calha-de-chuva-marcon-etios-hatch-etios-sedan-2012-em-diante-4-portas-acrilica-autoadesiva-jogo-to-212/",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "TO-212",
+"material": "acrílico fumê a confirmar"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "Etios hatch e sedã de 2012 em diante.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "calha-tgpoli",
+"categoria": "exterior",
+"tipo": "calha_chuva",
+"nome": "Calha de chuva TG Poli 27.005",
+"descricao": "Acrílica, fita 3M, sem furo, 4 portas",
+"loja": "Equipados",
+"preco": null,
+"unidade_preco": "jogo (4), preço não encontrado",
+"url": "https://www.equipados.com.br/acessorios-externos/calha-de-chuva/calha-de-chuva-defletor-toyota-etios-sedanhatch-2012-a-2021-tg-poli",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "27.005",
+"faixa_preco": [
+122,
+270
+]
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "A faixa de preço é do Mercado Livre, para calhas do Etios em geral.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "friso-cromado-largo",
+"categoria": "exterior",
+"tipo": "friso_lateral",
+"nome": "Friso lateral cromado largo",
+"descricao": "4 peças de ABS, 5 cm, coladas",
+"loja": "ShekParts",
+"preco": 109.9,
+"unidade_preco": "jogo (4)",
+"url": "https://www.shekparts.com.br/jogo-cromado-de-frisos-lateral-etios-4-portas-largo",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"material": "ABS",
+"cor": "cromado",
+"altura_mm": 50
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "Só para carro sem friso de fábrica: conferir no XLS.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "friso-preto-largo",
+"categoria": "exterior",
+"tipo": "friso_lateral",
+"nome": "Friso lateral preto largo",
+"descricao": "4 peças, coladas",
+"loja": "ShekParts",
+"preco": null,
+"unidade_preco": "jogo (4), preço não encontrado",
+"url": "https://www.shekparts.com.br/jogo-de-friso-lateral-preto-etios-4portas-largo",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "preto"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "Só para carro sem friso de fábrica: conferir no XLS.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "friso-cromado-slim",
+"categoria": "exterior",
+"tipo": "friso_lateral",
+"nome": "Friso lateral inferior cromado slim",
+"descricao": "4 peças finas, parte de baixo da porta",
+"loja": "ShekParts",
+"preco": null,
+"unidade_preco": "jogo (4), preço não encontrado",
+"url": "https://www.shekparts.com.br/jogo-de-friso-lateral-cromado-etios-4portas-inferior-slim",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "cromado"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "Só para carro sem friso de fábrica: conferir no XLS.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "friso-pintado",
+"categoria": "exterior",
+"tipo": "friso_lateral",
+"nome": "Friso lateral pintado na cor do carro",
+"descricao": "Hatch e sedã",
+"loja": "Pepe Parts",
+"preco": 155.0,
+"unidade_preco": "jogo",
+"url": "https://www.pepeparts.com.br/MLB-1305021672-jogo-friso-lateral-pintado-toyota-etios-hatch-e-sedan-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "cor do carro"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "Informar o código da cor no pedido.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "soleira-black-over",
+"categoria": "exterior",
+"tipo": "soleira",
+"nome": "Soleira resinada Black Over",
+"descricao": "4 soleiras e 4 adesivos",
+"loja": "Auto Car Shopping",
+"preco": 42.54,
+"unidade_preco": "kit",
+"url": "https://www.autocarshopping.com.br/MLB-962536465-kit-4-aplique-de-soleira-etios-resinada-com-black-over-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "soleira-platinum",
+"categoria": "exterior",
+"tipo": "soleira",
+"nome": "Soleira Platinum Etios 2013 a 2015",
+"descricao": "Protetor de porta",
+"loja": "Komandant Parts",
+"preco": 53.83,
+"unidade_preco": "kit",
+"url": "https://www.komandantparts.com.br/MLB-1334108002-soleira-protetor-porta-platinum-toyota-etios-2013-2014-2015-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "soleira-diamante",
+"categoria": "exterior",
+"tipo": "soleira",
+"nome": "Soleira Diamante com protetor de porta",
+"descricao": "Vinil texturizado",
+"loja": "Sportinox",
+"preco": 72.93,
+"unidade_preco": "kit, promocional; cheio 76,77",
+"url": "https://sportinox.com.br/produtos/kit-soleira-diamante-etios-hatch-sedan-com-protetor-de-porta/",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"material": "vinil"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "Vários itens da loja estavam esgotados.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "soleira-led",
+"categoria": "exterior",
+"tipo": "soleira",
+"nome": "Soleira com LED em aço escovado",
+"descricao": "Etios 2013 em diante",
+"loja": "CarroSomShop",
+"preco": null,
+"unidade_preco": "jogo, preço não encontrado",
+"url": "https://www.carrosomshop.com.br/acessorios-internos/soleiras/jogo-soleira-com-led-toyota-etios-hatch-e-sedan-2013-em-diante-aco-escovado",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"material": "aço escovado"
+},
+"troca_junto": [
+"Ligação elétrica (não é só encaixar)"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "macaneta-cromada",
+"categoria": "exterior",
+"tipo": "aplique_macaneta",
+"nome": "Aplique cromado de maçaneta",
+"descricao": "4 portas, colado sobre a original",
+"loja": "Golden Partes",
+"preco": 129.8,
+"unidade_preco": "jogo (4 portas)",
+"url": "https://www.goldenpartes.com.br/product-page/aplique-cromado-ma%C3%A7aneta-toyota-etios-2013-%C3%A0-2021-4-portas",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "cromado"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "A ShekParts vende um parecido, com preços entre 39,90 e 101.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "retro-cromado",
+"categoria": "exterior",
+"tipo": "capa_retrovisor",
+"nome": "Aplique cromado de retrovisor sem pisca",
+"descricao": "Etios 2012 a 2013, colado",
+"loja": "ShekParts",
+"preco": 239.8,
+"unidade_preco": "par",
+"url": "https://www.shekparts.com.br/aplique-cromado-retrovisor-etios-2012-2013-sem-pisca-par-capa",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"preco_unitario": 113.91,
+"cor": "cromado"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "Só serve se o retrovisor não tiver pisca.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "grade-friso-cromado",
+"categoria": "exterior",
+"tipo": "grade",
+"nome": "Grade preta com friso cromado",
+"descricao": "Etios 2013 a 2017",
+"loja": "Prado Parts",
+"preco": 499.99,
+"unidade_preco": "unidade",
+"url": "https://www.pradoparts.com.br/MLB-4072059489-grade-etios-2013-2014-2015-2016-2017-preto-friso-cromado-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "preta com friso cromado"
+},
+"troca_junto": [
+"Emblema, se não vier"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "grade-cromada",
+"categoria": "exterior",
+"tipo": "grade",
+"nome": "Grade cromada",
+"descricao": "Etios 2013 a 2017",
+"loja": "Fuscão Preto Autopeças",
+"preco": null,
+"unidade_preco": "unidade; visto 219,91 à vista, sem certeza de ser esta",
+"url": "https://www.fuscaopretoautopeca.com.br/grade-dianteira-etios-2013-2014-2015-2016-2017-cromada-13472/p",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "cromada",
+"preco_visto": 219.91
+},
+"troca_junto": [
+"Emblema, se não vier"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "aero-gustacar",
+"categoria": "exterior",
+"tipo": "aerofolio",
+"nome": "Aerofólio universal black piano",
+"descricao": "Peça genérica",
+"loja": "Gustacarparts",
+"preco": 599.0,
+"unidade_preco": "unidade",
+"url": "https://www.gustacarparts.com.br/acessorios/acessorios-exterior/spoiler-aerofolio/",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "black piano"
+},
+"troca_junto": [
+"Fixação e vedação"
+],
+"observacoes": "Testar no carro antes de fixar.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "lip-gustacar",
+"categoria": "exterior",
+"tipo": "lip",
+"nome": "Spoiler dianteiro universal black piano",
+"descricao": "Lip de para-choque",
+"loja": "Gustacarparts",
+"preco": 489.0,
+"unidade_preco": "unidade",
+"url": "https://www.gustacarparts.com.br/produtos/spoiler-dianteiro-universal-em-black-piano/",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "black piano"
+},
+"troca_junto": [
+"Furação do para-choque"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "lip-ajustavel-ml",
+"categoria": "exterior",
+"tipo": "lip",
+"nome": "Front lip ajustável black piano",
+"descricao": "Lip universal",
+"loja": "Mercado Livre (vários)",
+"preco": 163.99,
+"unidade_preco": "unidade",
+"url": "https://lista.mercadolivre.com.br/front-lip-spoiler-universal",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"faixa_preco": [
+163.99,
+217
+],
+"cor": "black piano"
+},
+"troca_junto": [
+"Furação do para-choque"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "difusor-gustacar",
+"categoria": "exterior",
+"tipo": "difusor",
+"nome": "Difusor traseiro universal",
+"descricao": "ABS, só estético",
+"loja": "Gustacarparts",
+"preco": 119.0,
+"unidade_preco": "unidade, promocional; cheio 149,00",
+"url": "https://www.gustacarparts.com.br/produtos/difusor-para-choque-traseiro-universal/",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "ABS"
+},
+"troca_junto": [
+"Furação do para-choque"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "difusor-128",
+"categoria": "exterior",
+"tipo": "difusor",
+"nome": "Difusor traseiro ajustável 128 cm",
+"descricao": "Black piano, com parafusos",
+"loja": "Mercado Livre",
+"preco": 537.19,
+"unidade_preco": "unidade",
+"url": "https://produto.mercadolivre.com.br/MLB-3715852655-difusor-traseiro-universal-ajustavel-black-piano-spoiler-128-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"largura_mm": 1280,
+"cor": "black piano"
+},
+"troca_junto": [
+"Furação do para-choque"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "farol-tyc",
+"categoria": "luzes",
+"tipo": "mascara_negra",
+"nome": "Farol TYC carcaça preta",
+"descricao": "Etios 2012 a 2017, máscara cromada",
+"loja": "Jocar",
+"preco": null,
+"unidade_preco": "visto a 424,80, sem dizer se é um lado ou o par",
+"url": "https://www.jocar.com.br/toyota/etios/tyc/farol/",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"preco_visto": 424.8
+},
+"troca_junto": [
+"Regular o facho",
+"Lâmpadas, se não vierem"
+],
+"observacoes": "Máscara cromada com fundo preto.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "farol-negro-mundocar",
+"categoria": "luzes",
+"tipo": "mascara_negra",
+"nome": "Par de faróis máscara negra",
+"descricao": "Etios 2013 a 2019",
+"loja": "Mundocar Autopeças",
+"preco": null,
+"unidade_preco": "par, preço não encontrado",
+"url": "https://www.mundocarautopecas.com.br/kit-farol-etios-2013-a-2019-mascara-negra-original",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Regular o facho",
+"Lâmpadas, se não vierem"
+],
+"observacoes": "Alternativa ao par do catálogo.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "lanterna-fume-ml",
+"categoria": "luzes",
+"tipo": "lanterna_fume",
+"nome": "Par de lanternas fumê hatch",
+"descricao": "2013 a 2020, segundo o anúncio",
+"loja": "Mercado Livre (vários)",
+"preco": 329.99,
+"unidade_preco": "par",
+"url": "https://lista.mercadolivre.com.br/lanterna-etios-fume",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"tipo": "fumê"
+},
+"troca_junto": [
+"Lâmpadas, se não vierem"
+],
+"observacoes": "Metade do preço da que está no catálogo. A lanterna de 2017 em diante é diferente: pedir a de 2013.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "lanterna-tricolor-ml",
+"categoria": "luzes",
+"tipo": "lanterna_traseira",
+"nome": "Par de lanternas tricolor hatch",
+"descricao": "2013 a 2016",
+"loja": "Mercado Livre (vários)",
+"preco": 369.99,
+"unidade_preco": "par",
+"url": "https://lista.mercadolivre.com.br/lanterna-traseira-etios-hatch",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"tipo": "tricolor"
+},
+"troca_junto": [
+"Lâmpadas, se não vierem"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "led-h4-philips",
+"categoria": "luzes",
+"tipo": "lampada_led",
+"nome": "Philips Ultinon H4 6000K",
+"descricao": "LED de farol baixo e alto",
+"loja": "Rafcar",
+"preco": 787.55,
+"unidade_preco": "par, no boleto; cheio 829,00",
+"url": "https://www.rafcar.com.br/lampada-led-xtreme-ultinon-h4-philips-6200k",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"encaixe": "H4",
+"funcao": "baixo e alto",
+"temperatura_k": 6000
+},
+"troca_junto": [
+"Regular o facho"
+],
+"observacoes": "Título diz 6000K, o link diz 6200K.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "led-h4-shocklight",
+"categoria": "luzes",
+"tipo": "lampada_led",
+"nome": "ShockLight Nano S14 H4 6000K",
+"descricao": "32 W",
+"loja": "Tuning Parts",
+"preco": 128.0,
+"unidade_preco": "par, valor aproximado",
+"url": "https://www.tuningparts.com.br/lampada-super-led/shocklight/encaixe-h4/",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"encaixe": "H4",
+"funcao": "baixo e alto",
+"temperatura_k": 6000
+},
+"troca_junto": [
+"Regular o facho"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "milha-dual-h11",
+"categoria": "luzes",
+"tipo": "lampada_milha",
+"nome": "LED H11 branca e amarela",
+"descricao": "Troca de cor religando o farol",
+"loja": "Tuning Parts",
+"preco": 149.9,
+"unidade_preco": "sem dizer se é unidade ou par",
+"url": "https://www.tuningparts.com.br/lampada-super-led-h11-duas-cores-super-branca-6000k-e-amarela-3000k-8000-lumens?_pid=Hz3bc",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "nao",
+"especificacoes": {
+"encaixe": "H11",
+"temperatura_k": [
+6000,
+3000
+]
+},
+"troca_junto": [
+"Regular o facho"
+],
+"observacoes": "Conferir no carro se a milha é H11 ou H16.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "faixa-wolf1",
+"categoria": "pintura_envelopamento",
+"tipo": "faixa",
+"nome": "Faixa lateral X11 Wolf 1",
+"descricao": "Vinil, uma por lado",
+"loja": "X11Auto",
+"preco": 69.0,
+"unidade_preco": "kit (2 lados)",
+"url": "https://x11auto.lojaintegrada.com.br/f",
+"url_tipo": "lista",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cores": [
+"branco",
+"cinza claro",
+"cinza escuro",
+"vermelho",
+"preto"
+]
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "faixa-carbono-decalline",
+"categoria": "pintura_envelopamento",
+"tipo": "faixa",
+"nome": "Faixa central de fibra de carbono com friso",
+"descricao": "Grade, capô, teto, aerofólio e tampa",
+"loja": "Decalline",
+"preco": null,
+"unidade_preco": "faixa única, sob encomenda; preço não encontrado",
+"url": "https://www.lojadecalline.com.br/product-page/faixa-auto-adesiva-toyota-etios-fibra-de-carbono-1-5",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "carbono",
+"posicao": "central"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "faixa-capo-teto",
+"categoria": "pintura_envelopamento",
+"tipo": "faixa",
+"nome": "Faixas de capô, teto e mala",
+"descricao": "Kit genérico, várias cores",
+"loja": "Mercado Livre (vários)",
+"preco": 82.18,
+"unidade_preco": "kit",
+"url": "https://lista.mercadolivre.com.br/kit-adesivo-toyota-etios-tuning",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"posicao": "central"
+},
+"troca_junto": [
+"Limpar bem a superfície antes de colar"
+],
+"observacoes": "A Decalx tem um parecido por 156,79, em 115 cores.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "teto-black-piano",
+"categoria": "pintura_envelopamento",
+"tipo": "vinil_teto",
+"nome": "Vinil black piano para teto",
+"descricao": "Largura 1,38 m, por metro corrido",
+"loja": "Plastsign",
+"preco": 129.8,
+"unidade_preco": "2 metros, calculado (64,90 o metro)",
+"url": "https://www.plastsign.com.br/produtos/adesivo-para-carro-ultra-black-piano-138m-vinil-automotivo-duh2x/",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"cor": "#0b0c0d",
+"largura_m": 1.38,
+"preco_metro": 64.9
+},
+"troca_junto": [
+"Aplicação por profissional"
+],
+"observacoes": "Dois metros é uma estimativa: medir o teto.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "capa-pinca-connect",
+"categoria": "freios",
+"tipo": "capa_pinca",
+"nome": "Capa de pinça vermelha",
+"descricao": "ABS, só estética, aro 14 ou maior",
+"loja": "Connect Parts",
+"preco": 38.16,
+"unidade_preco": "par, no Pix; cheio 49,90",
+"url": "https://www.connectparts.com.br/capa-pinca-de-freio-brembo-tuning-vermelha-universal-abs-par-124305/p",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "ABS",
+"cor": "vermelho"
+},
+"troca_junto": [
+"Cola de alta temperatura"
+],
+"observacoes": "Não muda a frenagem. Conferir folga com a roda.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "capa-pinca-webc",
+"categoria": "freios",
+"tipo": "capa_pinca",
+"nome": "Capa de pinça, 4 peças",
+"descricao": "Só estética",
+"loja": "WebContinental",
+"preco": 77.31,
+"unidade_preco": "kit (4), no Pix; cheio 85,90",
+"url": "https://www.webcontinental.com.br/capa-pinca-de-freio-automotivo-4un-brembo-004345000330/p",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Cola de alta temperatura"
+],
+"observacoes": "Atrás o Etios tem tambor: as duas traseiras não têm pinça para cobrir.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "tambor-hipper",
+"categoria": "freios",
+"tipo": "tambor",
+"nome": "Tambor traseiro Hipper HF519",
+"descricao": "Etios 1.3 e 1.5, 2012 a 2021",
+"loja": "O Baratão Autopeças",
+"preco": 413.4,
+"unidade_preco": "par, calculado (cada 206,70)",
+"url": "https://www.obaratao.com.br/tambor-de-freio-traseiro-toyota-etios-sedan-1-5-16v-2012-a-2021-etios-1-3-16v-1-5-16v-2012-a-2021-yaris-sedan-1-5-16v-20/p",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "HF519",
+"preco_unitario": 206.7
+},
+"troca_junto": [
+"Lonas traseiras"
+],
+"observacoes": "Confirmar se o preço é por unidade.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "kit-lona-traseira",
+"categoria": "freios",
+"tipo": "lona",
+"nome": "Kit lona, cilindro e fluido traseiro",
+"descricao": "Para as duas rodas",
+"loja": "Muricar Autopeças",
+"preco": 521.0,
+"unidade_preco": "kit",
+"url": "https://www.muricarautopecas.com.br/MLB-3955411922-kit-lona-cilindro-fluido-freio-traseiro-etios-yaris-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"posicao": "traseiro"
+},
+"troca_junto": [
+"Sangria do freio"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "kit-disco-pastilha",
+"categoria": "freios",
+"tipo": "disco",
+"nome": "Kit 2 discos Hipper e pastilhas Fras-le",
+"descricao": "HF513 e PD1438, 2013 a 2021",
+"loja": "Auto Peças Fama",
+"preco": 583.9,
+"unidade_preco": "kit dianteiro",
+"url": "https://www.autopecasfama.com.br/produtos/kit-disco-e-pastilha-freio-dianteiro-etios-yaris-1-3-1-5-1fz09/",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"tipo": "liso ventilado",
+"posicao": "dianteiro",
+"codigo": "HF513 + PD1438"
+},
+"troca_junto": [
+"Assentamento das pastilhas"
+],
+"observacoes": "Junta o disco e a pastilha.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "pastilha-gisela",
+"categoria": "freios",
+"tipo": "pastilha",
+"nome": "Pastilha dianteira",
+"descricao": "Etios 1.3 e 1.5, 2013 a 2017",
+"loja": "Gisela Autopeças",
+"preco": 106.03,
+"unidade_preco": "jogo dianteiro",
+"url": "https://www.loja.giselaautopecas.com.br/MLB-3810155377-pastilha-freio-etios-13-15-2013-2014-2015-2015-2016-2017-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"posicao": "dianteiro"
+},
+"troca_junto": [
+"Verificar espessura dos discos"
+],
+"observacoes": "Marca não vista.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "mola-v8",
+"categoria": "suspensao",
+"tipo": "mola_esportiva",
+"nome": "Molas esportivas V8 Suspensões",
+"descricao": "2 dianteiras, 2 traseiras e 2 batentes. Quanto baixa: não informado",
+"loja": "V8 Suspensões",
+"preco": 850.0,
+"unidade_preco": "kit",
+"url": "https://v8suspensoes.com.br/en/product/toyota-etios/",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"rebaixa_dianteira_mm": null,
+"rebaixa_traseira_mm": null
+},
+"troca_junto": [
+"Alinhamento"
+],
+"observacoes": "Rebaixamento em mm não informado: não inventar no 3D.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "rosca-tebao",
+"categoria": "suspensao",
+"tipo": "rosca",
+"nome": "Tebão Slim Pro",
+"descricao": "Suspensão de rosca completa",
+"loja": "Tebão Suspensões",
+"preco": 1685.0,
+"unidade_preco": "kit, promocional; cheio 2.185,00",
+"url": "https://www.tebaosuspensoes.com.br/suspensao-a-rosca-slim-pro/p?sku=5014788",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50
+},
+"troca_junto": [
+"Alinhamento a cada mudança de altura",
+"Batentes e coxins, se gastos"
+],
+"observacoes": "Etios está na lista de carros. A marca fala em até 20 cm: muito além do mínimo legal de altura.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "rosca-tebao-tubos",
+"categoria": "suspensao",
+"tipo": "rosca",
+"nome": "Tebão tubo e flange",
+"descricao": "Transforma a suspensão original em regulável",
+"loja": "Tebão Suspensões",
+"preco": 399.0,
+"unidade_preco": "jogo",
+"url": "https://www.tebaosuspensoes.com.br/Product/Details/4987961",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50
+},
+"troca_junto": [
+"Molas próprias para rosca",
+"Mão de obra de solda e montagem"
+],
+"observacoes": "Não é kit completo. Confirmar a aplicação no Etios.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "ar-castor-1",
+"categoria": "suspensao",
+"tipo": "suspensao_ar",
+"nome": "Castor Kit 1 AirRide Black 8 mm",
+"descricao": "Kit a ar para Toyota",
+"loja": "Castor Suspensões",
+"preco": 3549.0,
+"unidade_preco": "kit, promocional; cheio 3.899,00",
+"url": "https://www.castorsuspensoes.com.br/kit-air-ride-black-8mm-toyota",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"mangueira_mm": 8,
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50
+},
+"troca_junto": [
+"Bolsas e suportes adaptados ao Etios",
+"Reservatório no porta-malas",
+"Mão de obra"
+],
+"observacoes": "A página é Toyota em geral: confirmar Etios.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "ar-castor-4",
+"categoria": "suspensao",
+"tipo": "suspensao_ar",
+"nome": "Castor Kit 4 Super Black 10 mm",
+"descricao": "Com FlatTank e compressor",
+"loja": "Castor Suspensões",
+"preco": 4699.0,
+"unidade_preco": "kit",
+"url": "https://www.castorsuspensoes.com.br/kit-4-airride-super-black-10-flattank-compressor-585xc-toyota",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "sim",
+"especificacoes": {
+"mangueira_mm": 10,
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50
+},
+"troca_junto": [
+"Bolsas e suportes adaptados ao Etios",
+"Reservatório no porta-malas",
+"Mão de obra"
+],
+"observacoes": "Etios aparece na escolha de modelo. O Kit 3 foi visto pelo mesmo valor: confirmar.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "ar-castor-6",
+"categoria": "suspensao",
+"tipo": "suspensao_ar",
+"nome": "Castor Kit 6 AirRide Sensor Ultra",
+"descricao": "10 mm, com sensores de altura",
+"loja": "Castor Suspensões",
+"preco": 8049.0,
+"unidade_preco": "kit",
+"url": "https://www.castorsuspensoes.com.br/kit-6-airride-sensor-ultra-toyota",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"mangueira_mm": 10,
+"regua_3d_mm": [
+0,
+90
+],
+"limite_rua_mm": 50
+},
+"troca_junto": [
+"Bolsas e suportes adaptados ao Etios",
+"Reservatório no porta-malas",
+"Mão de obra"
+],
+"observacoes": "A página é Toyota em geral: confirmar Etios.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "batente-diant-kit",
+"categoria": "suspensao",
+"tipo": "batente",
+"nome": "Kit coxim, batente e coifa",
+"descricao": "Etios 2013 a 2022",
+"loja": "LG Furlan",
+"preco": 146.99,
+"unidade_preco": "kit; conferir se é um lado",
+"url": "https://www.lgfurlan.com.br/MLB-2622693004-kit-coxim-batente-coifa-amortecedor-toyota-etios-2013-a-2022-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"posicao": "dianteiro, a confirmar"
+},
+"troca_junto": [
+"Alinhamento"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "batente-tras",
+"categoria": "suspensao",
+"tipo": "batente",
+"nome": "Kit batente e coifa traseiro",
+"descricao": "Hatch, sedã e Cross",
+"loja": "Dfast Peças",
+"preco": 44.49,
+"unidade_preco": "par",
+"url": "https://www.dfastpecas.com/MLB-3610630085-kit-batente-toyota-etios-hatch-sedan-cross-traseiro-par-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"posicao": "traseiro"
+},
+"troca_junto": [],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "porca-ceriolli",
+"categoria": "rodas",
+"tipo": "porca_roda",
+"nome": "16 porcas M12x1,5 para roda de liga",
+"descricao": "Cromadas, chave 21",
+"loja": "Ceriolli Rodas e Pneus",
+"preco": 116.58,
+"unidade_preco": "jogo (16)",
+"url": "https://www.ceriollirodasepneus.com.br/MLB-4267976150-16-porcas-roda-liga-leve-toyota-etios-yaris-12x150-ch21-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"rosca": "M12x1.5",
+"cor": "cromado"
+},
+"troca_junto": [],
+"observacoes": "Conferir o assento (cônico ou plano) com a roda.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "porca-epman",
+"categoria": "rodas",
+"tipo": "porca_roda",
+"nome": "Porcas coloridas Epman M12x1,5",
+"descricao": "Aço forjado, 20 peças",
+"loja": "HParts Brasil",
+"preco": 237.0,
+"unidade_preco": "jogo (20)",
+"url": "https://www.hpartsbrasil.com.br/MLB-4128135844-porcas-de-roda-lug-nuts-esportiva-m1215-epman-colorida-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"rosca": "M12x1.5",
+"material": "aço"
+},
+"troca_junto": [],
+"observacoes": "O Etios usa 16: sobram 4. Conferir o assento.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "porca-vermelha",
+"categoria": "rodas",
+"tipo": "porca_roda",
+"nome": "Porcas vermelhas de alumínio M12x1,5",
+"descricao": "Alumínio forjado, 20 peças",
+"loja": "Apartelumen",
+"preco": 377.0,
+"unidade_preco": "jogo (20)",
+"url": "https://apartelumen.com.br/shop/acessorios/jogo-porca-de-roda-lug-nuts-m12x15-aluminio-vermelho/",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"rosca": "M12x1.5",
+"material": "alumínio",
+"cor": "vermelho"
+},
+"troca_junto": [],
+"observacoes": "O Etios usa 16: sobram 4. Conferir o assento.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "espacador-emblemax",
+"categoria": "rodas",
+"tipo": "espacador",
+"nome": "Espaçador 13 mm com anel 4x100/4x108",
+"descricao": "Abre a bitola em 13 mm por lado",
+"loja": "Emblemax",
+"preco": 296.67,
+"unidade_preco": "par",
+"url": "https://emblemax.com.br/en/produto/espacador-com-anel-centralizador-4x100-4x108-2-pcs/",
+"url_tipo": "produto",
+"selo": "a_confirmar",
+"visual3d": "sim",
+"especificacoes": {
+"espessura_mm": 13,
+"furacao": "4x100"
+},
+"troca_junto": [
+"Prisioneiros mais longos, se faltar rosca"
+],
+"observacoes": "Anúncio cita Toyota de 4 furos. O furo de 54,1 mm não foi confirmado. Usar só com a roda original ou de ET alto.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "esc-interm-ibiza",
+"categoria": "escape",
+"tipo": "escape_intermediario",
+"nome": "Abafador intermediário 10Y03",
+"descricao": "Etios 2012 a 2021",
+"loja": "Ibiza Autopeças",
+"preco": 170.46,
+"unidade_preco": "unidade",
+"url": "https://www.ibizaautopecas.com.br/MLB-5217714548-escapamento-abafador-intermediario-etios-2012-a-2021-10y03-_JM",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "10Y03"
+},
+"troca_junto": [
+"Abraçadeiras e coxins de borracha"
+],
+"observacoes": "Reposição, não esportivo.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "esc-interm-amam",
+"categoria": "escape",
+"tipo": "escape_intermediario",
+"nome": "Silencioso intermediário Amam 88.119",
+"descricao": "Etios 1.3 e 1.5 2013",
+"loja": "Amam Escapamentos",
+"preco": null,
+"unidade_preco": "unidade, preço não encontrado",
+"url": "https://www.amamescapamentos.com.br/silencioso-escapamento-intermedi-rio-toyota-etios-hatch-e-sedan-1-3-1-5",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "88.119"
+},
+"troca_junto": [
+"Abraçadeiras e coxins de borracha"
+],
+"observacoes": "Combina com o abafador traseiro Amam do catálogo.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "esc-jk-2pol",
+"categoria": "escape",
+"tipo": "abafador",
+"nome": "Abafador JK inox 2 polegadas",
+"descricao": "Inox 304 com lã de rocha",
+"loja": "Pecascap",
+"preco": 215.0,
+"unidade_preco": "unidade, no Pix, valor aproximado",
+"url": "https://www.pecascap.com.br/abafadores-silenciosos/abafador-esportivo-jk-em-inox-2-pol-adaptacao-universal",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"material": "inox 304",
+"diametro_pol": 2
+},
+"troca_junto": [
+"Corte e solda no tubo",
+"Conferir ruído permitido"
+],
+"observacoes": "Fica por baixo do carro.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "ponteira-carbono-vl",
+"categoria": "escape",
+"tipo": "ponteira",
+"nome": "Ponteira P009 inox e fibra de carbono",
+"descricao": "Entrada 2,5 e saída 3,5 polegadas",
+"loja": "VL Scapp",
+"preco": 495.0,
+"unidade_preco": "unidade, no Pix",
+"url": "https://www.vlscapp.com.br/ponteira-de-escapamento-inox-e-fibra-de-carbono",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "inox e carbono",
+"entrada_pol": 2.5,
+"saida_pol": 3.5,
+"forma3d": 4
+},
+"troca_junto": [
+"Medir o tubo do carro",
+"Redução, se preciso"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "ponteira-carbono-amazon",
+"categoria": "escape",
+"tipo": "ponteira",
+"nome": "Ponteira universal fibra de carbono",
+"descricao": "Uma saída",
+"loja": "Amazon",
+"preco": 89.0,
+"unidade_preco": "unidade",
+"url": "https://www.amazon.com.br/Ponteira-Escapamento-Esportivo-Universal-Carbono/dp/B0BW351X9K",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "carbono",
+"forma3d": 4
+},
+"troca_junto": [
+"Medir o tubo do carro"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "ponteira-hp-v2",
+"categoria": "escape",
+"tipo": "ponteira",
+"nome": "Ponteira HP Racing V2 inox",
+"descricao": "Uma saída",
+"loja": "HP Racing",
+"preco": 359.99,
+"unidade_preco": "unidade",
+"url": "https://www.loja.hpracing.com.br/MLB-1253859613-ponteira-esportiva-escapamento-carro-universal-inox-v2-hp-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "inox",
+"forma3d": 3
+},
+"troca_junto": [
+"Medir o tubo do carro"
+],
+"observacoes": "",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "ponteira-burned",
+"categoria": "escape",
+"tipo": "ponteira",
+"nome": "Ponteira inox queimada (azulada)",
+"descricao": "Encaixe de 1 a 2 polegadas",
+"loja": "Gustacarparts",
+"preco": 249.0,
+"unidade_preco": "unidade",
+"url": "https://www.gustacarparts.com.br/escapamento-esportivo/ponteiras-esportivas/",
+"url_tipo": "lista",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"material": "inox",
+"cor": "azulada",
+"entrada_pol": [
+1,
+2
+],
+"forma3d": 5
+},
+"troca_junto": [
+"Medir o tubo do carro"
+],
+"observacoes": "A loja também tem uma curva queimada por 79,90.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "intake-kit-3pol",
+"categoria": "motor_aspirado",
+"tipo": "intake",
+"nome": "Kit intake 3 polegadas",
+"descricao": "Filtro, mangueira, tubo, suporte e abraçadeiras",
+"loja": "Mercado Livre",
+"preco": 399.0,
+"unidade_preco": "kit",
+"url": "https://produto.mercadolivre.com.br/MLB-4216345544-kit-intake-filtro-de-ar-esportivo-universal-3-polegadas-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "sim",
+"especificacoes": {
+"boca_mm": [
+76,
+64
+]
+},
+"troca_junto": [
+"Adaptação no corpo de borboleta",
+"Suporte do sensor MAF, se o carro usar"
+],
+"observacoes": "Já vem com tubo, ao contrário do filtro K&N do catálogo.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "bobina-aton",
+"categoria": "motor_aspirado",
+"tipo": "bobina",
+"nome": "Bobinas Aton AT0236",
+"descricao": "Módulo de 3 pinos, Etios 2013 em diante",
+"loja": "Venko Autoparts",
+"preco": 365.28,
+"unidade_preco": "kit (4)",
+"url": "https://www.venkoautoparts.com.br/ignicao/bobina-de-ignicao/bobina-de-ignicao-toyota-etios-at0236",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "AT0236",
+"original": "90919-02263"
+},
+"troca_junto": [],
+"observacoes": "Outra loja vende a Aton por 178,50 cada: confirmar que o kit tem 4.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "bobina-ngk",
+"categoria": "motor_aspirado",
+"tipo": "bobina",
+"nome": "Bobina NGK U5493",
+"descricao": "Etios 1.5 16V 2012 a 2016",
+"loja": "Asllan Autopeças",
+"preco": null,
+"unidade_preco": "unidade a 329,38 no Pix; conferir quantidade",
+"url": "https://www.asllanautopecas.com.br/bobina-de-ignicao-ngk-u5493-toyota-etios-cod10081",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"codigo": "U5493",
+"original": "90919-02263",
+"preco_unitario": 329.38
+},
+"troca_junto": [],
+"observacoes": "Uma por cilindro: quatro no carro.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "bateria-moura-50",
+"categoria": "motor_aspirado",
+"tipo": "bateria",
+"nome": "Bateria Moura 50 Ah M50ED",
+"descricao": "Indicada para Etios 2012 a 2023, menos a Sport",
+"loja": "Disk Baterias",
+"preco": 530.0,
+"unidade_preco": "unidade",
+"url": "https://www.distribaterias.com.br/bateria-moura-50ah-m50-ed",
+"url_tipo": "produto",
+"selo": "especifico",
+"visual3d": "nao",
+"especificacoes": {
+"capacidade_ah": 50,
+"codigo": "M50ED"
+},
+"troca_junto": [],
+"observacoes": "Vista por 479 a 530, conforme a cidade.",
+"visto_em": "2026-12-26",
+"conferir": true
+},
+{
+"id": "turbo-booster-kit",
+"categoria": "turbo",
+"tipo": "controlador_pressao",
+"nome": "Kit booster com chave",
+"descricao": "Regulador, solenoide, manômetro e mangueira",
+"loja": "Full Turbos",
+"preco": 275.5,
+"unidade_preco": "kit, à vista; cheio 290,00",
+"url": "https://www.fullturbos.com.br/kit-booster-modelo-01-unique1.html",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {},
+"troca_junto": [
+"Acerto de injeção"
+],
+"observacoes": "Só faz sentido com turbo montado e acertado.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-tubo-90",
+"categoria": "turbo",
+"tipo": "pressurizacao",
+"nome": "Tubo de alumínio curva 90 graus",
+"descricao": "2 polegadas, 500 mm",
+"loja": "Full Turbos",
+"preco": 138.0,
+"unidade_preco": "unidade",
+"url": "https://www.fullturbos.com.br/MLB-1762147815-tubo-em-aluminio-curva-90-2pol-x-500mm-metal-horse-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"diametro_pol": 2,
+"material": "alumínio 6063 T6"
+},
+"troca_junto": [
+"Mangotes e abraçadeiras"
+],
+"observacoes": "Quantidade depende do projeto.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-mangote-25",
+"categoria": "turbo",
+"tipo": "pressurizacao",
+"nome": "Mangote de silicone 2,5 polegadas SPA",
+"descricao": "Preto e azul",
+"loja": "Full Turbos",
+"preco": 72.0,
+"unidade_preco": "unidade",
+"url": "https://www.fullturbos.com.br/MLB-1127467366-mangote-pressurizaco-silicone-25-pretoazul-spa-turbo-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"diametro_pol": 2.5,
+"material": "silicone"
+},
+"troca_junto": [
+"Abraçadeiras"
+],
+"observacoes": "Combina com o intercooler de 63 mm do catálogo.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-mangote-3",
+"categoria": "turbo",
+"tipo": "pressurizacao",
+"nome": "Mangote de silicone 3 polegadas",
+"descricao": "Preto, 10 cm",
+"loja": "M3 Performance",
+"preco": 69.9,
+"unidade_preco": "unidade",
+"url": "https://www.m3performance.com.br/MLB-2223305156-mangote-em-silicone-preto-3-polegadas-x-10cm-_JM",
+"url_tipo": "produto",
+"selo": "universal",
+"visual3d": "nao",
+"especificacoes": {
+"diametro_pol": 3,
+"comprimento_mm": 100,
+"material": "silicone"
+},
+"troca_junto": [
+"Abraçadeiras"
+],
+"observacoes": "Serve também para intake de 76 mm.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "intake-tubo-medida",
+"categoria": "motor_aspirado",
+"tipo": "tubo_intake",
+"nome": "Tubo de intake sob medida",
+"descricao": "Tubo do corpo de borboleta até o filtro, feito em oficina",
+"loja": "Sob medida em oficina",
+"preco": null,
+"unidade_preco": "orçamento",
+"url": null,
+"url_tipo": "nenhuma",
+"selo": "sob_medida",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Abraçadeiras e mangote de silicone",
+"Suporte para o tubo não vibrar"
+],
+"observacoes": "Leve o filtro junto: a boca de 76 mm define o tubo. Peça para medir com o capô fechado, manter as tomadas de ar e o sensor originais e deixar o filtro longe de calor e água.",
+"visto_em": "2026-12-26",
+"conferir": false
+},
+{
+"id": "turbo-downpipe",
+"categoria": "turbo",
+"tipo": "downpipe",
+"nome": "Downpipe sob medida",
+"descricao": "Liga a saída da turbina ao escape",
+"loja": "Sob medida em oficina",
+"preco": null,
+"unidade_preco": "orçamento",
+"url": null,
+"url_tipo": "nenhuma",
+"selo": "sob_medida",
+"visual3d": "sim",
+"especificacoes": {},
+"troca_junto": [
+"Manta térmica",
+"Suporte da sonda"
+],
+"observacoes": "Só dá para medir com a turbina e o coletor no lugar. Peça flange igual ao da turbina, bucha para a sonda e folga do cárter e da direção.",
+"visto_em": "2026-12-26",
+"conferir": false
+}
+]

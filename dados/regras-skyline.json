@@ -1,0 +1,659 @@
+[
+ {
+  "id": "sky-roda-furacao",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "furacao",
+    "op": "!=",
+    "valor": "5x114,3"
+   }
+  ],
+  "texto": "Não monta: o R34 usa furação 5x114,3.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-roda-pneu",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=",
+    "valor": 18
+   }
+  ],
+  "texto": "Aro diferente de 18 pede 4 pneus novos.",
+  "exige_tipos": [
+   "pneu"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-roda-anel",
+  "nivel": "recomendado",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Meça o cubo do carro. Se o furo da roda for maior, use anel centralizador.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-pneu-aro",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pneu"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=campo",
+    "valor": "roda.aro"
+   }
+  ],
+  "texto": "Este pneu não serve no aro escolhido.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-roda-sem-et",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "et",
+    "op": "==",
+    "valor": null
+   }
+  ],
+  "texto": "O anúncio não informa o ET. Peça à loja antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-roda-larga",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "tala",
+    "op": ">=",
+    "valor": 9.5
+   }
+  ],
+  "texto": "Roda mais larga que a original (9 polegadas). Pode raspar no para-lama.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-roda-fora",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "borda_externa_a_mais_mm",
+    "op": ">",
+    "valor": 10
+   }
+  ],
+  "texto": "A roda fica {borda_externa_a_mais_mm} mm mais para fora. Ela não pode passar do para-lama.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "sky-altura-legal",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "projeto.altura_livre_mm",
+    "op": "<",
+    "valor": 100
+   }
+  ],
+  "texto": "Abaixo de 100 mm do chão, não pode rodar na rua.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-altura-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a altura: autorização do Detran, inspeção e altura no documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "sky-alinhamento",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar",
+   "braco_camber"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Faça alinhamento depois da montagem.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-camber",
+  "nivel": "recomendado",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "projeto.altura_livre_mm",
+    "op": "<",
+    "valor": 120
+   }
+  ],
+  "texto": "Baixando mais de 30 mm, as rodas de trás tombam para dentro e comem pneu. O braço regulável corrige.",
+  "exige_tipos": [
+   "braco_camber"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sky-susp-uma",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Só cabe um tipo: mola, rosca ou ar.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-rosca-amort",
+  "nivel": "aviso",
+  "tipos": [
+   "rosca"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O kit de rosca já traz amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "amortecedor"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-intake-calor",
+  "nivel": "aviso",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Muda mais o som que a força. Proteja o filtro do calor e da água.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-intake-caixa",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O intake tira a caixa original: o filtro de caixa não é usado.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "filtro_inbox"
+  ],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-turbo-pecas",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Trocar as duas turbinas por uma pede turbina, downpipe, intercooler e mais combustível.",
+  "exige_tipos": [
+   "turbina",
+   "downpipe",
+   "intercooler",
+   "bicos",
+   "bomba"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "kit_turbo",
+   "supercharger",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sky-turbina-coletor",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "turbina"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A turbina única precisa de um coletor com a mesma flange.",
+  "exige_tipos": [
+   "coletor_turbo"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "supercharger",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sky-kit-pecas",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Confirme no pedido o que vem no kit. Combustível e acerto ficam por sua conta.",
+  "exige_tipos": [
+   "bicos",
+   "bomba"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "coletor_turbo",
+   "turbina",
+   "intercooler",
+   "supercharger",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-turbo-acerto",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Precisa de acerto: injeção programável.",
+  "exige_tipos": [
+   "injecao_programavel"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "sky-turbo-embreagem",
+  "nivel": "recomendado",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Com mais força, a embreagem original tende a patinar.",
+  "exige_tipos": [
+   "embreagem"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sky-turbo-risco",
+  "nivel": "aviso",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mais pressão que a original pede acerto e combustível. Pressão mal acertada quebra motor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-turbo-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Aumentar potência mexe no documento. Consulte o Detran antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "sky-escape-silencio",
+  "nivel": "aviso",
+  "tipos": [
+   "abafador",
+   "escape_completo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mantenha silenciador e catalisador: sem eles, dá multa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-disco-pastilha",
+  "nivel": "recomendado",
+  "tipos": [
+   "disco"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Disco novo pede pastilha nova.",
+  "exige_tipos": [
+   "pastilha"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sky-lanterna-fume",
+  "nivel": "aviso",
+  "tipos": [
+   "lanterna_traseira"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Lente escura só vale na rua se for homologada.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-pelicula",
+  "nivel": "aviso",
+  "tipos": [
+   "pelicula_vidro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Transparência mínima: 70% no para-brisa e vidros da frente, 28% nos outros.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-cor-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a cor de mais da metade do carro: avise o Detran antes e atualize o documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-lip-altura",
+  "nivel": "aviso",
+  "tipos": [
+   "lip"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O lip raspa primeiro em lombada e rampa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-capo-pinos",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "capo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Capô de fibra pede pinos de trava.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-volante-airbag",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "volante"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Tira o airbag do motorista. Precisa de cubo próprio.",
+  "exige_tipos": [
+   "cubo_volante"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "sky-cinto-concha",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "cinto_competicao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Cinto de 4 pontos pede banco concha e fixação na estrutura.",
+  "exige_tipos": [
+   "banco_concha"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sky-carona-cinto",
+  "nivel": "recomendado",
+  "tipos": [
+   "banco_carona"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O carona também precisa do próprio cinto.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-pinca-uma",
+  "nivel": "aviso",
+  "tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Escolha pintura ou capa de pinça.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-seis-bicos",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "bicos"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Seis cilindros: são 6 bicos iguais.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sky-import",
+  "nivel": "aviso",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "rosca",
+   "radiador",
+   "saia",
+   "difusor",
+   "capo",
+   "lip"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Peça deste carro quase sempre vem de fora: some frete, imposto e prazo.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sky-awd",
+  "nivel": "aviso",
+  "tipos": [
+   "pneu",
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A tração é nas quatro: troque os quatro pneus juntos, da mesma medida.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ }
+]
