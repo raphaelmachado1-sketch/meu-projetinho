@@ -12,6 +12,7 @@ export const CREDITOS=[
   ["Astra", "02_Chevrolet Astra", "foxcgi", "foxcgi", "4dbf081570584f6d911fa6e009d35234"],
   ["Skyline R34", "Nissan Skyline R34 GT-R", "Lexyc16", "Lexyc16", "ff8fb2251dfa4bb9979e7022c5a6666c"],
   ["Civic G10", "Honda civic", "Aldios", "Aldios", "ff844e296f214e709c0d0691d031c68b"],
+  ["Gol G3 (frente; a traseira foi modelada para este projeto)", "Saveiro G3", "Ramon Dos Santos", "Ramon.Dos.Santos", "2b5c1ffec3b545168ab5280296cd5ffa"],
   ["Saveiro G3", "Saveiro G3", "Ramon Dos Santos", "Ramon.Dos.Santos", "2b5c1ffec3b545168ab5280296cd5ffa"],
   ["Kombi", "Volkswagen Kombi Micro Bus", "winterborn", "winterborn", "d34fd744db1c4f84ad40c854ddbff9e9"],
   ["Fusca", "[FREE] Volkswagen Beetle 1957", "Velrifea", "Velrifea", "dad1bf64ba9a489ab8bdb0897c79d9fa"],
