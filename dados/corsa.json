@@ -888,7 +888,7 @@
   "troca_junto": [
    "Alinhamento e cambagem"
   ],
-  "observacoes": "O anúncio não diz se é esportiva: pergunte quanto baixa. O valor no 3D é estimado. Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "A traseira da Wagon é mais pesada: confirme se serve nela. O anúncio não diz se é esportiva: pergunte quanto baixa. O valor no 3D é estimado. Preço visto em página de lista: confirme o anúncio.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -904,13 +904,13 @@
   "unidade_preco": "kit",
   "url": "https://www.magazineluiza.com.br/busca/kit+suspensao",
   "url_tipo": "lista",
-  "selo": "especifico",
+  "selo": "a_confirmar",
   "visual3d": "sim",
   "especificacoes": {},
   "troca_junto": [
    "Alinhamento e cambagem"
   ],
-  "observacoes": "Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "A traseira da Wagon é mais pesada: confirme se serve nela. Preço visto em página de lista: confirme o anúncio.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -932,7 +932,7 @@
   "troca_junto": [
    "Alinhamento e cambagem"
   ],
-  "observacoes": "Bem mais barato que o outro: confirme se vem o jogo de quatro. Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "A traseira da Wagon é mais pesada: confirme se serve nela. Bem mais barato que o outro: confirme se vem o jogo de quatro. Preço visto em página de lista: confirme o anúncio.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -948,13 +948,13 @@
   "unidade_preco": "kit",
   "url": "https://www.mercadolivre.com.br/pagina/suspensoessuspensoes",
   "url_tipo": "lista",
-  "selo": "especifico",
+  "selo": "a_confirmar",
   "visual3d": "sim",
   "especificacoes": {},
   "troca_junto": [
    "Alinhamento e cambagem"
   ],
-  "observacoes": "O preço não apareceu na busca.",
+  "observacoes": "O preço não apareceu na busca. Confirme se serve na Wagon.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -974,7 +974,7 @@
   "visual3d": "nao",
   "especificacoes": {},
   "troca_junto": [],
-  "observacoes": "Confirme o ano do seu. Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "A traseira da Wagon é mais pesada: confirme se serve nela. Confirme o ano do seu. Preço visto em página de lista: confirme o anúncio.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -1189,43 +1189,23 @@
   "ofertas": []
  },
  {
-  "id": "cor-silencioso",
-  "categoria": "escape",
-  "tipo": "abafador",
-  "nome": "Silencioso final Corsa Wind hatch",
-  "descricao": "1994 a 2003, desenho original",
-  "loja": "Mercado Livre",
-  "preco": 102.62,
-  "unidade_preco": "unidade",
-  "url": "https://www.mercadolivre.com.br/pagina/scap-shop",
-  "url_tipo": "lista",
-  "selo": "especifico",
-  "visual3d": "nao",
-  "especificacoes": {},
-  "troca_junto": [],
-  "observacoes": "É de reposição: não muda o som. Preço visto em página de lista: confirme o anúncio.",
-  "visto_em": "2026-12-27",
-  "conferir": true,
-  "ofertas": []
- },
- {
-  "id": "cor-aero",
+  "id": "cor-aero-medida",
   "categoria": "exterior",
   "tipo": "aerofolio",
-  "nome": "Aerofólio Corsa hatch 2 portas",
-  "descricao": "1995 a 2002",
-  "loja": "Mercado Livre",
-  "preco": 190.0,
+  "nome": "Aerofólio de teto na medida da Wagon",
+  "descricao": "Fibra, para pintar",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
   "unidade_preco": "unidade",
-  "url": "https://www.mercadolivre.com.br/pagina/amcacessrios4087",
-  "url_tipo": "lista",
-  "selo": "especifico",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
   "visual3d": "sim",
   "especificacoes": {},
   "troca_junto": [
    "Pintura na cor do carro"
   ],
-  "observacoes": "O desenho no 3D é aproximado. Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "As prontas que achei são do hatch de 2 portas. O desenho no 3D é aproximado.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -1247,7 +1227,7 @@
   "troca_junto": [
    "Pintura na cor do carro"
   ],
-  "observacoes": "As prontas que achei são do 4 portas.",
+  "observacoes": "As prontas que achei são do hatch de 4 portas: peça para conferir a medida.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -1287,7 +1267,7 @@
   "visual3d": "nao",
   "especificacoes": {},
   "troca_junto": [],
-  "observacoes": "Confirme se serve no hatch. Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "Confirme se serve na Wagon. Preço visto em página de lista: confirme o anúncio.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
@@ -1313,15 +1293,15 @@
   "ofertas": []
  },
  {
-  "id": "cor-lant-fume-99",
+  "id": "cor-lant-fume-wagon",
   "categoria": "luzes",
   "tipo": "lanterna_traseira",
-  "nome": "Lanterna traseira fumê Corsa hatch 2 portas",
+  "nome": "Par de lanternas fumê Corsa hatch, Wagon e picape",
   "descricao": "1994 a 1999",
-  "loja": "Magazine Luiza",
-  "preco": 99.99,
-  "unidade_preco": "um lado",
-  "url": "https://www.magazineluiza.com.br/busca/corsa+lanterna",
+  "loja": "Mercado Livre",
+  "preco": 163.5,
+  "unidade_preco": "par",
+  "url": "https://lista.mercadolivre.com.br/lanterna-fume-corsa-wagon",
   "url_tipo": "lista",
   "selo": "especifico",
   "visual3d": "sim",
@@ -1329,21 +1309,21 @@
    "lant3d": "fume"
   },
   "troca_junto": [],
-  "observacoes": "Confirme se é um lado ou o par. Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "O anúncio cita a Wagon. Confirme o ano do seu. Preço visto em página de lista: confirme o anúncio.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []
  },
  {
-  "id": "cor-lant-fume-87",
+  "id": "cor-lant-fume-wagon-00",
   "categoria": "luzes",
   "tipo": "lanterna_traseira",
-  "nome": "Lanterna traseira fumê Corsa Wind",
-  "descricao": "1994 a 1999, outro vendedor",
-  "loja": "Magazine Luiza",
-  "preco": 87.76,
-  "unidade_preco": "um lado",
-  "url": "https://www.magazineluiza.com.br/busca/corsa+lanterna",
+  "nome": "Par de lanternas fumê Wagon e picape",
+  "descricao": "2000 a 2002",
+  "loja": "Mercado Livre",
+  "preco": 148.0,
+  "unidade_preco": "par",
+  "url": "https://lista.mercadolivre.com.br/lanterna-fume-corsa-wagon",
   "url_tipo": "lista",
   "selo": "especifico",
   "visual3d": "sim",
@@ -1351,7 +1331,7 @@
    "lant3d": "fume"
   },
   "troca_junto": [],
-  "observacoes": "Preço no Pix. Confirme se é um lado ou o par. Preço visto em página de lista: confirme o anúncio.",
+  "observacoes": "Preço no Pix. Confirme o ano do seu. Preço visto em página de lista: confirme o anúncio.",
   "visto_em": "2026-12-27",
   "conferir": true,
   "ofertas": []

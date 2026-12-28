@@ -5,7 +5,7 @@ Cada modelo pertence ao seu autor e está sob a licença [CC BY 4.0](https://cre
 ## Carros
 
 - Toyota Supra MK4: [Toyota Supra MK4 (LowPoly)](https://sketchfab.com/3d-models/36e53ad2f8f04e819baf5519dcb1bf7a), de [Mike Farrant](https://sketchfab.com/MikeFarrant)
-- Corsa: [Opel Corsa B - Low Poly](https://sketchfab.com/3d-models/773b1c83b4a240f2ac415c351d3a65c6), de [JiggleSticks](https://sketchfab.com/JiggleSticks)
+- Corsa Wagon: [Chevrolet Corsa Wagon](https://sketchfab.com/3d-models/fdfe6844201843e3b965c17c8dc6cc17), de [no_lo_seXD](https://sketchfab.com/no_lo_seXD)
 - Escort XR3: [1986 Ford Escort XR3](https://sketchfab.com/3d-models/69eb711566834234b5dfbde3c6d4ee0a), de [Ezo](https://sketchfab.com/EzoYEAHH)
 - Kadett: [CHEVROLET KADETT BRASILEIRO](https://sketchfab.com/3d-models/e551d92e5dd146cbb9a89a1237e88763), de [denermahlke](https://sketchfab.com/denermahlke)
 - Monza: [Monza SLE 2.0](https://sketchfab.com/3d-models/77d99ee2ecaf46738f79a747f6a68d04), de [lael.eugenio](https://sketchfab.com/lael.eugenio)

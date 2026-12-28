@@ -2,7 +2,7 @@
 export const CREDITOS=[
  ["Carros",[
   ["Toyota Supra MK4", "Toyota Supra MK4 (LowPoly)", "Mike Farrant", "MikeFarrant", "36e53ad2f8f04e819baf5519dcb1bf7a"],
-  ["Corsa", "Opel Corsa B - Low Poly", "JiggleSticks", "JiggleSticks", "773b1c83b4a240f2ac415c351d3a65c6"],
+  ["Corsa Wagon", "Chevrolet Corsa Wagon", "no_lo_seXD", "no_lo_seXD", "fdfe6844201843e3b965c17c8dc6cc17"],
   ["Escort XR3", "1986 Ford Escort XR3", "Ezo", "EzoYEAHH", "69eb711566834234b5dfbde3c6d4ee0a"],
   ["Kadett", "CHEVROLET KADETT BRASILEIRO", "denermahlke", "denermahlke", "e551d92e5dd146cbb9a89a1237e88763"],
   ["Monza", "Monza SLE 2.0", "lael.eugenio", "lael.eugenio", "77d99ee2ecaf46738f79a747f6a68d04"],
