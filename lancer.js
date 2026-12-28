@@ -1,5 +1,5 @@
 // Mitsubishi Lancer Sportback Ralliart 2.0 turbo 4x4 e tudo que se troca nele. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motor4B,tampa4B as tampaT} from './motores.js';

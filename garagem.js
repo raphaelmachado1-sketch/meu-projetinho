@@ -1,5 +1,5 @@
 // Cena da garagem: renderizador, texturas procedurais, móveis, luz e reflexo do piso.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {OrbitControls} from './lib/OrbitControls.js';
 import {Reflector} from './lib/Reflector.js';
 const cv=document.getElementById('c');
@@ -126,4 +126,6 @@ function acende(){const k=nt?.15:1;LUZ.forEach(([l,i],j)=>l.intensity=i*(j===3&&
 export function noite(on){nt=on;acende()}
 // dentro do carro e no cofre a vista se acostuma: mais luz de preenchimento
 export function claridade(v){cl=v;acende()}
+// modo leve: sem o reflexo do piso e com sombra menor
+export function economia(){refl.visible=false;for(const[l]of LUZ)if(l.shadow&&l.castShadow)l.shadow.mapSize.set(512,512)}
 export {R,S,cam,ctl,cv,room,add,std,box,pl,ss,tex,fbm};

@@ -1,5 +1,5 @@
 // Chevrolet Opala cupê 1975 a 1979, seis cilindros 4.1, e tudo que se troca nele. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motor250,tampa250,M250} from './motores.js';

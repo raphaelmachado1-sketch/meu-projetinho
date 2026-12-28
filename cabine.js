@@ -1,5 +1,5 @@
 // Peças de interior que servem em mais de um carro.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {std,box} from './garagem.js';
 import {DS,cy,mesh,casca,ph} from './base.js';
 const alcaM=std(0x141416,.95,0,DS),polido=std(0xc9cdd0,.18,.95,DS);

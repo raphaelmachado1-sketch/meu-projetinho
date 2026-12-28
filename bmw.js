@@ -1,5 +1,5 @@
 // BMW E36 cupê de seis cilindros (325i e 328i) e tudo que se troca nele. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorM50,tampaB,M50} from './motores.js';

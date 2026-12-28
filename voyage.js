@@ -1,5 +1,5 @@
 // Volkswagen Voyage quadrado 1.8 AP e tudo que se troca nele. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorAP} from './motores.js';

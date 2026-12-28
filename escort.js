@@ -1,5 +1,5 @@
 // Ford Escort XR3 1986 e tudo que se troca nele. O motor desenhado é o AP 1.8 deitado de lado. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorAP} from './motores.js';

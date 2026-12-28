@@ -1,6 +1,6 @@
 // Interface: escolha do carro, painéis, câmera, projeto e lembrança do que foi montado.
-import * as T from 'three';
-import {R,S,cam,ctl,cv,room,noite,claridade,ss,HX} from './garagem.js';
+import * as T from './lib/three.module.js';
+import {R,S,cam,ctl,cv,room,noite,claridade,ss,HX,economia} from './garagem.js';
 import {junta} from './motor.js';
 for(const g of room.children)if(g.isGroup)junta(g).traverse(o=>{if(o.isMesh)o.castShadow=o.receiveShadow=true});
 import * as SOM from './som.js';
@@ -9,7 +9,11 @@ import {CARROS} from './carros.js';
 const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const bot=(x,f,on)=>{const b=el('button',x);b.type='button';if(on!==undefined)b.setAttribute('aria-pressed',!!on);b.onclick=f;return b};
 const R$=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const falha=m=>{$('load').hidden=false;$('msg').textContent=m;$('bar').parentElement.hidden=true};
+const falha=m=>{caiu();antes.diz(m)};
+// lembrança da aba: qual carro reabrir, se a página foi derrubada e se o aparelho pede o modo leve
+const SS={le(k){try{return JSON.parse(sessionStorage.getItem('mp-'+k))}catch{return null}},poe(k,v){try{v==null?sessionStorage.removeItem('mp-'+k):sessionStorage.setItem('mp-'+k,JSON.stringify(v));return true}catch{return false}}};
+const caiu=()=>SS.poe('vivo',null),recomeca=(k,x)=>{caiu();if(!SS.poe('abre',[k,!!x]))return false;location.reload();return true};
+if(SS.le('vivo')){SS.poe('leve',1);caiu()}const leve=!!SS.le('leve');if(leve)economia();addEventListener('pagehide',caiu);document.addEventListener('visibilitychange',()=>document.hidden?caiu():ui.aberto&&SS.poe('vivo',1));
 const lerJ=async f=>{const r=await fetch('dados/'+f);if(!r.ok)throw Error(f);return r.json()};
 
 // ---------- estado ----------
@@ -35,7 +39,7 @@ function vista(k,ja){ui.vista=k;const[,d,t,w,h,p,fv]=VISTAS[k];cam.fov=fv||(cam.
  for(const b of $('vistas').children)b.setAttribute('aria-pressed',b.dataset.k===k);C?.capo(k==='motor',calmo.matches);C?.raioX(k==='mola');if(ja){cam.position.copy(P1);ctl.target.copy(T1);voo=null}else voo={p0:cam.position.clone(),t0:ctl.target.clone(),p1:P1,t1:T1,k:0};R.shadowMap.needsUpdate=true;dirty=true;if(pronto)aplica()}
 const montaVistas=()=>$('vistas').replaceChildren(...Object.keys(VISTAS).map(k=>{const b=bot(VISTAS[k][0],()=>vista(k),false);b.dataset.k=k;return b}));
 let tamA=0;// nitidez: menor enquanto o carro gira, se o aparelho pedir; cheia quando para
-const NIT=[...new Set([2,1.5,1.2,1,.75].map(q=>Math.min(q,devicePixelRatio||1)))];let nv=Math.min(1,NIT.length-1),md=0,nq=0,parado=0,prAtual=0,suave=false;
+const NIT=[...new Set((leve?[1.25,1,.75]:[2,1.5,1.2,1,.75]).map(q=>Math.min(q,devicePixelRatio||1)))];let nv=Math.min(1,NIT.length-1),md=0,nq=0,parado=0,prAtual=0,suave=false;
 const pr=v=>{if(v!==prAtual){prAtual=v;R.setPixelRatio(v);dirty=true}};
 function ritmo(d){if(d>0&&d<1){md+=d;if(++nq>=8){const m=md/nq;if(m>.024&&nv<NIT.length-1)nv++;else if(m<.0125&&nv>0&&!suave)nv--;if(m>.024)suave=true;md=nq=0}}}
 function tam(){if(document.documentElement.classList.contains('tela'))return;const m=cv.parentElement,w=m.clientWidth,h=m.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;cam.fov=VISTAS[ui.vista][6]||(cam.aspect<1.1?46:32);cam.updateProjectionMatrix();ctl.maxDistance=8.4;if(!tamA||Math.abs(tamA-cam.aspect)>.15)vista(ui.vista,true);tamA=cam.aspect;dirty=true}
@@ -51,7 +55,8 @@ let ant=0,rp=-1;R.setAnimationLoop(t=>{const dr=(t-ant)/1000,dt=Math.min(.05,dr)
  if(voo){voo.k=calmo.matches?1:Math.min(1,voo.k+dt/.9);const e=ss(0,1,voo.k);cam.position.lerpVectors(voo.p0,voo.p1,e);ctl.target.lerpVectors(voo.t0,voo.t1,e);dirty=true;if(voo.k===1)voo=null}
  const n=SOM.passo(dt);if(n!==rp){rp=n;const q=$('rpm');if(q)q.textContent=n>100?`${n.toLocaleString('pt-BR')} rpm`:''}
  if(pronto&&C.anda(calmo.matches?0:dt)){dirty=true;if(!C.temAnim())R.shadowMap.needsUpdate=true}ctl.update();if(dirty&&pronto){if(parado>2)md=nq=0;else ritmo(dr);parado=0;pr(NIT[nv]);dirty=false;quadro()}else if(pronto&&++parado===12&&prAtual!==NIT[0]){pr(NIT[0]);dirty=false;quadro()}});
-cv.addEventListener('webglcontextlost',()=>falha('O aparelho ficou sem memória. Recarregue a página: seu projeto está guardado.'));
+// o iPhone derruba o 3D quando falta memória ou quando a aba fica de lado: volta sozinho no mesmo carro, uma vez por minuto no máximo
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!ui.aberto)return;pronto=false;const lado=document.hidden,volta=()=>{const u=SS.le('volta')||0,j=Date.now();if(!lado)SS.poe('leve',1);if(!window.claude&&j-u>6e4&&SS.poe('volta',j)&&recomeca(qual))return;SS.poe('abre',[qual,false]);falha('O aparelho ficou sem memória. Feche outras abas e tente de novo: seu projeto está guardado.')};if(!lado)return volta();const f=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',f);volta()}};document.addEventListener('visibilitychange',f)});
 
 // ---------- cartões ----------
 const muda=f=>{const r=f();ui.cmp=false;if(r?.bloqueio)avisa(r.bloqueio);else if(r?.msg)avisa(r.msg);cmpT();aplica();painel(true)};
@@ -138,9 +143,11 @@ let aberto='';
 // troca catálogo, menus, vistas e projeto salvo
 async function escolhe(k){const[a,b]=await carrega(k);qual=k;KX=CARROS[k];SELO.especifico='Anunciada para o '+KX.curto;X=cria(a,b,KX);X.por_ordem=a;st={...novo(),...(le(k)||{})};st.pecas=st.pecas.filter(i=>X.por[i]);for(const g in st.est)if(!KX.estilos.includes(st.est[g]))delete st.est[g];
  VISTAS=KX.vistas;MENU=KX.menu(H);ui.aba=Object.keys(MENU)[0];ui.sub='';ui.cmp=false;ui.est=0;ui.vista='frente';dentro=null;$('sub').textContent=KX.sub;montaVistas();montaAbas();cmpT();painel();total();conta()}
-async function entra(k,exemplo){$('escolha').hidden=true;ui.aberto=true;pronto=false;$('bar').parentElement.hidden=false;$('msg').textContent='Abrindo a garagem';$('load').hidden=false;try{if(k!==aberto||!X||exemplo)await escolhe(k);if(exemplo){st=novo();st.cor=CORES.find(c=>c.nome===KX.exemplo.cor);for(const i of KX.exemplo.pecas)X.troca(st,i);if(KX.exemplo.med)st.med={...KX.exemplo.med};painel();total()}
- const m=await abreCarro(k);C=m;for(const j in mods)mods[j].then(q=>{q.car.visible=q===C}).catch(()=>{});m.car.visible=true;C.esterca?.(0);aberto=k;pronto=true;tam();vista('frente',true);await aplica();dirty=true;$('load').hidden=true}catch(e){console.error(e);falha('Não consegui carregar o carro. Confira a internet e recarregue a página.')}}
+// um carro por vez na memória: na página, trocar de carro recomeça limpo; dentro do Claude, solta o que foi para a placa de vídeo
+const solta=m=>m?.car.traverse(o=>{o.geometry?.dispose();for(const q of[].concat(o.material||[]))q.dispose()});
+async function entra(k,exemplo){if(aberto&&k!==aberto){if(!window.claude&&recomeca(k,exemplo))return;solta(C)}SS.poe('vivo',1);$('escolha').hidden=true;ui.aberto=true;pronto=false;$('bar').parentElement.hidden=false;$('msg').textContent='Abrindo a garagem';$('load').hidden=false;try{if(k!==aberto||!X||exemplo)await escolhe(k);if(exemplo){st=novo();st.cor=CORES.find(c=>c.nome===KX.exemplo.cor);for(const i of KX.exemplo.pecas)X.troca(st,i);if(KX.exemplo.med)st.med={...KX.exemplo.med};painel();total()}
+ const m=await abreCarro(k);C=m;for(const j in mods)mods[j].then(q=>{q.car.visible=q===C}).catch(()=>{});m.car.visible=true;C.esterca?.(0);aberto=k;pronto=true;tam();vista('frente',true);await aplica();dirty=true;$('load').hidden=true}catch(e){console.error(e);SS.poe('abre',[k,false]);falha('Não consegui carregar o carro. Confira a internet e tente de novo.')}}
 for(const k in CARROS){$(k).onclick=()=>entra(k);
  $('exemplo-'+k).onclick=e=>{const b=e.currentTarget,g=le(k);if(g?.pecas?.length&&!b.dataset.ok){b.dataset.ok=1;b.textContent='Troca o projeto salvo. Toque de novo para confirmar';return}entra(k,true)}}
-conta();if(window.claude?.hot?.data?.aberto)entra(window.claude.hot.data.qual||'etios');
-self.garagem={ui,get nitidez(){return prAtual},cam,ctl,get C(){return C},R,get st(){return st},get pronto(){return pronto},get X(){return X},aplica,vista,quadro,painel};
+conta();antes.pronto=true;{const h=window.claude?.hot?.data,g=SS.le('abre'),q=antes.toque||g||(h?.aberto?[h.qual||'etios']:null);SS.poe('abre',null);if(q&&CARROS[q[0]])entra(...q)}
+self.garagem={ui,get qual(){return aberto},get nitidez(){return prAtual},cam,ctl,get C(){return C},R,get st(){return st},get pronto(){return pronto},get X(){return X},aplica,vista,quadro,painel};

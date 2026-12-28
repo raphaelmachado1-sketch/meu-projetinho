@@ -1,5 +1,5 @@
 // Chevrolet Corsa hatch 2 portas dos anos 90, 1.6 8V Família I, e tudo que se troca nele. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorRocam,ROCAM} from './motores.js';

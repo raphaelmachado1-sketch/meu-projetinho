@@ -1,6 +1,6 @@
 // O carro e tudo que se troca nele. Metros; -Z é a frente, -X é o lado do motorista.
 import {cano,luva,anel,ponteira,silencioso,turbo,bocas,frente} from './canos.js';
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {R,S,std,box,ss,room,semReflexo} from './garagem.js';
 import {cofre as novoCofre,filtro,cx,forro,PRIMER} from './motor.js';
 import {DS,ph,V3,cy,pinta,vidro,lente,plast,cromo,piano,inter,preto,textu,sombra,mesh,geo,casca,v2,torno,cil,curva,tubo,baixa,pega,espiral,suave,carbono,brilho,kelvin,molaM,hasteM,corpoAm,regM,pneuM,escM,ferro,rodagem} from './base.js';

@@ -1,5 +1,5 @@
 // Cofre do motor refeito a partir de fotos de um Etios 1.5 2013. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {cano,luva,anel} from './canos.js';
 import {std,box} from './garagem.js';
 import {mergeGeometries} from './lib/utils/BufferGeometryUtils.js';

@@ -1,5 +1,5 @@
 // Rodas desenhadas como peça fundida: face recortada, cantos arredondados e côncavo. Raio 1 = aro.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {toCreasedNormals} from './lib/utils/BufferGeometryUtils.js';
 const pol=(r,a)=>[r*Math.cos(a),r*Math.sin(a)];
 // contorno fechado com cantos arredondados e pontos a cada ~3% do raio

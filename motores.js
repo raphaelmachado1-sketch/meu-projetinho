@@ -1,5 +1,5 @@
 // Motores desenhados à mão, sem modelo pronto. Coordenadas do grupo: Y para cima, -Z é a frente do motor AP.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {cano,anel} from './canos.js';
 import {std,box} from './garagem.js';
 import {cx,junta,filtro} from './motor.js';

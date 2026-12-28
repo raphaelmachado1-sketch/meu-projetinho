@@ -1,5 +1,5 @@
 // Nissan Skyline GT-R R34, seis em linha biturbo RB26DETT, e tudo que se troca nele. Volante à direita (+X). Metros; -Z é a frente.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorRB26,tampaN,RB26} from './motores.js';

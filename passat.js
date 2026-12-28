@@ -1,5 +1,5 @@
 // Volkswagen Passat B6 sedan R-Line 2.0 turbo e tudo que se troca nele. Metros; -Z é a frente, -X é o lado do motorista.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorEA,tampaT} from './motores.js';

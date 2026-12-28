@@ -1,5 +1,5 @@
 // Canos, emendas e turbina montada pela flange. Todo cano começa e termina em uma boca medida.
-import * as T from 'three';
+import * as T from './lib/three.module.js';
 import {std} from './garagem.js';
 import {DS,ph,V3,mesh,cy,v2} from './base.js';
 const luvaM=ph({color:0x14161a,roughness:.55,clearcoat:.25}),aco=std(0xc9cdd0,.18,.95,DS);
