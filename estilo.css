@@ -52,3 +52,7 @@ html.tela,html.tela body{height:auto;min-height:100%;overflow:visible;display:bl
 
 #pixcod{width:100%;box-sizing:border-box;margin:12px 0;padding:10px;background:#0f0c0a;color:var(--t);border:1px solid var(--l);border-radius:6px;font:14px/1.4 monospace;word-break:break-all;resize:none}#pixqr{max-width:260px;background:#fff;border-radius:8px;overflow:hidden}#pixqr svg{display:block;width:100%;height:auto}#apoio .go{width:100%;max-width:420px}#pixmsg{min-height:22px;margin:8px 0 0}
 .cred b{font:600 15px var(--c);color:var(--t2)}.cred p{margin:2px 0 0;overflow-wrap:anywhere}
+/* medidas e estimativa */
+.rs{display:grid;gap:3px;max-height:none}.rs .n0::before,.rs .n1::before,.rs .n2::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:#7cc47f}.rs .n1::before{background:#f0b84a}.rs .n2::before{background:#ff6a4a}.md .rs p{color:var(--t2)}.md .rs .n2{color:#ff9c74}
+.est{display:grid;grid-template-columns:1fr auto;gap:6px 14px;margin:6px 0 8px;font-size:15px}.est dt{color:var(--t2)}.est dd{margin:0;text-align:right;white-space:nowrap;font:600 17px var(--c)}.est .tt{font-size:22px}.est dt:last-of-type{color:inherit;font-weight:600;align-self:center}
+@media(max-width:899px){#painel.alto{height:min(216px,30vh);overflow:hidden auto}.md .rs p{font-size:13.5px}}

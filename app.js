@@ -1,4 +1,5 @@
 // Interface: escolha do carro, painéis, câmera, projeto e lembrança do que foi montado.
+import {estima} from './custos.js';
 import * as T from './lib/three.module.js';
 import {R,S,cam,ctl,cv,room,noite,claridade,ss,HX,economia} from './garagem.js';
 import {junta} from './motor.js';
@@ -87,7 +88,7 @@ function corRoda(){const L=[],on=st.corRoda;const pad=bot(null,()=>muda(()=>{st.
  if(st.est.roda){const s=el('select');s.id='aro';s.setAttribute('aria-label','Aro');for(const a of KX.aros){const o=el('option','Aro '+a);o.value=a;s.append(o)}s.value=st.aro;s.onchange=()=>muda(()=>{st.aro=+s.value;const p=X.tem(st,'pneu');if(p&&p.especificacoes.aro!==st.aro){X.troca(st,p.id);return{msg:`Saiu: ${p.nome}.`}}});lv.append(s)}L.push(lv);return L}
 let trava=false;
 function alturas(){const p=X.tem(st,...X.SUSP);if(!p)return[el('p','Altura de fábrica. Para baixar, escolha mola, rosca ou ar em Peças.','tx')];if(p.tipo==='mola_esportiva')return[el('p',`Esta mola é fixa. No 3D: cerca de ${st.hf} mm na frente e ${st.ht} mm atrás, valor aproximado. Para regular, escolha rosca ou ar.`,'tx')];
- const g=el('div',null,'rg'),t=el('p'),O={};const diz=()=>{const m=Math.max(st.hf,st.ht);g.classList.toggle('x',m>50);O.hf.textContent=`-${st.hf} mm`;O.ht.textContent=`-${st.ht} mm`;tx.textContent=m>50?'Acima de 50 mm: só para exposição.':`Sobram cerca de ${KX.livre-m} mm do chão.`};
+ const g=el('div',null,'rg'),t=el('p'),O={};const diz=()=>{const m=Math.max(st.hf,st.ht);g.classList.toggle('x',m>50);O.hf.textContent=`-${st.hf} mm`;O.ht.textContent=`-${st.ht} mm`;tx.textContent=m>50?'Acima de 50 mm: só para exposição.':`Sobram cerca de ${X.livre(st)} mm do chão.`};
  for(const[k,n]of[['hf','Frente'],['ht','Trás']]){const l=el('label',n),i=el('input');i.type='range';i.min=0;i.max=90;i.step=5;i.id='r'+k;l.htmlFor=i.id;i.value=st[k];O[k]=el('output');i.oninput=()=>{st[k]=+i.value;if(trava){st.hf=st.ht=+i.value;g.querySelectorAll('input[type=range]').forEach(q=>q.value=i.value)}ui.cmp=false;cmpT();diz();aplica()};g.append(l,i,O[k])}
  const lt=el('label'),ch=el('input'),tx=el('span');ch.type='checkbox';ch.checked=trava;ch.onchange=()=>{trava=ch.checked};lt.append(ch,'Igualar');t.append(lt,tx);g.append(t);diz();return[g]}
 function acender(){const d=el('div',null,'bt');for(const[m,n]of[[0,'Apagado'],[1,'Baixo'],[2,'Alto'],[4,'Freio'],[3,'Pisca']])d.append(bot(n,()=>{ui.modo=m;if((m===4)&&ui.vista!=='tras')vista('tras');else if((m===1||m===2)&&ui.vista!=='frente')vista('frente');aplica();painel(true)},ui.modo===m));d.append(el('p','Ligue a Noite, no alto da tela, para ver melhor.'));return[d]}
@@ -105,18 +106,28 @@ function medidas(t){const m=st.med??={},S=t?'t':'f',al=X.tem(st,'alargador'),v0=
  for(const l of L){const b=bot(null,()=>{mk=l[0];painel(true)},mk===l[0]);b.append(l[1]+' ',el('b',l[6](l[5])));fx.append(b);if(mk!==l[0])continue;const o=b.lastChild;i.type='range';[i.min,i.max,i.step]=l.slice(2,5);i.id='medida';i.setAttribute('aria-label',l[1]+(t?' de trás':' da frente'));i.value=l[5];i.oninput=()=>{m[mk+S]=+i.value;o.textContent=l[6](+i.value);ui.cmp=false;cmpT();cancelAnimationFrame(q);q=requestAnimationFrame(async()=>{await aplica();diz()})}}
  fx.append(bot(t?'Copiar para a frente':'Copiar para trás',()=>muda(()=>{const w=t?'f':'t',v=X.visual(st),e=v.roda.eixos[t];m['f'+w]=e.fora;m['t'+w]=Math.max(5,e.tala||5);m['c'+w]=-e.camb||0;if(al)m['a'+w]=v.larg[t];return{msg:'Medidas copiadas para '+(t?'a frente.':'trás.')}})));if(al)fx.append(bot('Alargador na cor do carro',()=>muda(()=>{m.cor=!m.cor}),!!m.cor));fx.append(bot('Voltar ao padrão',()=>muda(()=>{for(const k of'aftc')delete m[k+S]})));
  g.append(fx,i,nota);diz();return[g]}
+// roda e pneu que a pessoa achou por aí: digita a medida, vê no 3D e sabe se raspa
+let rk='tala';
+function raspa(){const g=el('div',null,'md'),fx=el('div',null,'mc'),nota=el('div',null,'rs'),i=el('input'),vir=x=>String(x).replace('.',','),e=X.medeRoda(st),mm=x=>x+' mm';nota.setAttribute('aria-live','polite');
+ const L=[['tala','Tala',4,11,.5,e.tala,x=>vir(x)+'"'],['et','ET',-25,60,1,e.et,x=>x],['l','Largura do pneu',135,285,10,e.l,x=>x],['p','Perfil',25,80,5,e.p,x=>x],['vf','Folga medida, frente',0,90,1,e.vf,mm],['vt','Folga medida, trás',0,90,1,e.vt,mm]];
+ const diz=()=>{const q=X.pneuDe(st),R=X.risco(st),n=Math.max(...R.map(r=>r.n));g.classList.toggle('x',n>1);const T=[...R.map(r=>el('p',r.texto,'n'+r.n)),...X.avisos(st).map(t=>el('p',t,'n1'))];if(X.medeRoda(st).etSabe)T.push(el('p',X.frase(st)));
+  T.push(el('p',(rk==='vf'||rk==='vt'?'Com a roda original, encoste uma régua no para-lama e meça até a lateral do pneu.':(q?`Pneu ${q[0]}/${q[1]} R${q[2]}. `:'')+'Erro de 1 a 2 cm. Para acertar, digite a folga medida no seu carro.')));nota.replaceChildren(...T)};let q=0;
+ for(const l of L){const b=bot(null,()=>{rk=l[0];painel(true)},rk===l[0]);b.append(l[1]+' ',el('b',String(l[6](l[5]))));fx.append(b);if(rk!==l[0])continue;const o=b.lastChild;i.type='range';[i.min,i.max,i.step]=l.slice(2,5);i.id='raspa';i.setAttribute('aria-label',l[1]);i.value=l[5];
+  i.oninput=()=>{const m=st.minha??={};m[rk]=+i.value;if(st.med)for(const k of['ff','ft','tf','tt'])delete st.med[k];if(rk==='l'||rk==='p'){const p=X.tem(st,'pneu');if(p){const w=X.pneuDe(st);m.l=w[0];m.p=w[1];m[rk]=+i.value;st.pecas=st.pecas.filter(k=>k!==p.id);avisa('Saiu da lista: '+p.nome+'.')}}o.textContent=l[6](+i.value);ui.cmp=false;cmpT();cancelAnimationFrame(q);q=requestAnimationFrame(()=>{aplica();diz()})}}
+ fx.append(bot('Limpar medidas',()=>muda(()=>{delete st.minha})));g.append(fx,i,nota);diz();return[g]}
 const texto=t=>el('p',t,'tx');
 // abas > grupos > conteúdo, e a vista que combina: ficam em carros.js
 const H={amostras,cat,juntos,rodas,cartao,est,original,corRoda,pneus,alturas,acender,ouvir,lote,texto,estercar,medidas};let MENU={};
 function painel(mesmo){const[,vg,G]=MENU[ui.aba],ks=Object.keys(G);if(!G[ui.sub])ui.sub=ks[0];const x=$('painel').scrollLeft,foco=mesmo&&[...$('painel').querySelectorAll('button,input,select')].indexOf(document.activeElement);
  for(const b of $('abas').children)b.setAttribute('aria-pressed',b.dataset.k===ui.aba);$('subs').replaceChildren(...(ks.length<2?[el('span',G[ks[0]][0])]:ks.map(k=>bot(G[k][0],()=>{ui.sub=k;dentro=null;painel();const v=G[k][2]||vg;if(ui.vista!==v)vista(v)},k===ui.sub))));
- $('painel').replaceChildren(...G[ui.sub][1]());$('painel').scrollLeft=mesmo?x:0;if(foco>=0)$('painel').querySelectorAll('button,input,select')[foco]?.focus({preventScroll:true});if(!mesmo)$('painel').scrollTop=0}
+ {const P=$('painel'),a=ui.sub==='raspa';if(P.classList.contains('alto')!==a){P.classList.toggle('alto',a);requestAnimationFrame(()=>dispatchEvent(new Event('resize')))}}$('painel').replaceChildren(...G[ui.sub][1]());$('painel').scrollLeft=mesmo?x:0;if(foco>=0)$('painel').querySelectorAll('button,input,select')[foco]?.focus({preventScroll:true});if(!mesmo)$('painel').scrollTop=0}
 const montaAbas=()=>{$('abas').replaceChildren();for(const k in MENU){const b=bot(MENU[k][0],()=>{ui.aba=k;dentro=null;ui.sub=Object.keys(MENU[k][2])[0];painel();b.scrollIntoView({block:'nearest',inline:'center'});if(ui.vista!==MENU[k][1])vista(MENU[k][1])},false);b.dataset.k=k;$('abas').append(b)}};
 const cmpT=()=>{$('cmp').textContent=ui.cmp?'Ver projeto':'Ver original';$('cmp').setAttribute('aria-pressed',ui.cmp)};
 $('cmp').onclick=()=>{ui.cmp=!ui.cmp;cmpT();aplica()};$('noite').onclick=()=>{ui.noite=!ui.noite;$('noite').setAttribute('aria-pressed',ui.noite);if(ui.noite&&!ui.modo){ui.modo=1;if(ui.aba==='luzes')painel(true)}aplica()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&SOM.ligado()){SOM.desligar();painel(true)}});
 
 // ---------- projeto ----------
+const Rc=x=>'R$ '+Math.round(x).toLocaleString('pt-BR');
 const somaT=s=>!s.total?'Preço a conferir':s.sem?`Pelo menos ${R$(s.total)}`:R$(s.total);
 function total(){if(!X)return;const s=X.soma(st);$('abre').textContent=s.n?`Meu projeto: ${s.total?(s.sem?'pelo menos ':'')+R$(s.total):'preço a conferir'}`:'Meu projeto'}
 function conta(){for(const k in CARROS){const g=k===qual&&X?st:le(k),n=g?.pecas?.length||0;$('cont-'+k).textContent=n?`Continuar projeto (${n} ${n>1?'peças':'peça'})`:'Montar meu projeto'}}
@@ -124,7 +135,10 @@ const ORD=[['Freios e pneus',['disco','disco_traseiro','pastilha','tambor','lona
 function projeto(){const L=X.lista(st),s=X.soma(st),av=X.avalia(st),B=[],falt=[...new Set(av.flatMap(r=>r.faltam))];
  const refaz=f=>{f();aplica();painel(true);projeto()};const t=el('p',L.length?somaT(s):'R$ 0,00');t.id='tot';B.push(t);
  if(s.sem||falt.length)B.push(el('p',[s.sem&&`mais ${s.sem} ${s.sem>1?'itens':'item'} sem preço`,falt.length&&`${falt.length} ${falt.length>1?'itens obrigatórios ainda faltam':'item obrigatório ainda falta'}`].filter(Boolean).join(' e ')+'.','nt'));
- B.push(el('p','Sem frete, instalação e documentos. Preços vistos em 26/12/2026, a conferir na loja.','nt'));
+ B.push(el('p','Só peças com preço visto, a conferir na loja.','nt'));
+ if(L.length){const e=estima(L,[...new Set(av.filter(r=>r.nivel==='obrigatorio').flatMap(r=>r.faltam))]),de=([a,b])=>a===b?Rc(a):`${Rc(a)} a ${Rc(b)}`,t=el('dl',null,'est'),li=(a,b,c)=>{t.append(el('dt',a),el('dd',b));if(c)t.lastChild.className=c};B.push(el('h3','Quanto deve custar pronto'));
+  li('Peças com preço',Rc(e.pecas));if(e.nab)li(`${e.nab} ${e.nab>1?'peças':'peça'} sem preço, pelo valor de parecidas`,de(e.abertas));if(e.nf)li('O que é obrigatório e falta',de(e.falta));if(e.mao[1])li('Mão de obra',de(e.mao));li('Total provável',de(e.total),'tt');B.push(t);
+  const sb=[...e.semBase,...e.semFalta.map(t=>TIPO[t]||t)];if(sb.length)B.push(el('p','Sem base para estimar, fora da conta: '+sb.join(', ')+'.','nt'));B.push(el('p','Estimativa nossa, não é orçamento. Oficina independente a R$ 100 a R$ 200 por hora, com cada serviço contado separado. Não inclui frete, documentos nem conserto do que já estiver gasto.','nt'))}
  if(!L.length)B.push(el('p',Object.keys(st.est).length?'Você só escolheu ideias visuais, que não têm preço. Toque nas peças com preço para montar a lista.':'O carro está original. Volte e toque nas peças: elas aparecem aqui com preço, loja e o que troca junto.'));
  const NV={obrigatorio:'Obrigatório',recomendado:'Recomendado',aviso:'Aviso'};
  if(av.length){B.push(el('h3','Antes de comprar'));const u=el('ul');for(const n in NV)for(const r of av.filter(r=>r.nivel===n)){const li=el('li',null,'n '+n),d=el('div');d.append(el('p',r.texto),el('p',r.pecas.join(', '),'nt'));if(r.faltam.length){const ad=el('div',null,'ad');for(const f of r.faltam){const q=L.find(p=>p.tipo==='roda')?.especificacoes.aro??X.aroDe(st);for(const p of X.por_ordem.filter(p=>p.tipo===f&&(f!=='pneu'||p.especificacoes.aro===q)))ad.append(bot(`Adicionar: ${p.nome}, ${preco(p)}`,()=>refaz(()=>X.troca(st,p.id))));if(!X.por_ordem.some(p=>p.tipo===f&&(f!=='pneu'||p.especificacoes.aro===q)))ad.append(el('p','Falta: '+(TIPO[f]||f),'nt'))}d.append(ad)}if(r.fonte){const a=el('a','Fonte');a.href=r.fonte;a.target='_blank';a.rel='noopener';const p=el('p',null,'nt');p.append(a);d.append(p)}li.append(el('b',NV[n]),d);u.append(li)}B.push(u)}
@@ -147,7 +161,7 @@ const abreCarro=k=>mods[k]??=(async()=>{const m=await import(CARROS[k].mod);awai
 let aberto='';
 // troca catálogo, menus, vistas e projeto salvo
 async function escolhe(k){const[a,b]=await carrega(k);qual=k;KX=CARROS[k];SELO.especifico='Anunciada para o '+KX.curto;X=cria(a,b,KX);X.por_ordem=a;st={...novo(),...(le(k)||{})};st.pecas=st.pecas.filter(i=>X.por[i]);for(const g in st.est)if(g==='roda'?!ESTILOS.some(e=>e.id===st.est[g]):!KX.estilos.includes(st.est[g]))delete st.est[g];
- VISTAS=KX.vistas;MENU=KX.menu(H);{const r=MENU.rodas?.[2];if(r){const{pecas,...o}=r;MENU.rodas[2]={pecas,modelos:['Mais desenhos',desenhos],...o}}}ui.aba=Object.keys(MENU)[0];ui.sub='';ui.cmp=false;ui.est=0;ui.vista='frente';dentro=null;$('sub').textContent=KX.sub;montaVistas();montaAbas();cmpT();painel();total();conta()}
+ VISTAS=KX.vistas;MENU=KX.menu(H);{const r=MENU.rodas?.[2];if(r){const{pecas,...o}=r;MENU.rodas[2]={pecas,modelos:['Mais desenhos',desenhos],raspa:['Vai raspar?',raspa],...o}}}ui.aba=Object.keys(MENU)[0];ui.sub='';ui.cmp=false;ui.est=0;ui.vista='frente';dentro=null;$('sub').textContent=KX.sub;montaVistas();montaAbas();cmpT();painel();total();conta()}
 // um carro por vez na memória: na página, trocar de carro recomeça limpo; dentro do Claude, solta o que foi para a placa de vídeo
 const solta=m=>m?.car.traverse(o=>{o.geometry?.dispose();for(const q of[].concat(o.material||[]))q.dispose()});
 async function entra(k,exemplo){if(aberto&&k!==aberto){if(!window.claude&&recomeca(k,exemplo))return;solta(C)}SS.poe('vivo',1);$('escolha').hidden=true;ui.aberto=true;pronto=false;$('bar').parentElement.hidden=false;$('msg').textContent='Abrindo a garagem';$('load').hidden=false;try{if(k!==aberto||!X||exemplo)await escolhe(k);if(exemplo){st=novo();st.cor=CORES.find(c=>c.nome===KX.exemplo.cor);for(const i of KX.exemplo.pecas)X.troca(st,i);if(KX.exemplo.med)st.med={...KX.exemplo.med};painel();total()}

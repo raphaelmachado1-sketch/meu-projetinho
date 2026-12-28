@@ -96,7 +96,7 @@ function enxuga(){const vivo=new Set([...molas.flatMap(m=>[m.mo,m.top,m.anel]),.
 // largura por eixo, em mm a partir da lata
 let lgA='';export function larguras([f,t]){const k=f+','+t;if(k===lgA)return;lgA=k;for(const r of EX.arcos){const w=(r.t?t:f)/1000,p=r.g.attributes.position;for(let i=0;i<p.array.length;i++)p.array[i]=r.a[i]+(r.b[i]-r.a[i])*w;p.needsUpdate=true;r.g.computeVertexNormals();r.g.computeBoundingSphere()}}
 // folga em mm entre o pneu e a beira (do alargador ou da lata). Negativo: pneu para fora
-export function folga(v,t){const e=v.roda.eixos[t],W=e.tala?Math.max(.082,e.tala*.0127+.004):.082,c=Math.abs(e.camb)*Math.PI/180,fora=.652+.082-W+e.fora/1000+W*Math.cos(c)-(e.camb<0?1:-1)*Math.sin(c)*PR*.85,b=EX.larg[t]+(v.alarg?v.larg[t]/1000:-.010);return{folga:Math.round((b-fora)*1000),carro:Math.round(Math.max(b,fora)*2000)}}
+export function folga(v,t){const e=v.roda.eixos[t],W=e.l/2000,c=Math.abs(e.camb)*Math.PI/180,fora=.652+e.centro/1000+W*Math.cos(c)-(e.camb<0?1:-1)*Math.sin(c)*PR*.85,b=EX.larg[t]+(v.alarg?v.larg[t]/1000:-.010);return{folga:Math.round((b-fora)*1000),carro:Math.round(Math.max(b,fora)*2000)}}
 // ---------- acessórios e peças de competição ----------
 const DT={};export{DT};
 function detalhes(){const g=n=>{const q=DT[n]=new T.Group();corpo.add(q);return q},cor=corpo.position.y,amar=ph({color:0xc9a227,roughness:.5,clearcoat:.4}),capoY=(x,z)=>{const h=bate([x,3,z],[0,-1,0],[P.capo]);return h?h.point.y-cor:.8};
