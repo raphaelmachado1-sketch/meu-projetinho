@@ -40,7 +40,7 @@ export const curva=pts=>new T.CatmullRomCurve3(pts.map(a=>V3(...a)),false,'catmu
 export const tubo=(pts,r,m,p,n=48)=>mesh(new T.TubeGeometry(curva(pts),n,r,14),m,p);
 
 // ---------- arquivos ----------
-export const L=new GLTFLoader(),cache={},ESC={supra:2.9,corsa:2.4,monza:2.4,astra:2.4,skyline:2.9,civic10:2.9,fusca:2.6,voyage:2.6,saveiro:2.6,uno:2.6,lancer:2.9,opala:2.9,ka:2.6,gol:2.6,passat:2.9,golf:2.8,bmw:2.9,civic:2.8,etios:2.4,chevette:2.6,motor14:1.2};
+export const L=new GLTFLoader(),cache={},ESC={escort:2.4,kadett:2.4,supra:2.9,corsa:2.4,monza:2.4,astra:2.4,skyline:2.9,civic10:2.9,fusca:2.6,voyage:2.6,saveiro:2.6,uno:2.6,lancer:2.9,opala:2.9,ka:2.6,gol:2.6,passat:2.9,golf:2.8,bmw:2.9,civic:2.8,etios:2.4,chevette:2.6,motor14:1.2};
 export async function baixa(n,prog){const r=await fetch(`m/${n}.glb`);if(!r.ok)throw Error(n);const rd=r.body.getReader(),ch=[];let k=0;for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);k+=value.length;prog?.(k)}
  const g=await L.parseAsync(await new Blob(ch).arrayBuffer(),''),o={},e=ESC[n]||1.25; // posições vêm em 16 bits
  g.scene.traverse(m=>{if(!m.isMesh)return;const a=m.geometry.attributes.position,F=new Float32Array(a.count*3);for(let i=0;i<a.count;i++){F[i*3]=a.getX(i)*e;F[i*3+1]=a.getY(i)*e;F[i*3+2]=a.getZ(i)*e}m.geometry.setAttribute('position',new T.BufferAttribute(F,3));m.geometry.computeBoundingSphere();m.geometry.computeBoundingBox();o[m.name]=m});return o}

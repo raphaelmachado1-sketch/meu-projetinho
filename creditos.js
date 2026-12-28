@@ -3,6 +3,8 @@ export const CREDITOS=[
  ["Carros",[
   ["Toyota Supra MK4", "Toyota Supra MK4 (LowPoly)", "Mike Farrant", "MikeFarrant", "36e53ad2f8f04e819baf5519dcb1bf7a"],
   ["Corsa", "Opel Corsa B - Low Poly", "JiggleSticks", "JiggleSticks", "773b1c83b4a240f2ac415c351d3a65c6"],
+  ["Escort XR3", "1986 Ford Escort XR3", "Ezo", "EzoYEAHH", "69eb711566834234b5dfbde3c6d4ee0a"],
+  ["Kadett", "CHEVROLET KADETT BRASILEIRO", "denermahlke", "denermahlke", "e551d92e5dd146cbb9a89a1237e88763"],
   ["Monza", "Monza SLE 2.0", "lael.eugenio", "lael.eugenio", "77d99ee2ecaf46738f79a747f6a68d04"],
   ["Voyage, Saveiro e frente do Gol", "Voyage GL 1.8", "lael.eugenio", "lael.eugenio", "d5527fb1aff24ba0bc785370ffb14fba"],
   ["Traseira do Gol", "gol gti - Protótipo", "staigner", "staigner", "067df80f5b5f4e958502260d9577d862"],

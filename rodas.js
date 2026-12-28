@@ -51,6 +51,8 @@ function estampada({n,r,lt,lr,quina=.75,r1,r2,ext=.95,perfil}){const f=curvaP(pe
  g.setIndex(I);return g.toNonIndexed()}
 export const aco=()=>estampada({n:10,r:.745,lt:.115,lr:.050,r1:.655,r2:.845,perfil:[[0,-.13],[.36,-.13],[.45,-.05],[.54,.0],[.63,-.02],[.85,-.115],[.95,-.085]]});
 export const ralinho=()=>estampada({n:20,r:.775,lt:.058,lr:.052,r1:.69,r2:.86,perfil:[[0,-.13],[.36,-.13],[.45,-.04],[.52,-.01],[.66,-.012],[.88,-.07],[.95,-.075]]});
+// liga de fábrica dos GM esportivos dos anos 80: disco liso com janelas curtas junto da borda
+export const gs=()=>estampada({n:16,r:.765,lt:.072,lr:.082,quina:.8,r1:.65,r2:.875,perfil:[[0,-.10],[.30,-.10],[.38,-.055],[.60,-.035],[.88,-.050],[.95,-.075]]});
 export const orbital=()=>estampada({n:12,r:.70,lt:.118,lr:.118,quina:1,r1:.55,r2:.85,perfil:[[0,-.11],[.33,-.11],[.38,-.075],[.45,-.06],[.86,-.03],[.95,-.07]]});
 // arrancada: cinco raios duplos retos numa bacia polida
 export const weld=()=>raiada({n:10,cubo:.135,aro:.075,base:.30,dupla:.42,perfil:[[0,-.03],[.30,-.03],[.42,-.05],[.93,-.13]],ext:.93,fino:.11});
