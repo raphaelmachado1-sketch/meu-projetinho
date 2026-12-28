@@ -1,0 +1,672 @@
+[
+ {
+  "id": "sg3-roda-furacao",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "furacao",
+    "op": "!=",
+    "valor": "4x100"
+   }
+  ],
+  "texto": "Não monta: a Saveiro usa furação 4x100.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sg3-roda-pneu",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=",
+    "valor": 13
+   }
+  ],
+  "texto": "Aro diferente de 13 pede 4 pneus novos.",
+  "exige_tipos": [
+   "pneu"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sg3-roda-anel",
+  "nivel": "recomendado",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Meça o cubo do carro. Se o furo da roda for maior, use anel centralizador.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-pneu-aro",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pneu"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=campo",
+    "valor": "roda.aro"
+   }
+  ],
+  "texto": "Este pneu não serve no aro escolhido.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sg3-roda-sem-et",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "et",
+    "op": "==",
+    "valor": null
+   }
+  ],
+  "texto": "O anúncio não informa o ET. Peça à loja antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sg3-roda-larga",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "tala",
+    "op": ">=",
+    "valor": 7.5
+   }
+  ],
+  "texto": "Roda bem mais larga que a original (5 polegadas). Pode raspar no para-lama ou no amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-roda-fora",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "borda_externa_a_mais_mm",
+    "op": ">",
+    "valor": 10
+   }
+  ],
+  "texto": "A roda fica {borda_externa_a_mais_mm} mm mais para fora. Ela não pode passar do para-lama.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-altura-legal",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "projeto.altura_livre_mm",
+    "op": "<",
+    "valor": 100
+   }
+  ],
+  "texto": "Abaixo de 100 mm do chão, não pode rodar na rua.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "alta"
+ },
+ {
+  "id": "sg3-altura-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a altura: autorização do Detran, inspeção e altura no documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-alinhamento",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar",
+   "braco_camber"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Faça alinhamento depois da montagem.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sg3-susp-uma",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Só cabe um tipo: mola, rosca ou ar.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-rosca-amort",
+  "nivel": "aviso",
+  "tipos": [
+   "rosca"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O kit de rosca já traz amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "amortecedor"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-intake-calor",
+  "nivel": "aviso",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Muda mais o som que a força. Proteja o filtro do calor e da água.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-intake-caixa",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O filtro esportivo tira a caixa de ar original.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "filtro_inbox"
+  ],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "sg3-turbo-embreagem",
+  "nivel": "recomendado",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Com mais força, a embreagem original tende a patinar.",
+  "exige_tipos": [
+   "embreagem"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sg3-turbo-risco",
+  "nivel": "aviso",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Motor original com turbo pede pressão baixa. Pressão mal acertada quebra motor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-turbo-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Aumentar potência mexe no documento. Consulte o Detran antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-escape-silencio",
+  "nivel": "aviso",
+  "tipos": [
+   "abafador",
+   "escape_completo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mantenha o silenciador: escape barulhento dá multa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-farol-regular",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "farol",
+   "mascara_negra",
+   "angel_eyes"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Regule o facho depois da troca.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-lanterna-fume",
+  "nivel": "aviso",
+  "tipos": [
+   "lanterna_traseira"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Lente escura só vale na rua se for homologada.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-pelicula",
+  "nivel": "aviso",
+  "tipos": [
+   "pelicula_vidro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Transparência mínima: 70% no para-brisa e vidros da frente, 28% nos outros.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-cor-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a cor de mais da metade do carro: avise o Detran antes e atualize o documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-lip-altura",
+  "nivel": "aviso",
+  "tipos": [
+   "lip"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O lip raspa primeiro em lombada e rampa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-cinto-concha",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "cinto_competicao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Cinto de 4 pontos pede banco concha e fixação na estrutura.",
+  "exige_tipos": [
+   "banco_concha"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "sg3-pinca-uma",
+  "nivel": "aviso",
+  "tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Escolha pintura ou capa de pinça.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-motor-ap",
+  "nivel": "aviso",
+  "tipos": [
+   "intake",
+   "carburador_duplo",
+   "coletor_dimensionado",
+   "comando",
+   "coletor_admissao_injecao",
+   "kit_turbo",
+   "coletor_turbo",
+   "radiador"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Peça do motor AP: confirme se é para o Mi, com injeção.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-coletor-turbo",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Coletor turbo pede turbina T3 e downpipe.",
+  "exige_tipos": [
+   "turbina",
+   "downpipe"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "kit_turbo",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "sg3-turbina-coletor",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "turbina"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A turbina precisa de um coletor com flange T3.",
+  "exige_tipos": [
+   "coletor_turbo"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "sg3-kit-sem-turbina",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "turbina_inclusa",
+    "op": "==",
+    "valor": false
+   }
+  ],
+  "texto": "Este kit vem sem a turbina: compre uma T3.",
+  "exige_tipos": [
+   "turbina"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "sg3-kit-um",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O kit já traz o coletor. Confirme no pedido tudo o que vem.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "coletor_turbo",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-comando-correia",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "comando"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A montagem mexe na correia dentada: ponto errado pode estragar o motor. Aproveite e troque a correia.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-volante-cubo",
+  "nivel": "aviso",
+  "tipos": [
+   "volante"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Confira se o cubo encaixa no eixo do carro.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-disco-tras",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_freio_traseiro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Disco atrás muda o equilíbrio da freada e o freio de mão. Monte com quem já fez.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-carga",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Rebaixar a traseira tira capacidade de carga. Depois disso, não carregue a caçamba como antes.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-capota",
+  "nivel": "recomendado",
+  "tipos": [
+   "santantonio"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Capota e santantônio disputam a borda da caçamba. Confira se os dois encaixam juntos.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-mi-acerto",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A injeção de fábrica não entende turbo: precisa de injeção programável, bicos e bomba.",
+  "exige_tipos": [
+   "injecao_programavel",
+   "bicos",
+   "bomba"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-fase",
+  "nivel": "aviso",
+  "tipos": [
+   "mascara_negra",
+   "milha",
+   "para_choque_dianteiro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A G3 mudou de frente durante a produção. Compare a peça com a sua antes de pagar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "sg3-ft-chicote",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "injecao_programavel"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Pede chicote e acerto em oficina que mexa com injeção.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ }
+]

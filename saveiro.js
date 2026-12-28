@@ -29,7 +29,7 @@ export async function monta(prog){const o=await baixa('saveiro',prog);carb=carbo
  dobra.position.set(0,HY,HZ);corpo.add(dobra);{const g=P.capo.geometry;g.translate(0,-HY,-HZ);const p=g.attributes.position,uv=new Float32Array(p.count*2);for(let i=0;i<p.count;i++){uv[i*2]=p.getX(i)*9;uv[i*2+1]=p.getZ(i)*9}g.setAttribute('uv',new T.BufferAttribute(uv,2));dobra.add(P.capo)}
  {const g=P.capo.geometry.clone(),n=g.attributes.normal,p=g.attributes.position;for(let i=0;i<p.count;i++)p.setXYZ(i,p.getX(i)*.975-n.getX(i)*.012,p.getY(i)-Math.max(0,n.getY(i))*.014,p.getZ(i)*.985-.006);P.capo_forro=mesh(g,std(0x1a1b1d,.8,.05,DS),dobra);P.capo_forro.name='capo_forro'}
  P.vareta=mesh(new T.CylinderGeometry(.004,.004,1,8),aluM,corpo);
- mostrador();suspensao();exterior();farois();estrias(P.farol_lente,.012,3);cofre();dentro();detalhes();enxuga();sombra(car);for(const k of['farol','seta','lanterna','lant_seta','lant_re'])P[k].castShadow=false;
+ mostrador();suspensao();exterior();for(const g of[P.escOrigB,...EX.esc])g.traverse(q=>{q.userData.fica=1});farois();estrias(P.farol_lente,.012,3);cofre();dentro();detalhes();enxuga();sombra(car);for(const k of['farol','seta','lanterna','lant_seta','lant_re'])P[k].castShadow=false;
  semReflexo.push(MO.raiz,IN.raiz,P.vidro_tras,P.vidro_lat,P.vidro_diant,P.farol_lente,P.capo_forro)}
 
 // ---------- suspensão: McPherson na frente, eixo de torção atrás ----------

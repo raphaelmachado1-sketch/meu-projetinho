@@ -15,6 +15,7 @@ export const BASE={
  fusca:{tala:5,et:30,pneu:[145,0,15],diam:655.4,lado:[32,40],alto:[84,54]},
  gol:{tala:5,et:38,pneu:[175,70,13],lado:[25,25],alto:[15,15]},
  voyage:{tala:5,et:38,pneu:[175,70,13],lado:[25,25],alto:[15,15]},
+ saveirog3:{tala:5,et:38,pneu:[175,70,13],lado:[28,28],alto:[72,72]},
  saveiro:{tala:5,et:38,pneu:[175,70,13],lado:[25,25],alto:[15,18]},
  golf:{tala:6.5,et:42,pneu:[205,55,16],lado:[7,12],alto:[48,30]},
  ka:{tala:5,et:40,pneu:[165,65,13],lado:[21,27],alto:[54,66]},
