@@ -1,5 +1,7 @@
 // Rodas desenhadas como peça fundida: face recortada, cantos arredondados e côncavo. Raio 1 = aro.
 import * as T from './lib/three.module.js';
+// só=true: as funções devolvem os contornos dos buracos em vez da malha, para desenhar o ícone
+let so=false;export const contornos=f=>{so=true;try{return f()}finally{so=false}};
 import {toCreasedNormals} from './lib/utils/BufferGeometryUtils.js';
 const pol=(r,a)=>[r*Math.cos(a),r*Math.sin(a)];
 // contorno fechado com cantos arredondados e pontos a cada ~3% do raio
@@ -15,7 +17,7 @@ function miudo(g,max=.13){const a=g.attributes.position.array,o=[],P=[];for(let 
 // face com buracos, puxada em profundidade e entortada para dentro perto do cubo
 // perfil: lista [raio, profundidade]; sem ela a face é um côncavo simples
 const curvaP=L=>r=>{if(r<=L[0][0])return L[0][1];for(let i=1;i<L.length;i++)if(r<=L[i][0]){const[a,x]=L[i-1],[b,y]=L[i],t=(r-a)/(b-a);return x+(y-x)*t*t*(3-2*t)}return L.at(-1)[1]};
-export function face(janelas,{fundo=-.19,esp=.10,ext=.955,perfil,fino=.13}={}){const prof=perfil?curvaP(perfil):r=>{const t=Math.min(1,Math.max(0,(r-.22)/.72));return fundo*(1-t*t*(3-2*t))};const s=new T.Shape();s.absarc(0,0,ext,0,Math.PI*2);for(const j of janelas)s.holes.push(new T.Path(j.map(p=>new T.Vector2(...p))));
+export function face(janelas,{fundo=-.19,esp=.10,ext=.955,perfil,fino=.13}={}){if(so)return janelas;const prof=perfil?curvaP(perfil):r=>{const t=Math.min(1,Math.max(0,(r-.22)/.72));return fundo*(1-t*t*(3-2*t))};const s=new T.Shape();s.absarc(0,0,ext,0,Math.PI*2);for(const j of janelas)s.holes.push(new T.Path(j.map(p=>new T.Vector2(...p))));
  let g=new T.ExtrudeGeometry(s,{depth:esp,bevelEnabled:true,bevelSize:.026,bevelThickness:.045,bevelSegments:2,curveSegments:32});g=miudo(g.index?g.toNonIndexed():g,fino);const p=g.attributes.position,topo=[];for(let i=0;i<p.count;i+=3)topo.push([0,1,2].every(k=>Math.abs(p.getZ(i+k)-esp-.045)<1e-4));
  for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i);p.setXYZ(i,p.getZ(i)-esp-.045+prof(Math.hypot(x,y)),y,-x)}
  g=toCreasedNormals(g,.7);{const p=g.attributes.position,n=g.attributes.normal;for(let i=0;i<p.count;i++){if(!topo[i/3|0])continue;const y=p.getY(i),z=p.getZ(i),r=Math.hypot(y,z)||1,k=(prof(r+.004)-prof(r-.004))/.008,l=Math.hypot(1,k);n.setXYZ(i,1/l,-k/l*y/r,-k/l*z/r)}}
@@ -37,7 +39,7 @@ export function m28(){const J=[],P=Math.PI*2/5;for(let i=0;i<5;i++){const c=i*P+
  return face(J)}
 
 // disco estampado com janelas: malha em anéis ao redor de cada furo, sem facetas na curvatura
-function estampada({n,r,lt,lr,quina=.75,r1,r2,ext=.95,perfil}){const f=curvaP(perfil),V=[],N=[],I=[],pt=(a,q,fundo=0)=>{const k=(f(q+.003)-f(q-.003))/.006,l=Math.hypot(1,k);V.push(f(q)-fundo,q*Math.cos(a),q*Math.sin(a));N.push(1/l,-k/l*Math.cos(a),-k/l*Math.sin(a));return V.length/3-1};
+function estampada({n,r,lt,lr,quina=.75,r1,r2,ext=.95,perfil}){if(so)return Array.from({length:n},(_,w)=>Array.from({length:24},(_,j)=>{const g=j*Math.PI/12,e=q=>Math.sign(q)*Math.abs(q)**quina;return pol(r+lr*e(Math.sin(g)),w*Math.PI*2/n+lt*e(Math.cos(g))/r)}));const f=curvaP(perfil),V=[],N=[],I=[],pt=(a,q,fundo=0)=>{const k=(f(q+.003)-f(q-.003))/.006,l=Math.hypot(1,k);V.push(f(q)-fundo,q*Math.cos(a),q*Math.sin(a));N.push(1/l,-k/l*Math.cos(a),-k/l*Math.sin(a));return V.length/3-1};
  const anel=(a,b,m)=>{const S=96,b0=V.length/3;for(let i=0;i<=m;i++)for(let j=0;j<=S;j++)pt(j/S*Math.PI*2,a+(b-a)*i/m);for(let i=0;i<m;i++)for(let j=0;j<S;j++){const p=b0+i*(S+1)+j,q=p+S+1;I.push(p,q,p+1,p+1,q,q+1)}};
  anel(.001,r1+.002,22);anel(r2-.002,ext,6);const P=Math.PI*2/n,M=7,Q=40,e=q=>Math.sign(q)*Math.abs(q)**quina;
  for(let w=0;w<n;w++){const c=w*P,b0=V.length/3,B=[];for(let j=0;j<Q;j++){const t=j/Q*4,l=Math.floor(t),u=(t-l)*2-1,[x,y]=[[1,u],[-u,1],[-1,-u],[u,-1]][l],g=Math.atan2(y,x),ha=lt*e(Math.cos(g))/r,hr=r+lr*e(Math.sin(g));B.push([ha,hr]);const oa=x*P/2,or=y>0?r+(r2-r)*y:r+(r-r1)*y;for(let i=0;i<=M;i++){const k=i/M;pt(c+ha+(oa-ha)*k,hr+(or-hr)*k)}}
@@ -56,3 +58,23 @@ export const gs=()=>estampada({n:16,r:.765,lt:.072,lr:.082,quina:.8,r1:.65,r2:.8
 export const orbital=()=>estampada({n:12,r:.70,lt:.118,lr:.118,quina:1,r1:.55,r2:.85,perfil:[[0,-.11],[.33,-.11],[.38,-.075],[.45,-.06],[.86,-.03],[.95,-.07]]});
 // arrancada: cinco raios duplos retos numa bacia polida
 export const weld=()=>raiada({n:10,cubo:.135,aro:.075,base:.30,dupla:.42,perfil:[[0,-.03],[.30,-.03],[.42,-.05],[.93,-.13]],ext:.93,fino:.11});
+
+// raios soltos: cada um vai do ângulo a (no cubo) ao ângulo b (no aro), com largura própria nas duas pontas; o vão é o que sobra entre vizinhos
+export function solta(raios,{base=.33,...mais}={}){const J=[],n=raios.length;for(let i=0;i<n;i++){const p=raios[i],q={...raios[(i+1)%n]};if(i===n-1){q.a+=Math.PI*2;q.b+=Math.PI*2}const as=(r,w)=>Math.asin(Math.min(.9,w/2/r)),r0=base+.05;
+  let a0=p.a+as(r0,p.w),a1=q.a-as(r0,q.w),r=r0;const b0=p.b+as(.905,p.v??p.w),b1=q.b-as(.905,q.v??q.w);if(b1-b0<.05)continue;
+  // raios juntos no cubo: o vão começa onde eles se separam
+  if(a1-a0<.06){const t=Math.min(.85,(.06-(a1-a0))/((b1-b0)-(a1-a0)));r=r0+(.905-r0)*t;a0+=(b0-a0)*t;a1+=(b1-a1)*t}
+  J.push(janela([pol(.905,b0),pol(r,a0),pol(r,a1),pol(.905,b1),pol(.922,b1-(b1-b0)*.33),pol(.922,b0+(b1-b0)*.33)],[.05,.06,.06,.05,.3,.3]))}return face(J,mais)}
+// raios que se abrem em Y perto do aro
+export function forquilha({n=5,w=.13,abre=.30,corte=.60,ponta=.085,...mais}={}){const J=[],P=Math.PI*2/n,as=(r,q)=>Math.asin(Math.min(.9,q/2/r));for(let i=0;i<n;i++){const c=i*P,h=(r,a)=>pol(r,c+a),f=as(.905,ponta);
+  J.push(janela([h(.905,-abre+f),h(corte+.06,-.03),h(corte+.06,.03),h(.905,abre-f),h(.922,(abre-f)*.35),h(.922,-(abre-f)*.35)],[.05,.03,.03,.05,.3,.3]));
+  J.push(janela([h(.905,abre+f),h(corte,as(corte,w)),h(.38,as(.38,w)),h(.38,P-as(.38,w)),h(corte,P-as(corte,w)),h(.905,P-abre-f),h(.922,P/2+.07),h(.922,P/2-.07)],[.05,.12,.07,.07,.12,.05,.3,.3]))}return face(J,mais)}
+// malha: losangos entre raios cruzados, com triângulos junto do aro
+export function malha({n=12,w=.052,...mais}={}){const J=[],P=Math.PI*2/n,k=(r)=>w/r*.72;for(let i=0;i<n;i++){const c=i*P;J.push(janela([pol(.905,c-P/2+k(.9)),pol(.70,c),pol(.905,c+P/2-k(.9)),pol(.920,c)],[.03,.03,.03,.2]));
+  J.push(janela([pol(.845,c+P/2),pol(.655,c+k(.65)),pol(.465,c+P/2),pol(.655,c+P-k(.65))],[.02,.03,.03,.03]));J.push(janela([pol(.60,c),pol(.40,c-P/2+k(.4)*.8),pol(.40,c+P/2-k(.4)*.8)],[.03,.03,.03]))}return face(J,mais)}
+// colmeia: furos redondos em três voltas
+export function colmeia(){const J=[];for(const[r,f,n,o]of[[.80,.082,16,0],[.605,.066,16,.5],[.435,.050,16,0]])for(let i=0;i<n;i++){const a=(i+o)*Math.PI*2/n;J.push(Array.from({length:18},(_,j)=>{const t=j*Math.PI/9;return[r*Math.cos(a)+f*Math.cos(t),r*Math.sin(a)+f*Math.sin(t)]}))}return face(J)}
+// cinco janelas ovais num disco liso
+export const cinco=()=>estampada({n:5,r:.63,lt:.200,lr:.165,quina:.85,r1:.42,r2:.86,perfil:[[0,-.13],[.30,-.13],[.40,-.075],[.86,-.045],[.95,-.075]]});
+export const leque=()=>solta(Array.from({length:15},(_,i)=>{const g=Math.floor(i/3)*Math.PI*.4,k=i%3-1;return{a:g+k*.15,b:g+k*.36,w:.075,v:.066}}));
+export const vv=()=>solta(Array.from({length:12},(_,i)=>{const g=Math.floor(i/2)*Math.PI/3,k=i%2*2-1;return{a:g+k*.10,b:g+k*.33,w:.092,v:.076}}));

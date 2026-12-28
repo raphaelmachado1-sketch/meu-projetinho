@@ -2,6 +2,7 @@
 export const CREDITOS=[
  ["Carros",[
   ["Toyota Supra MK4", "Toyota Supra MK4 (LowPoly)", "Mike Farrant", "MikeFarrant", "36e53ad2f8f04e819baf5519dcb1bf7a"],
+  ["Fiat 147", "Fiat_147", "lael.eugenio", "lael.eugenio", "6c643d284d144dcb8db46ab11285ec0b"],
   ["Corsa Wagon", "Chevrolet Corsa Wagon", "no_lo_seXD", "no_lo_seXD", "fdfe6844201843e3b965c17c8dc6cc17"],
   ["Escort XR3", "1986 Ford Escort XR3", "Ezo", "EzoYEAHH", "69eb711566834234b5dfbde3c6d4ee0a"],
   ["Kadett", "CHEVROLET KADETT BRASILEIRO", "denermahlke", "denermahlke", "e551d92e5dd146cbb9a89a1237e88763"],

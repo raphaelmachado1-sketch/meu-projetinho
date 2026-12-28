@@ -2,7 +2,7 @@
 import * as T from './lib/three.module.js';
 import {GLTFLoader} from './lib/GLTFLoader.js';
 import {std,box} from './garagem.js';
-import {m28,raiada,disco,aco,ralinho,orbital,weld} from './rodas.js';
+import {m28,raiada,disco,aco,ralinho,orbital,weld,forquilha,malha,colmeia,cinco,leque,vv,contornos} from './rodas.js';
 import {mergeGeometries} from './lib/utils/BufferGeometryUtils.js';
 // A página não pode dar fetch em blob:, então as texturas dos modelos entram por <img>.
 self.createImageBitmap=undefined;
@@ -40,7 +40,7 @@ export const curva=pts=>new T.CatmullRomCurve3(pts.map(a=>V3(...a)),false,'catmu
 export const tubo=(pts,r,m,p,n=48)=>mesh(new T.TubeGeometry(curva(pts),n,r,14),m,p);
 
 // ---------- arquivos ----------
-export const L=new GLTFLoader(),cache={},ESC={escort:2.4,kadett:2.4,supra:2.9,corsa:2.4,monza:2.4,astra:2.4,skyline:2.9,civic10:2.9,fusca:2.6,voyage:2.6,saveiro:2.6,uno:2.6,lancer:2.9,opala:2.9,ka:2.6,gol:2.6,passat:2.9,golf:2.8,bmw:2.9,civic:2.8,etios:2.4,chevette:2.6,motor14:1.2};
+export const L=new GLTFLoader(),cache={},ESC={f147:2.6,escort:2.4,kadett:2.4,supra:2.9,corsa:2.4,monza:2.4,astra:2.4,skyline:2.9,civic10:2.9,fusca:2.6,voyage:2.6,saveiro:2.6,uno:2.6,lancer:2.9,opala:2.9,ka:2.6,gol:2.6,passat:2.9,golf:2.8,bmw:2.9,civic:2.8,etios:2.4,chevette:2.6,motor14:1.2};
 async function traz(n,prog){for(let v=0;;v++){const c=new AbortController();let t;const vigia=()=>{clearTimeout(t);t=setTimeout(()=>c.abort(),2e4)};
  try{vigia();const r=await fetch(`m/${n}.glb`,{signal:c.signal});if(!r.ok)throw Error(n);const rd=r.body.getReader(),ch=[];let k=0;for(;;){const{done,value}=await rd.read();if(done)break;vigia();ch.push(value);k+=value.length;prog?.(k)}return await new Blob(ch).arrayBuffer()}
  catch(e){if(v>=2)throw e;await new Promise(f=>setTimeout(f,800*(v+1)))}finally{clearTimeout(t)}}}
@@ -77,10 +77,16 @@ const fundoB=d=>{const k=[[.93,-.80-d*.5],[1.0,-.80-d*.5],[1.0,-.76-d*.5],[.90,-
 // bico de encher e contrapeso
 const bico=d=>mergeGeometries([cil(.014,.10,-.045-d*.5,12),cil(.021,.045,.020-d*.5,12)].map(g=>{g.rotateX(.33);g.translate(0,.86,.12);return g})),peso=()=>{const g=new T.BoxGeometry(.012,.030,.13);g.translate(-.012,.944,-.05);g.rotateX(2.2);return g};
 const POL=/^(weld|bbs|v7)$/,reb=d=>mergeGeometries(Array.from({length:30},(_,i)=>{const g=cil(.0125,.02,-.045-d,6);g.translate(0,.885,0);g.rotateX(i*Math.PI/15);return g}));
-const DES={v:m28,aco:()=>aco(),calota:()=>aco(),ralinho,weld,r10:()=>raiada({n:10,cubo:.13,aro:.085}),r12:()=>raiada({n:14,cubo:.075,aro:.052,base:.30,fundo:-.26}),r5:()=>raiada({n:5,cubo:.27,aro:.20,base:.33}),d5:()=>raiada({n:10,cubo:.10,aro:.09,base:.36,dupla:.34}),r6:()=>raiada({n:6,cubo:.20,aro:.15}),orb:orbital,fuchs:()=>raiada({n:5,cubo:.30,aro:.36,base:.31,perfil:[[0,-.05],[.26,-.05],[.45,-.03],[.80,-.06],[.95,-.11]]}),pingo:()=>disco({n:10,gota:true}),r8:()=>raiada({n:8,cubo:.16,aro:.11}),si:()=>raiada({n:10,cubo:.125,aro:.085,base:.31,dupla:.30,perfil:[[0,-.15],[.24,-.15],[.40,-.10],[.90,-.045]]}),tar:()=>raiada({n:16,cubo:.062,aro:.050,base:.31,dupla:.34,fundo:-.20}),t10:()=>raiada({n:10,cubo:.12,aro:.08,torce:.35,fundo:-.22})};
+const DES={v:m28,aco:()=>aco(),calota:()=>aco(),ralinho,weld,r10:()=>raiada({n:10,cubo:.13,aro:.085}),r12:()=>raiada({n:14,cubo:.075,aro:.052,base:.30,fundo:-.26}),r5:()=>raiada({n:5,cubo:.27,aro:.20,base:.33}),d5:()=>raiada({n:10,cubo:.10,aro:.09,base:.36,dupla:.34}),r6:()=>raiada({n:6,cubo:.20,aro:.15}),orb:orbital,fuchs:()=>raiada({n:5,cubo:.30,aro:.36,base:.31,perfil:[[0,-.05],[.26,-.05],[.45,-.03],[.80,-.06],[.95,-.11]]}),pingo:()=>disco({n:10,gota:true}),r8:()=>raiada({n:8,cubo:.16,aro:.11}),si:()=>raiada({n:10,cubo:.125,aro:.085,base:.31,dupla:.30,perfil:[[0,-.15],[.24,-.15],[.40,-.10],[.90,-.045]]}),tar:()=>raiada({n:16,cubo:.062,aro:.050,base:.31,dupla:.34,fundo:-.20}),t10:()=>raiada({n:10,cubo:.12,aro:.08,torce:.35,fundo:-.22}),
+ y5:()=>forquilha(),y8:()=>forquilha({n:8,w:.095,abre:.215,corte:.63,ponta:.062}),leque:()=>leque(),vv:()=>vv(),estrela:()=>raiada({n:5,cubo:.36,aro:.13,base:.36}),r3:()=>raiada({n:3,cubo:.34,aro:.36,base:.34}),r4:()=>raiada({n:4,cubo:.30,aro:.27,base:.33}),t5:()=>raiada({n:5,cubo:.22,aro:.17,torce:.75,base:.33}),turbina:()=>raiada({n:18,cubo:.070,aro:.085,torce:.55,base:.36,fundo:-.19}),r20:()=>raiada({n:20,cubo:.052,aro:.044,base:.36,fundo:-.23}),d6:()=>raiada({n:12,cubo:.09,aro:.072,base:.34,dupla:.36}),mini:()=>raiada({n:8,cubo:.125,aro:.20,base:.33,perfil:[[0,-.16],[.29,-.16],[.42,-.085],[.95,-.05]]}),cinco:()=>cinco(),malha:()=>malha(),colmeia:()=>colmeia()};
+// ícone do desenho: os mesmos contornos da malha, em SVG; as quatro rodas que vêm de arquivo usam um parecido
+const PAR={te:()=>raiada({n:6,cubo:.19,aro:.17}),rpf:()=>raiada({n:12,cubo:.11,aro:.075,base:.34,dupla:.36}),v7:()=>raiada({n:7,cubo:.17,aro:.13}),bbs:()=>malha({n:14})},IC={};
+export const icone=k=>{if(k in IC)return IC[k];const f=PAR[k]||DES[k];if(!f)return IC[k]='';const e=x=>Math.round(x*47+50),d=contornos(f).map(j=>'M'+j.filter((_,i)=>j.length<40||i%2===0).map(([x,y])=>(x*47+50).toFixed(1)+' '+(50-y*47).toFixed(1)).join('L')+'Z').join('');return IC[k]=`<svg viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M3 50a47 47 0 1 0 94 0a47 47 0 1 0-94 0Z${d}"/><circle cx="50" cy="50" r="${e(.112)-50}" class="c"/></svg>`};
+// só os últimos desenhos ficam na memória: o mais antigo sai quando entra um quarto
+const guard=new Map();function desenhada(k,nf){const c=k+nf;let g=guard.get(c);if(g)guard.delete(c);else g=fundida(k,nf);guard.set(c,g);if(guard.size>3){const[v,o]=guard.entries().next().value;guard.delete(v);for(const q of o)q.g.dispose()}return g}
 export function fundida(k,nf=4){const out=[{g:DES[k](),m:rimM},{g:torno([[0,-.23],[.33,-.23],[.35,-.27],[.35,-.36]]),m:rimM}];
   if(k==='calota'){out.push({g:torno([[0,.035],[.10,.032],[.115,.022],[.20,.012],[.30,-.022],[.37,-.075],[.395,-.13],[.40,-.17]]),m:cromo});return out}
-  const xp={aco:.03,ralinho:.03,orb:.05,weld:.13}[k]||0;if(k==='weld')out.push({g:torno([[0,.045],[.15,.04],[.175,.02],[.18,-.05]]),m:abaM});
+  const xp={aco:.03,cinco:.03,ralinho:.03,orb:.05,weld:.13}[k]||0;if(k==='weld')out.push({g:torno([[0,.045],[.15,.04],[.175,.02],[.18,-.05]]),m:abaM});
   if(k!=='weld')out.push({g:torno([[0,-.158+xp],[.095,-.158+xp],[.112,-.168+xp],[.114,-.23]]),m:capaM});const F=[],Q=[];
   for(let i=0;i<nf;i++){const a=i*Math.PI*2/nf+.75,y=.235*Math.cos(a),z=.235*Math.sin(a),f=cil(.052,.006,-.189+xp,24),q=mergeGeometries([cil(.036,.055,-.180+xp,6),cil(.024,.05,-.150+xp,14)]);for(const o of[f,q])o.translate(0,y,z);F.push(f);Q.push(q)}
   out.push({g:mergeGeometries(F),m:escM},{g:mergeGeometries(Q),m:porcaM});return out}
@@ -98,7 +104,7 @@ function pneuGeo(aro,W=W0){const ch=aro+'_'+W;if(pneus[ch])return pneus[ch];cons
  const q=torno([...Q,...topo,...Q.map(([a,b])=>[a,-b]).reverse()],96),uv=q.attributes.uv,ps=q.attributes.position;for(let i=0;i<uv.count;i++)uv.setY(i,ps.getX(i)/(2*W+.002)+.5);return pneus[ch]=q}
 let pedido=0;
 // eixos: [{fora, tala, camb}] da frente e de trás. fora e fundo em mm; camb em graus
-async function roda({nome='orig',aro=15,cor='#c9c9c9',borda='#c4c6c8',fora=0,tala=0,eixos,bacias=false,letra=false}){const n=++pedido,c=new T.Color(cor),esc=(c.r+c.g+c.b)/3<.06,d=await(DES[nome]?(cache[nome+furos]??=Promise.resolve(fundida(nome,furos))):nome==='orig'?orig:pega('roda_'+nome));if(n!==pedido)return;
+async function roda({nome='orig',aro=15,cor='#c9c9c9',borda='#c4c6c8',fora=0,tala=0,eixos,bacias=false,letra=false}){const n=++pedido,c=new T.Color(cor),esc=(c.r+c.g+c.b)/3<.06,d=await(DES[nome]?desenhada(nome,furos):nome==='orig'?orig:pega('roda_'+nome));if(n!==pedido)return;
  rimM.color.copy(c);rimM.metalness=esc?.35:.6;rimM.roughness=esc?.38:.36;abaM.color.set(borda);letraM.color.set(letra?0xdedbd2:0x34353a);letraM.roughness=letra?.8:.7;letreiro(aro,letra);const u=RAIO[aro]+.004;
  for(const w of rodas){const e=eixos?.[w.t]||{},tl=e.tala??tala,fo=e.fora??fora,cb=(e.camb||0)*Math.PI/180,W=tl?Math.max(W0,tl*.0127+.004):W0;w.g.position.x=w.s*(BIT+W0-W+fo/1000);w.g.position.y=CY+Math.sin(Math.abs(cb))*W*.8;w.g.rotation.order='YXZ';w.g.rotation.z=w.s*cb;w.W=W;
   // quanto mais a roda sai com o cubo no lugar, mais funda fica a bacia
