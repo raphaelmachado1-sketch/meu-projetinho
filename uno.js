@@ -4,22 +4,22 @@ import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorRocam,ROCAM} from './motores.js';
 import {cano,luva,anel,ponteira,silencioso,turbo,bocas,frente} from './canos.js';
-import {banco} from './cabine.js';
-import {DS,ph,V3,cy,geo,pinta,vidro,lente,plast,cromo,piano,textu,sombra,mesh,vedacao,estrias,casca,torno,tubo,curva,baixa,pega,espiral,suave,carbono,brilho,kelvin,molaM,hasteM,corpoAm,regM,rimM,escM,ferro,placaNeutra,rodagem} from './base.js';
+import {banco} from './cabine.js';import {poeVolante} from './volantes.js';
+import {DS,ph,V3,cy,geo,pinta,vidro,lente,plast,cromo,piano,textu,sombra,mesh,vedacao,estrias,casca,torno,tubo,curva,baixa,pega,espiral,suave,carbono,brilho,kelvin,molaM,hasteM,corpoAm,regM,rimM,escM,ferro,placaNeutra,rodagem,forroRoda} from './base.js';
 export const car=new T.Group(),corpo=new T.Group(),P={};car.add(corpo);S.add(car);
 const PR=.2805,CY=PR,ZR=[-1.1805,1.1805],EE=2.361,HY=.992,HZ=-.715,DZ=-.285;let ALTO=0;
 const {rodas,roda,pinca,discoTras,original}=rodagem({car,PR,CY,ZR,BIT:.6700,W:.0800,RAIO:{13:.177,14:.190,15:.203,16:.216,17:.229},furos:4,df:.114,dt:.114});
 
 // ---------- materiais ----------
 const pintura=()=>ph({color:0xffffff,clearcoat:1,clearcoatRoughness:.03}),M={lata:pintura(),teto:pintura(),capo:pintura(),retro:pintura(),aero:pintura(),pc:pintura()};
-const vl=vidro(.42),vt=vidro(.42),vd=vidro(.30),aluM=std(0xa3a7a9,.42,.8,DS),polido=std(0xc9cdd0,.18,.95,DS),bor=std(0x101011,.85,0,DS),leite=ph({color:0xa39c82,roughness:.45,transparent:true,opacity:.93}),azul=ph({color:0x14315f,roughness:.45,clearcoat:.4}),quenteM=std(0x4a382e,.75,.4,DS),vermM=ph({color:0xa31712,roughness:.45,clearcoat:.5}),cintoM=std(0x8f1210,.85,0,DS),alcaM=std(0x141416,.95,0,DS),fibraM=ph({color:0x0b0b0c,roughness:.42,clearcoat:.5}),lipM=ph({color:0x070708,roughness:.3,clearcoat:1,clearcoatRoughness:.05}),
+const vl=vidro(.42),vt=vidro(.42),vd=vidro(.30),aluM=std(0xa3a7a9,.42,.8,DS),polido=std(0xc9cdd0,.18,.95,DS),bor=std(0x101011,.85,0,DS),leite=ph({color:0xa39c82,roughness:.45,transparent:true,opacity:.93}),azul=ph({color:0x14315f,roughness:.45,clearcoat:.4}),quenteM=std(0x4a382e,.75,.4,DS),vermM=ph({color:0xa31712,roughness:.45,clearcoat:.5}),cintoM=std(0x8f1210,.85,0,DS),alcaM=std(0x141416,.95,0,DS),fibraM=ph({color:0x0b0b0c,roughness:.42,clearcoat:.5}),lipM=ph({color:0x0a0a0b,roughness:.6,clearcoat:.3,clearcoatRoughness:.35}),
  couro=std(0x17181a,.72,0,DS),tecido=std(0x26282b,.95,0,DS),painM=std(0x1b1c1e,.78,0,DS),cinzaM=std(0x2c2e31,.7,.05,DS),farolM=std(0xb9bdc0,.16,.95,DS),fundoF=std(0x2a2c2f,.45,.3,DS),mascM=std(0x141517,.35,.4,DS),lentF=ph({ior:2.2,color:0xffffff,roughness:.03,transparent:true,opacity:.10,clearcoat:1,depthWrite:false,forceSinglePass:true}),lentT=ph({color:0x330406,roughness:.04,transparent:true,opacity:.10,clearcoat:1,depthWrite:false,forceSinglePass:true}),cano0=std(0x7a7772,.5,.7,DS);
 const lanM=lente(0xb00a0e,.78),reflM=std(0xb51010,.4,.1,DS),sTras=std(0xd9781a,.4,.1,DS),setaM=std(0xc77a22,.25,.5,DS),baixoM=std(0xdfe5ea,.08,.4,DS),fumeM=lente(0x120405,.86),repM=lente(0xe8dccb,.6),tetoM=std(0x8b8d8e,.95,0,DS);
 for(const[m,c]of[[lanM,0xff0a03],[reflM,0xff1505],[sTras,0xff8a10],[setaM,0xff8a10],[repM,0xff8a10],[baixoM,0xffffff]]){m.emissive=new T.Color(c);m.emissiveIntensity=0}
 const maqM=std(0x55585a,.9,0,DS),bancoM=std(0x232427,.95,0,DS),bancoM2=std(0x4a4c4f,.95,0,DS),marcaM=new T.MeshBasicMaterial({color:0xb9b6ac}),frisoV=ph({color:0xb3150f,roughness:.45,clearcoat:.5}),vidroI=vidro(.12);
 const ABA={},refF=std(0x84898d,.24,.9,DS),plastC=std(0x232527,.62,0,DS),azulF=ph({color:0x12357f,roughness:.35,clearcoat:.8}),fundoL=std(0x3a0607,.4,.2,DS),fundoS=std(0x9a5a1c,.4,.2,DS);
 const vidroF=ph({color:0x0a0b0c,roughness:.1}),chapaM=std(0x121315,.8,.1,DS),relevo=ph({color:0x141517,roughness:.7});
-const MAT={lata:M.lata,portas:M.lata,mala:M.lata,teto:M.teto,capo:M.capo,cofre_lata:M.lata,macaneta_b:cromo,retro:plast,pc_d:plastC,pc_t:plastC,churrasqueira:plast,grade:std(0x08090a,.7,.1,DS),grade_b:plast,moldura_t:plast,tanque:plastC,vao:bor,calha:plast,friso:plast,coluna_t:tecido,borracha:std(0x0a0a0b,.6,0,DS),caixa:M.lata,emblema:cromo,baixo:chapaM,limpador:plast,estepe:bor,estepe_aro:std(0x8f9396,.45,.6,DS),forro_porta:painM,forro_porta_b:tecido,macaneta:plast,espelho:cromo,farol_aro:std(0x2b2d2f,.4,.4,DS),farol_lente:lentF,seta:setaM,lanterna:lanM,lant_seta:sTras,lant_re:lente(0xcfd0d3,.75),vidro_tras:vt,vidro_lat:vl,vidro_diant:vd,painel:painM,painel2:plast,coluna:plast,volante:couro,console:cinzaM,bagagito:tecido,falante:plast,falante_b:cinzaM,manopla:plast,forro_t:tecido,tapete:std(0x17181a,.98,0,DS),instrumentos:plast};
+const MAT={lata:M.lata,portas:M.lata,mala:M.lata,teto:M.teto,capo:M.capo,cofre_lata:M.lata,macaneta_b:cromo,retro:plast,pc_d:plastC,pc_t:plastC,churrasqueira:plast,grade:std(0x08090a,.7,.1,DS),grade_b:plast,moldura_t:plast,tanque:plastC,vao:bor,calha:plast,friso:plast,coluna_t:tecido,borracha:std(0x0a0a0b,.6,0,DS),caixa:M.lata,emblema:cromo,baixo:chapaM,limpador:plast,estepe:bor,estepe_aro:std(0x8f9396,.45,.6,DS),forro_porta:painM,forro_porta_b:tecido,macaneta:plast,espelho:cromo,farol_aro:std(0x2b2d2f,.4,.4,DS),farol_lente:lentF,seta:setaM,lanterna:lanM,lant_seta:sTras,lant_re:lente(0xcfd0d3,.75),vidro_tras:vt,vidro_lat:vl,vidro_diant:vd,painel:painM,painel2:plast,coluna:plast,volante:std(0x26272a,.60,0,DS),console:cinzaM,bagagito:tecido,falante:plast,falante_b:cinzaM,manopla:plast,forro_t:tecido,tapete:std(0x17181a,.98,0,DS),instrumentos:plast};
 for(const b of['T','E','D'])MAT['banco'+b]=bancoM,MAT['banco'+b+'_b']=bancoM2,MAT['banco'+b+'_c']=polido;
 
 // ---------- montagem ----------
@@ -32,7 +32,7 @@ export async function monta(prog){const o=await baixa('uno',prog);carb=carbono()
  dobra.position.set(0,HY,HZ);corpo.add(dobra);{const g=P.capo.geometry;g.translate(0,-HY,-HZ);const p=g.attributes.position,uv=new Float32Array(p.count*2);for(let i=0;i<p.count;i++){uv[i*2]=p.getX(i)*9;uv[i*2+1]=p.getZ(i)*9}g.setAttribute('uv',new T.BufferAttribute(uv,2));dobra.add(P.capo)}
  {const g=P.capo.geometry.clone(),n=g.attributes.normal,p=g.attributes.position;for(let i=0;i<p.count;i++)p.setXYZ(i,p.getX(i)*.965-n.getX(i)*.012,p.getY(i)-Math.max(0,n.getY(i))*.012,p.getZ(i)*.975-.010);P.capo_forro=mesh(g,std(0x1a1b1d,.8,.05,DS),dobra);P.capo_forro.name='capo_forro'}
  P.vareta=mesh(new T.CylinderGeometry(.004,.004,1,8),aluM,corpo);
- suspensao();exterior();farois();
+ suspensao();exterior();forroRoda(corpo,ZR,0.339,0.520,0.725);farois();
  {estrias(P.farol_lente,.010,3);for(const[k,m]of[['lanterna',lanM],['lant_seta',sTras],['lant_re',MAT.lant_re]]){estrias(P[k],.012,2.5);m.bumpMap=P[k].material.bumpMap;m.bumpScale=2.5;P[k].material=m}}
  cofre();dentro();detalhes();enxuga();sombra(car);for(const k of['seta','lanterna','lant_seta','lant_re'])P[k].castShadow=false;
  semReflexo.push(MO.raiz,IN.raiz,P.vidro_tras,P.vidro_lat,P.vidro_diant,P.farol_lente,P.capo_forro)}
@@ -155,7 +155,7 @@ function dentro(){const G=IN.raiz=new T.Group();corpo.add(G);casco(G);const X=-.
  {const m=tela(256,64,x=>{x.fillStyle='#0c0d0f';x.fillRect(0,0,256,64);x.fillStyle='#ff5a2a';x.font='600 34px "Barlow Condensed",sans-serif';x.textAlign='center';x.fillText('FM 98.7',128,44)},.6),g=IN.painel;mesh(cx(.176,.046,.030,.006,.002),piano,g,0,.632,-.482);mesh(new T.PlaneGeometry(.086,.022),m,g,0,.636,-.4665);for(const s of[-1,1])mesh(cy(.011,.012,.014,20),plast,g,s*.068,.632,-.463,[Math.PI/2,0,0])}
  {const g=IN.volO=new T.Group(),e=g.userData.e=new T.Group();g.position.set(X,.9405,-.3130);g.rotation.x=1.20;g.add(e);G.add(g);car.updateMatrixWorld(true);e.attach(P.volante)}
  const vol=(m)=>{const g=new T.Group(),e=new T.Group();g.position.set(X,.9405,-.3130);g.rotation.x=1.20;g.add(e);G.add(g);mesh(cy(.024,.036,.15,24),plast,g,0,-.09,0);m(e);g.userData.e=e;return g};
- IN.volante=vol(g=>{mesh(new T.TorusGeometry(.165,.0155,16,64),alcaM,g,0,0,0,[Math.PI/2,0,0]);mesh(cy(.045,.05,.03,32),piano,g,0,-.012,0);for(const a of[0,2.0944,4.1888])mesh(box(.026,.004,.13),std(0x9a9da0,.35,.85),g,Math.sin(a)*.095,-.004,Math.cos(a)*.095,[0,a,0]);mesh(box(.012,.004,.03),std(0xb01712,.5),g,0,.015,-.165)});IN.gira=v=>{IN.volO.userData.e.rotation.y=v*3;IN.volante.userData.e.rotation.y=v*3};
+ IN.volante=vol(()=>{});IN.gira=v=>{IN.volO.userData.e.rotation.y=v*3;IN.volante.userData.e.rotation.y=v*3};
  // bancos concha e cinto
  const bc=x=>{const g=banco(carb,x);g.position.set(x,.020,-.280);return g};G.add(IN.concha=bc(X),IN.carona=bc(-X));IN.cinto=new T.Group();IN.cinto.position.set(0,.020,-.280);G.add(IN.cinto);const fita=(pts,x)=>mesh(casca(pts.map(([dx,y,z])=>[[x+dx-.024,y,z],[x+dx+.024,y,z],[x+dx+.024,y+.003,z+.003],[x+dx-.024,y+.003,z+.003]])),cintoM,IN.cinto);
  for(const s of[-1,1]){fita([[s*.10,.95,.80],[s*.09,.955,.62],[s*.08,.90,.545],[s*.065,.74,.505],[s*.045,.60,.455],[s*.02,.535,.38]],X);fita([[s*.24,.40,.44],[s*.20,.52,.40],[s*.10,.535,.37],[0,.535,.36]],X)}mesh(cy(.032,.032,.018,24),polido,IN.cinto,X,.54,.365,[.3,0,0]);
@@ -176,7 +176,7 @@ function enxuga(){const vivo=new Set([...molas.flatMap(m=>[m.mo,m.top,m.anel]),.
 let tf=0,tp=0;export const temAnim=()=>pisca||fluxo[0]?.im.visible;
 export function anda(dt){let d=false;if(Math.abs(alvo-abre)>.001){abre+=Math.sign(alvo-abre)*Math.min(Math.abs(alvo-abre),dt/.8);d=true}dobra.rotation.x=ss(0,1,abre)*1.0;
  const v=P.vareta;v.visible=abre>.02&&!rx;if(v.visible){dobra.updateMatrixWorld(true);const a=V3(.56,.735,-1.62),b=corpo.worldToLocal(dobra.localToWorld(V3(.52,-.135,-.60)));v.position.lerpVectors(a,b,.5);v.scale.y=a.distanceTo(b);v.quaternion.setFromUnitVectors(V3(0,1,0),b.sub(a).normalize())}
- if(fluxo.some(f=>f.im.visible)){tf=(tf+dt*.35)%1;const m=new T.Matrix4();for(const f of fluxo){for(let i=0;i<f.N;i++){m.setPosition(f.c.getPoint((i/f.N+tf)%1));f.im.setMatrixAt(i,m)}f.im.instanceMatrix.needsUpdate=true}d=true}
+ if(fluxo.some(f=>f.im.visible)){tf=(tf+dt*.35)%1;const m=new T.Matrix4();for(const f of fluxo){for(let i=0;i<f.N;i++){{const q=f.c.getPoint((i/f.N+tf)%1),k=q.z<ZR[0]-.46?0:1;m.makeScale(k,k,k).setPosition(q)}f.im.setMatrixAt(i,m)}f.im.instanceMatrix.needsUpdate=true}d=true}
  if(lv?.v.modo===3&&dt){tp=(tp+dt)%.8;const on=tp<.42;if(on!==pOn){setas(on);d=true}}return d}
 export const cofreVe=()=>{const v=abre>.001&&!rx;if(MO.raiz&&MO.raiz.visible!==v)MO.raiz.visible=v};
 export const capo=(on,ja)=>{alvo=on?1:0;if(ja)abre=alvo};export const capoAberto=()=>alvo>0;
@@ -191,5 +191,5 @@ export async function aplica(v,{escuro=false,fluxoAr=false}={}){const n=++seq,ps
  const tb=!!v.turbina,co=tb||!!v.coletor,ic=tb&&!!v.ic;K.escOrig.visible=!co&&!v.dimens;K.dimens.visible=!co&&!!v.dimens;K.coletorT.visible=co;K.admAlu.visible=!!v.admissao;K.adm.visible=!v.admissao;
  MO.turbina.visible=tb;MO.ic.visible=!!v.ic;MO.ligas.visible=ic;MO.press.visible=tb&&!ic;MO.caixa.visible=!v.filtro&&!tb;MO.intake.visible=!!v.filtro&&!tb;MO.rad.visible=!v.radiador;MO.radA.visible=!!v.radiador;
  for(const f of fluxo)f.im.visible=ic&&fluxoAr;
- IN.bancoE.visible=!v.concha;IN.bancoD.visible=!v.carona;IN.concha.visible=!!v.concha;IN.carona.visible=!!v.carona;IN.cinto.visible=!!(v.cinto&&v.concha);IN.volO.visible=!v.volante;IN.volante.visible=!!v.volante;IN.ext.visible=!!v.extintor;IN.ft.visible=!!v.ft;IN.bola.visible=!!v.manopla;IN.manO.visible=!v.manopla;MO.estepe.visible=!rx&&!v.filtro&&!tb;IN.relogios.visible=!!v.relogios;IN.relTurbo.visible=!!v.relTurbo;
+ IN.bancoE.visible=!v.concha;IN.bancoD.visible=!v.carona;IN.concha.visible=!!v.concha;IN.carona.visible=!!v.carona;IN.cinto.visible=!!(v.cinto&&v.concha);IN.volO.visible=!v.volante;IN.volante.visible=!!v.volante;if(v.volante)poeVolante(IN.volante,v.volTipo);IN.ext.visible=!!v.extintor;IN.ft.visible=!!v.ft;IN.bola.visible=!!v.manopla;IN.manO.visible=!v.manopla;MO.estepe.visible=!rx&&!v.filtro&&!tb;IN.relogios.visible=!!v.relogios;IN.relTurbo.visible=!!v.relTurbo;
  for(const k in DT)DT[k].visible=!!v.det?.[k];luz(v,escuro);poe(quer);return r.some(x=>x.status==='rejected')?(console.error(r),'erro'):true}

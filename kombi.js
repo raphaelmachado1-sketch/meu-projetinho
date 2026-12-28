@@ -3,7 +3,7 @@ import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {cano,luva,anel,ponteira,silencioso,turbo,bocas,frente} from './canos.js';
-import {banco} from './cabine.js';
+import {banco} from './cabine.js';import {poeVolante,classico} from './volantes.js';
 import {DS,ph,V3,cy,pinta,vidro,lente,plast,cromo,piano,textu,sombra,mesh,estrias,casca,tubo,curva,baixa,pega,espiral,suave,carbono,fundida,brilho,kelvin,molaM,hasteM,corpoAm,regM,rimM,escM,ferro,placaNeutra,rodagem} from './base.js';
 export const car=new T.Group(),corpo=new T.Group(),P={};car.add(corpo);S.add(car);
 const PR=.325,CY=PR,ZR=[-1.197,1.203],EE=2.40,HY=.881,HZ=1.976;let ALTO=0;
@@ -145,8 +145,8 @@ const dial=(x,cx0,cy0,r,n,passo,ini,p)=>{x.strokeStyle='#eceae4';x.fillStyle='#e
 function dentro(){const G=IN.raiz=new T.Group();corpo.add(G);const X=-.300;IN.banco=P.banco;
  // volante e coluna do modelo giram juntos no eixo da coluna
  const C0=V3(-.297,.431,-1.786),C1=V3(-.297,1.241,-1.562),eixo=C1.clone().sub(C0).normalize(),Q=new T.Quaternion().setFromUnitVectors(V3(0,1,0),eixo),vol=()=>{const g=new T.Group(),e=new T.Group();g.position.copy(C1);g.quaternion.copy(Q);g.add(e);G.add(g);g.userData.e=e;return g};
- {const g=IN.volO=vol(),m=P.volante;m.geometry.translate(-C1.x,-C1.y,-C1.z);m.geometry.applyQuaternion(Q.clone().invert());g.userData.e.add(m)}
- {const g=IN.volante=vol(),e=g.userData.e;f2([0,0,0],[0,-.84,0],.021,chapaM,g);mesh(new T.TorusGeometry(.180,.0145,16,64),alcaM,e,0,.034,0,[Math.PI/2,0,0]);mesh(cy(.045,.05,.03,32),piano,e,0,.020,0);for(const a of[0,2.0944,4.1888])mesh(box(.028,.004,.145),polido,e,Math.sin(a)*.102,.028,Math.cos(a)*.102,[0,a,0])}
+ {const g=IN.volO=vol(),m=P.volante;m.geometry.translate(-C1.x,-C1.y,-C1.z);m.geometry.applyQuaternion(Q.clone().invert());g.add(m);{const p=m.geometry.attributes.position,I=m.geometry.index.array,J=[];for(let i=0;i<I.length;i+=3)if([0,1,2].every(k=>p.getY(I[i+k])<-.030))J.push(I[i],I[i+1],I[i+2]);m.geometry.setIndex(J)}g.userData.e.position.set(0,.004,.004);classico(g.userData.e,ph({color:0xcfc8b4,roughness:.38,clearcoat:.5,clearcoatRoughness:.2}))}
+ {const g=IN.volante=vol(),e=g.userData.e;f2([0,0,0],[0,-.84,0],.021,chapaM,g);e.position.y=.034}
  IN.gira=v=>{for(const k of['volO','volante'])IN[k].userData.e.rotation.y=v*3};
  IN.bola=mesh(new T.SphereGeometry(.025,28,20),polido,G,-.018,.945,-1.639);
  // bancos concha no lugar do banco inteiriço, em cima da caixa do banco
@@ -175,5 +175,5 @@ export async function aplica(v,{escuro=false}={}){const n=++seq,ps=[roda(v.roda)
  const pc=!v.semPc;P.pc_d.visible=P.pc_t.visible=pc;P.placaD.visible=pc;pinta(M.pc,'#e9e5d8','solida');EX.safari.visible=!!v.safari;P.vidro_diant.visible=!v.safari;EX.pestana.visible=!!v.pestana;
  const tb=!!v.turbina,co=tb||!!v.coletor,W=v.duplo,liga=(k,x)=>{MO[k].userData.on=!!x;MO[k].visible=!!x};liga('central',!W);liga('banho',!W&&!v.filtro&&!tb);liga('cone',!W&&!!v.filtro&&!tb);liga('solex',W==='solex');liga('weber',W==='weber');liga('press',tb);liga('colT',co);liga('oleo',v.oleo);liga('poliaO',!v.polia);liga('poliaP',v.polia);
  MO.esc0.visible=!v.escape&&!co;MO.esc41.visible=v.escape===41&&!co;MO.esc42.visible=v.escape===42&&!co;MO.turbina.visible=tb;MO.tu?.clock(0);
- IN.banco.visible=!v.concha;IN.concha.visible=!!v.concha;IN.carona.visible=!!v.concha;IN.cinto.visible=!!(v.cinto&&v.concha);IN.volO.visible=!v.volante;IN.volante.visible=!!v.volante;IN.ext.visible=!!v.extintor;IN.bola.visible=!!v.manopla;IN.relogios.visible=!!v.relogios;IN.relTurbo.visible=!!v.relTurbo;
+ IN.banco.visible=!v.concha;IN.concha.visible=!!v.concha;IN.carona.visible=!!v.concha;IN.cinto.visible=!!(v.cinto&&v.concha);IN.volO.visible=!v.volante;IN.volante.visible=!!v.volante;if(v.volante)poeVolante(IN.volante,v.volTipo);IN.ext.visible=!!v.extintor;IN.bola.visible=!!v.manopla;IN.relogios.visible=!!v.relogios;IN.relTurbo.visible=!!v.relTurbo;
  for(const k in DT)DT[k].visible=!!v.det?.[k];luz(v,escuro);poe(quer);return r.some(x=>x.status==='rejected')?(console.error(r),'erro'):true}

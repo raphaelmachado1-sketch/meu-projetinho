@@ -3,7 +3,7 @@ import * as T from './lib/three.module.js';
 import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {cano,luva,anel,ponteira,silencioso,turbo,bocas,frente} from './canos.js';
-import {banco} from './cabine.js';
+import {banco} from './cabine.js';import {poeVolante} from './volantes.js';
 import {DS,ph,V3,cy,pinta,vidro,lente,plast,cromo,piano,textu,sombra,mesh,estrias,casca,tubo,curva,baixa,pega,espiral,suave,carbono,brilho,kelvin,molaM,hasteM,corpoAm,regM,rimM,escM,ferro,placaNeutra,rodagem} from './base.js';
 export const car=new T.Group(),corpo=new T.Group(),P={};car.add(corpo);S.add(car);
 const PR=.312,CY=PR,ZR=[-1.197,1.203],EE=2.40,HY=.985,HZ=1.560;let ALTO=.012;
@@ -154,7 +154,7 @@ function dentro(){const G=IN.raiz=new T.Group();corpo.add(G);casco(G);const X=-.
  // volante original fino, de dois raios, com meia-lua cromada
  const vol=(m,d=0)=>{const g=new T.Group(),e=new T.Group();g.position.set(...VC);g.rotation.x=-VR;g.add(e);G.add(g);m(e);g.userData.e=e;return g};
  IN.volO=vol(g=>{mesh(new T.TorusGeometry(.198,.0095,16,72),alcaM,g,0,.012,0,[Math.PI/2,0,0]);mesh(new T.LatheGeometry([[0,.012],[.026,.010],[.036,0],[.030,-.03],[.024,-.05]].map(p=>new T.Vector2(...p)),36),alcaM,g);mesh(cy(.024,.026,.008,32),cromo,g,0,.014,0);for(const s of[-1,1])tubo([[s*.030,0,.004],[s*.10,-.002,.012],[s*.190,.010,.030]],.0085,alcaM,g,14);const r=[];for(let i=0;i<=24;i++){const a=.35+i/24*(Math.PI-.7);r.push([Math.cos(a)*.128,.004,Math.sin(a)*.128])}tubo(r,.0045,cromo,g,50);for(const a of[.42,Math.PI-.42])f2([Math.cos(a)*.03,.002,Math.sin(a)*.03],[Math.cos(a)*.128,.004,Math.sin(a)*.128],.004,cromo,g)});
- IN.volante=vol(g=>{mesh(new T.TorusGeometry(.172,.0145,16,64),alcaM,g,0,.014,0,[Math.PI/2,0,0]);mesh(cy(.045,.05,.03,32),piano,g,0,0,0);for(const a of[0,2.0944,4.1888]){mesh(box(.028,.004,.14),polido,g,Math.sin(a)*.098,.008,Math.cos(a)*.098,[0,a,0])}mesh(cy(.026,.036,.05,24),chapaM,g,0,-.03,0)});IN.gira=v=>{for(const k of['volO','volante'])IN[k].userData.e.rotation.y=v*3};
+ IN.volante=vol(g=>{g.position.y=.020;mesh(cy(.026,.036,.05,24),chapaM,g,0,-.065,0)});IN.gira=v=>{for(const k of['volO','volante'])IN[k].userData.e.rotation.y=v*3};
  // bancos baixos de courvin com gomos, sem encosto de cabeça
  const almof=(g,L,w,m,gomos=0)=>{const n=20,R=L.map(([y,z,e,k=1],i)=>{const a=L[Math.max(0,i-1)],b=L[Math.min(L.length-1,i+1)],dy=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dy,dz)||1,ny=dz/l,nz=-dy/l,F=[],B=[];for(let j=0;j<=n;j++){const u=-1+2*j/n,h=e*(1-Math.abs(u)**6)+(gomos&&Math.abs(u)<.9?.006*Math.abs(Math.cos(u*gomos*Math.PI/2)):0);F.push([u*w*k,y+ny*h,z+nz*h])}for(let j=n;j>=0;j--){const u=-1+2*j/n;B.push([u*w*k*.97,y-ny*.03,z-nz*.03])}return[...F,...B]});return mesh(casca(R),m,g)};
  const banco0=x=>{const g=new T.Group();g.position.x=x;almof(g,[[.440,-.095,.01,.93],[.462,-.085,.05,.97],[.468,-.02,.062],[.458,.12,.062],[.446,.27,.055],[.440,.33,.03,.97]],.240,courv,9);almof(g,[[.44,.325,.02,.93],[.50,.335,.060,.98],[.62,.360,.068],[.78,.395,.062],[.90,.422,.055,.97],[.965,.440,.035,.88],[.985,.452,.0,.80]],.235,courv,9);for(const s of[-1,1])tubo([[s*.22,.40,-.07],[s*.235,.36,.0],[s*.235,.36,.28],[s*.235,.44,.37]],.010,cromo,g,30);for(const s of[-1,1])mesh(box(.02,.08,.36),chapaM,g,s*.17,.32,.10);return g};
@@ -187,5 +187,5 @@ export async function aplica(v,{escuro=false}={}){const n=++seq,ps=[roda(v.roda)
  const pc=!v.semPc;P.pc_d.visible=P.pc_t.visible=pc;P.placaD.position.y=pc?.425:.375;EX.estribo.visible=!!v.estribo;EX.pestana.visible=!!v.pestana;
  const tb=!!v.turbina,co=tb||!!v.coletor,W=v.duplo,liga=(k,x)=>{MO[k].userData.on=!!x;MO[k].visible=!!x};liga('central',!W);liga('banho',!W&&!v.filtro&&!tb);liga('cone',!W&&!!v.filtro&&!tb);liga('solex',W==='solex');liga('weber',W==='weber');liga('press',tb);liga('colT',co);liga('oleo',v.oleo);liga('poliaO',!v.polia);liga('poliaP',v.polia);
  MO.esc0.visible=!v.escape&&!co;MO.esc41.visible=v.escape===41&&!co;MO.esc42.visible=v.escape===42&&!co;MO.turbina.visible=tb;MO.tu?.clock(0);
- IN.bE.visible=!v.concha;IN.bD.visible=!v.carona;IN.concha.visible=!!v.concha;IN.carona.visible=!!v.carona;IN.cinto.visible=!!(v.cinto&&v.concha);IN.volO.visible=!v.volante;IN.volante.visible=!!v.volante;IN.ext.visible=!!v.extintor;IN.bola.visible=!!v.manopla;IN.bola0.visible=!v.manopla;IN.relogios.visible=!!v.relogios;IN.relTurbo.visible=!!v.relTurbo;
+ IN.bE.visible=!v.concha;IN.bD.visible=!v.carona;IN.concha.visible=!!v.concha;IN.carona.visible=!!v.carona;IN.cinto.visible=!!(v.cinto&&v.concha);IN.volO.visible=!v.volante;IN.volante.visible=!!v.volante;if(v.volante)poeVolante(IN.volante,v.volTipo);IN.ext.visible=!!v.extintor;IN.bola.visible=!!v.manopla;IN.bola0.visible=!v.manopla;IN.relogios.visible=!!v.relogios;IN.relTurbo.visible=!!v.relTurbo;
  for(const k in DT)DT[k].visible=!!v.det?.[k];luz(v,escuro);poe(quer);return r.some(x=>x.status==='rejected')?(console.error(r),'erro'):true}

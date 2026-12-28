@@ -3,7 +3,7 @@ import * as T from './lib/three.module.js';
 import {R,S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {cano,luva,anel,ponteira,silencioso,turbo,bocas,frente} from './canos.js';
-import {banco} from './cabine.js';
+import {banco} from './cabine.js';import {poeVolante} from './volantes.js';
 import {motorAP} from './motores.js';
 import {torno,DS,ph,V3,cy,pinta,vidro,plast,cromo,piano,preto,textu,sombra,mesh,casca,v2,curva,tubo,baixa,pega,espiral,suave,carbono,brilho,kelvin,molaM,hasteM,corpoAm,regM,escM,ferro,borda,placaNeutra,rodagem} from './base.js';
 export const car=new T.Group(),corpo=new T.Group(),P={};car.add(corpo);S.add(car);
@@ -130,7 +130,7 @@ function dentro(){const G=IN.raiz=new T.Group();corpo.add(G);const X=-.385;
  G.add(IN.concha=banco(carb,X));IN.cinto=new T.Group();G.add(IN.cinto);const fita=(pts,x)=>mesh(casca(pts.map(([dx,y,z])=>[[x+dx-.024,y,z],[x+dx+.024,y,z],[x+dx+.024,y+.003,z+.003],[x+dx-.024,y+.003,z+.003]])),cintoM,IN.cinto);
  for(const s of[-1,1]){fita([[s*.10,.95,.80],[s*.09,.955,.62],[s*.08,.90,.545],[s*.065,.74,.505],[s*.045,.60,.455],[s*.02,.535,.38]],X);fita([[s*.24,.40,.44],[s*.20,.52,.40],[s*.10,.535,.37],[0,.535,.36]],X)}mesh(cy(.032,.032,.018,24),polido,IN.cinto,X,.54,.365,[.3,0,0]);
  // volante esportivo
- {const g=IN.volante=new T.Group();g.position.set(X-.006,.81,-.045);g.rotation.x=-1.22;mesh(new T.TorusGeometry(.165,.0155,16,64),alcaM,g,0,0,0,[Math.PI/2,0,0]);mesh(cy(.045,.05,.03,32),piano,g,0,-.012,0);for(const a of[0,2.0944,4.1888]){const b=mesh(box(.026,.004,.13),std(0x9a9da0,.35,.85),g,Math.sin(a)*.095,-.004,Math.cos(a)*.095,[0,a,0])}mesh(box(.012,.004,.03),std(0xd8a017,.5),g,0,.015,-.165);mesh(cy(.02,.022,.16,20),plast,g,0,-.09,0);G.add(g)}
+ {const g=IN.volante=new T.Group(),e=g.userData.e=new T.Group();g.position.set(X-.006,.81,-.045);g.rotation.x=1.22;g.add(e);G.add(g);mesh(cy(.022,.034,.16,24),plast,g,0,-.09,0);IN.gira=v=>{e.rotation.y=v*3}}
  // alavanca hidráulica
  {const g=IN.alav=new T.Group();g.position.set(-.075,.36,.06);G.add(g);mesh(box(.07,.02,.14),std(0x2a2c2e,.5,.7),g,0,.02,0);for(const s of[-1,1])mesh(box(.006,.11,.06),polido,g,s*.02,.08,0);const h=mesh(cy(.010,.012,.40,16),polido,g,0,.27,.03,[.12,0,0]);mesh(cy(.019,.019,.12,20),tubM,g,0,.43,.05,[.12,0,0]);mesh(cy(.018,.018,.10,16),std(0x1a1a1c,.4,.6),g,0,.10,-.07,[Math.PI/2,0,0])}
  {const g=IN.ext=new T.Group();G.add(g);mesh(cy(.055,.055,.30,28),tubM,g,.30,.44,.0,[0,0,Math.PI/2]);mesh(cy(.02,.05,.04,20),cromo,g,.13,.44,0,[0,0,Math.PI/2]);for(const x of[.22,.38])mesh(new T.TorusGeometry(.058,.005,8,32),polido,g,x,.44,0,[0,Math.PI/2,0])}
@@ -155,7 +155,7 @@ function dentro(){const G=IN.raiz=new T.Group();corpo.add(G);const X=-.385;
     const b=mesh(cx(.052,.040,.30,.016,.008),k===2?napa2:napa,h,s*.634,.655,.42);if(k===1)mesh(cx(.054,.004,.24,.012,.001),cost,h,s*.634,.676,.42);
     if(k){mesh(cy(.072,.072,.010,40),napa2,h,s*.662,.42,-.06,[0,0,Math.PI/2]);mesh(new T.TorusGeometry(.070,.005,10,44),k===2?cromo:plast,h,s*.656,.42,-.06,[0,Math.PI/2,0]);mesh(cy(.022,.03,.012,28),plast,h,s*.654,.42,-.06,[0,0,Math.PI/2])}}
    return g});IN.forro.forEach(junta)}
- let gi=0;IN.gira=v=>{const a=-v*2.2;IN.volante.rotateY(a-gi);gi=a}}
+}
 
 // ---------- luzes ----------
 const LZ={halo:{}},halo=(k,x,y,z,s)=>{const m=new T.Sprite(new T.SpriteMaterial({map:brilho,blending:T.AdditiveBlending,depthWrite:false,depthTest:false,transparent:true}));m.userData.n=V3(Math.sign(x)*.2,.05,z<0?-1:1).normalize();m.position.set(x,y,z);m.scale.setScalar(s);corpo.add(m);(LZ.halo[k]??=[]).push(m)};
@@ -231,7 +231,7 @@ async function turbina(){const o=await pega('turbo');if(MO.tu)return;MO.tu=turbo
 let tf=0,tp=0;export const temAnim=()=>fluxo[0]?.im.visible;
 export function anda(dt){let d=false;if(Math.abs(alvo-abre)>.001){abre+=Math.sign(alvo-abre)*Math.min(Math.abs(alvo-abre),dt/.8);d=true}
  dobra.rotation.x=ss(0,1,abre)*1.0;const v=P.vareta;if(v){v.visible=abre>.02&&!rx;if(v.visible){dobra.updateMatrixWorld(true);const a=V3(.60,.69,-1.30),b=corpo.worldToLocal(dobra.localToWorld(V3(.55,-.09,-.62)));v.position.lerpVectors(a,b,.5);v.scale.y=a.distanceTo(b);v.quaternion.setFromUnitVectors(V3(0,1,0),b.sub(a).normalize())}}
- if(fluxo.some(f=>f.im.visible)){tf=(tf+dt*.35)%1;const m=new T.Matrix4();for(const f of fluxo){for(let i=0;i<f.N;i++){m.setPosition(f.c.getPoint((i/f.N+tf)%1));f.im.setMatrixAt(i,m)}f.im.instanceMatrix.needsUpdate=true}d=true}
+ if(fluxo.some(f=>f.im.visible)){tf=(tf+dt*.35)%1;const m=new T.Matrix4();for(const f of fluxo){for(let i=0;i<f.N;i++){{const q=f.c.getPoint((i/f.N+tf)%1),k=q.z<ZR[0]-.46?0:1;m.makeScale(k,k,k).setPosition(q)}f.im.setMatrixAt(i,m)}f.im.instanceMatrix.needsUpdate=true}d=true}
  if(lv?.v.modo===3&&dt){tp=(tp+dt)%.8;const on=tp<.42;if(on!==pOn){setas(on);d=true}}return d}
 export const cofreVe=()=>{const v=abre>.001||rx;if(MO.raiz&&MO.raiz.visible!==v)MO.raiz.visible=v};
 export const capo=(on,ja)=>{alvo=on?1:0;if(ja)abre=alvo};export const capoAberto=()=>alvo>0;
@@ -244,7 +244,7 @@ export async function aplica(v,{escuro=false,fluxoAr=false}={}){const n=++seq,ps
  P.capo.material=v.capo==='carbono'?carb:v.capo==='fibra'?M.fibra:M.capo;altura(v.hf,v.ht,v.susp,v.corMola);
  kitA=!!v.angulo;vira();
  EX.lip.visible=!!v.lip;EX.bigode.visible=!!v.bigode;P.pc_d.visible=!v.bigode;P.seta.visible=!v.bigode;EX.alarg.visible=!!v.alarg;if(v.alarg){larguras(v.larg);for(const r of EX.arcos)r.m.material=v.alargCor?M.aero:alarM}for(const k in DT)DT[k].visible=!!v.det?.[k];DT.waste.visible=!!v.det?.waste&&!!v.turbina;DT.carona.visible=!!v.det?.carona;P.banco_d.visible=!v.det?.carona;P.friso_arco.visible=!v.alarg;EX.duck.visible=v.aero==='duck';if(EX.asa)EX.asa.visible=v.aero==='asa';EX.retro2.visible=!!v.retro2;P.grade.material=v.gradeTipo==='preta'?plast:v.gradeTipo==='alu'?polido:cromo;EX.esc.forEach((e,i)=>e.visible=i+1===v.escape);P.escape_orig.visible=v.escape!==1;
- P.banco_e.visible=!v.concha;IN.concha.visible=!!v.concha;IN.cinto.visible=!!(v.cinto&&v.concha);P.volante.visible=!v.volante;IN.volante.visible=!!v.volante;IN.alav.visible=!!v.alavanca;IN.gaiola.visible=!!v.gaiola;IN.gaiola6.visible=v.gaiola===2;P.banco_t.visible=!v.gaiola;IN.ext.visible=!!v.extintor;IN.digital.visible=!!v.digital;IN.ft.visible=!!v.ft;P.ponteiro.visible=!v.digital;IN.forro.forEach((f,i)=>f.visible=i===(v.forro||0));
+ P.banco_e.visible=!v.concha;IN.concha.visible=!!v.concha;IN.cinto.visible=!!(v.cinto&&v.concha);P.volante.visible=!v.volante;IN.volante.visible=!!v.volante;if(v.volante)poeVolante(IN.volante,v.volTipo);IN.alav.visible=!!v.alavanca;IN.gaiola.visible=!!v.gaiola;IN.gaiola6.visible=v.gaiola===2;P.banco_t.visible=!v.gaiola;IN.ext.visible=!!v.extintor;IN.digital.visible=!!v.digital;IN.ft.visible=!!v.ft;P.ponteiro.visible=!v.digital;IN.forro.forEach((f,i)=>f.visible=i===(v.forro||0));
  CH.four.visible=!!v.fourlink;CH.bracos.visible=!v.fourlink;CH.pan[0].visible=!v.panhard&&!v.fourlink;CH.pan[1].visible=!!v.panhard;CH.bloq.visible=!!v.blocante&&quer;
  const tb=!!v.turbina,inj=!!v.injecao;MO.esc_orig.visible=!v.coletor&&!v.dimens;MO.esc_dim.visible=!!v.dimens&&!v.coletor;MO.esc_dim.children[0].material=v.dimens==='inox'?polido:quenteM;MO.coletor.visible=!!v.coletor;MO.turbina.visible=tb;MO.adm_orig.visible=!inj&&!v.dupla;MO.carb_orig.visible=!inj&&!v.weber&&!v.dupla;MO.weber.visible=!inj&&!!v.weber&&!v.dupla;MO.dupla.visible=!inj&&!!v.dupla;MO.injecao.visible=inj;MO.filtroE.visible=!inj&&!!v.filtro&&!tb&&!v.dupla&&!v.weber;
  const fo=MO.carb_orig.children.find(q=>q.name==='m_filtro_orig');if(fo)fo.visible=!v.filtro&&!tb;MO.ic.visible=!!v.ic;P.placaD.visible=!v.ic;MO.ligas.visible=tb&&!!v.ic&&!inj;MO.press.visible=tb&&!v.ic&&!inj;MO.ligasI.visible=tb&&!!v.ic&&inj;MO.pressI.visible=tb&&!v.ic&&inj;if(tb){MO.tu?.clock(v.ic?180:90);MO.tuAp?.clock(v.ic?180:90)}MO.rad.visible=!v.radiador;MO.radA.visible=!!v.radiador;MO.oleo.visible=!!v.oleo&&!v.ic;const ap=v.motor==='ap',A=MO.ap;A.raiz.visible=ap;MO.dist.visible=!ap;for(const q of MO.motor.children)q.visible=!ap||q.name==='m_cambio';for(const k of['esc_orig','esc_dim','coletor','turbina','adm_orig','carb_orig','weber','dupla','injecao','filtroE','ligas','press','ligasI','pressI'])if(ap)MO[k].visible=false;MO.apIc.visible=ap&&tb&&!!v.ic;MO.apPress.visible=ap&&tb&&!v.ic;if(ap){const co=tb||v.coletor;A.orig.visible=!co;A.coletor.visible=co;A.turbo.visible=tb;A.inj.visible=inj||tb;A.dupla.visible=!A.inj.visible&&!!(v.dupla||v.weber);A.carb.visible=!A.inj.visible&&!A.dupla.visible;A.cone.visible=A.carb.visible&&!!v.filtro;A.filtro.visible=A.carb.visible&&!v.filtro}

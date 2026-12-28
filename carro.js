@@ -70,7 +70,7 @@ function borda(malha,lado){ // contorno inferior lido da lataria
  const p=malha.geometry.attributes.position,Q=[];for(let i=0;i<=28;i++){const x=-.74+1.48*i/28,s=[];for(let j=0;j<p.count;j++)if(Math.abs(Math.abs(p.getX(j))-Math.abs(x))<.05&&lado*p.getZ(j)>(lado<0?.9:2))s.push(j);let y=9,z=-9;for(const j of s)y=Math.min(y,p.getY(j));for(const j of s)if(p.getY(j)<y+.05)z=Math.max(z,lado*p.getZ(j));Q.push(s.length?[x,y,lado*z]:[x])}
  // onde a chapa não tem vértices, interpola entre os vizinhos medidos
  return Q.map((q,i)=>{if(q.length>1)return q;let a=i,b=i;while(a>=0&&Q[a].length<2)a--;while(b<Q.length&&Q[b].length<2)b++;const A=Q[a]||Q[b],B=Q[b]||Q[a],k=a<0||b>=Q.length?0:(i-a)/(b-a);return[q[0],A[1]+(B[1]-A[1])*k,A[2]+(B[2]-A[2])*k]})}
-function exterior(){corpo.updateMatrixWorld(true);car.updateMatrixWorld(true);const lipM=ph({color:0x070708,roughness:.3,clearcoat:1,clearcoatRoughness:.05});
+function exterior(){corpo.updateMatrixWorld(true);car.updateMatrixWorld(true);const lipM=ph({color:0x0a0a0b,roughness:.6,clearcoat:.3,clearcoatRoughness:.35});
  {const L=suave(borda(P.lip_orig,-1));EX.lip=mesh(casca(L.slice(1,-1).map(([x,y,z])=>{const b=Math.max(.02,1-(Math.abs(x)/.70)**3);return[[x,y+.03+.02*b,z+.035],[x,y+.022,z-.004-.004*b],[x*1.01,y+.012-.018*b,z-.006-.040*b],[x*1.01,y+.008-.024*b,z-.006-.040*b],[x,y+.006-.018*b,z+.07]]})),lipM,corpo)}
  {const L=suave(borda(P.pc_t,1)).filter(q=>Math.abs(q[0])<.56),y=L[L.length>>1][1],g=EX.difusor=new T.Group();mesh(casca(L.map(([x,,z])=>{const k=1-(Math.abs(x)/.6)**6;return[[x,y+.05,z+.004],[x,y+.012,z+.018*k],[x,y-.024*k,z+.004*k],[x,y-.04*k,z-.12],[x,y+.03,z-.14]]})),lipM,g);
   for(const x of[-.24,0,.24]){const z=L.reduce((a,q)=>Math.abs(q[0]-x)<Math.abs(a[0]-x)?q:a)[2],e=new T.ExtrudeGeometry(new T.Shape(v2([[-.13,-.030],[.018,.005],[.030,-.03],[.014,-.062],[-.12,-.066]])),{depth:.007,bevelEnabled:true,bevelSize:.0015,bevelThickness:.0015,bevelSegments:1});e.rotateY(-Math.PI/2);mesh(e,lipM,g,x+.0035,y,z)}corpo.add(g)}
@@ -146,7 +146,7 @@ async function turbina(){const o=await pega('turbo');if(MO.tu)return;MO.tu=turbo
 let tf=0,tp=0;export const temAnim=()=>pisca||fluxo[0]?.im.visible;
 export function anda(dt){let d=false;if(Math.abs(alvo-abre)>.001){abre+=Math.sign(alvo-abre)*Math.min(Math.abs(alvo-abre),dt/.8);d=true}
  dobra.rotation.x=ss(0,1,abre)*1.05;const v=P.vareta;if(v){v.visible=abre>.02&&!rx;if(v.visible){dobra.updateMatrixWorld(true);const a=V3(.52,.62,-1.12),b=corpo.worldToLocal(dobra.localToWorld(V3(.50,-.10,-.52)));v.position.lerpVectors(a,b,.5);v.scale.y=a.distanceTo(b);v.quaternion.setFromUnitVectors(V3(0,1,0),b.sub(a).normalize())}}
- if(fluxo.some(f=>f.im.visible)){tf=(tf+dt*.35)%1;const m=new T.Matrix4();for(const f of fluxo){for(let i=0;i<f.N;i++){m.setPosition(f.c.getPoint((i/f.N+tf)%1));f.im.setMatrixAt(i,m)}f.im.instanceMatrix.needsUpdate=true}d=true}
+ if(fluxo.some(f=>f.im.visible)){tf=(tf+dt*.35)%1;const m=new T.Matrix4();for(const f of fluxo){for(let i=0;i<f.N;i++){{const q=f.c.getPoint((i/f.N+tf)%1),k=q.z<ZR[0]-.46?0:1;m.makeScale(k,k,k).setPosition(q)}f.im.setMatrixAt(i,m)}f.im.instanceMatrix.needsUpdate=true}d=true}
  if(lv?.v.modo===3&&dt){tp=(tp+dt)%.8;const on=tp<.42;if(on!==pOn){setas(on);d=true}}return d}
 // com o capô fechado, o cofre não é desenhado
 export const cofreVe=()=>{const v=(abre>.001||rx)&&!rx;if(MO.raiz&&MO.raiz.visible!==v)MO.raiz.visible=v};
