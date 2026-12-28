@@ -11,6 +11,7 @@ export const BASE={
  escort:{tala:6,et:41,pneu:[185,60,14],lado:[15,27],alto:[24,40]},
  uno:{tala:5,et:40,pneu:[165,70,13],lado:[15,17],alto:[84,78]},
  f147:{tala:5,et:30,pneu:[145,80,13],lado:[45,50],alto:[57,24]},
+ kombi:{tala:5,et:30,pneu:[163,0,14],diam:650,lado:[25,20],alto:[50,30]},
  fusca:{tala:5,et:30,pneu:[145,0,15],diam:655.4,lado:[32,40],alto:[84,54]},
  gol:{tala:5,et:38,pneu:[175,70,13],lado:[25,25],alto:[15,15]},
  voyage:{tala:5,et:38,pneu:[175,70,13],lado:[25,25],alto:[15,15]},

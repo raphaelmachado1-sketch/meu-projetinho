@@ -15,6 +15,7 @@ Cada modelo pertence ao seu autor e está sob a licença [CC BY 4.0](https://cre
 - Astra: [02_Chevrolet Astra](https://sketchfab.com/3d-models/4dbf081570584f6d911fa6e009d35234), de [foxcgi](https://sketchfab.com/foxcgi)
 - Skyline R34: [Nissan Skyline R34 GT-R](https://sketchfab.com/3d-models/ff8fb2251dfa4bb9979e7022c5a6666c), de [Lexyc16](https://sketchfab.com/Lexyc16)
 - Civic G10: [Honda civic](https://sketchfab.com/3d-models/ff844e296f214e709c0d0691d031c68b), de [Aldios](https://sketchfab.com/Aldios)
+- Kombi: [Volkswagen Kombi Micro Bus](https://sketchfab.com/3d-models/d34fd744db1c4f84ad40c854ddbff9e9), de [winterborn](https://sketchfab.com/winterborn)
 - Fusca: [\[FREE\] Volkswagen Beetle 1957](https://sketchfab.com/3d-models/dad1bf64ba9a489ab8bdb0897c79d9fa), de [Velrifea](https://sketchfab.com/Velrifea)
 - Uno: [UNO MILLE SMART 2001 - RIGGED MODEL](https://sketchfab.com/3d-models/ede3d69de2be4993ad58be4910590df2), de [bruno_sales](https://sketchfab.com/bruno_sales)
 - Lancer Ralliart: [Mitsubishi lancer evo x](https://sketchfab.com/3d-models/eb7162a5b1c54586877e6222b31fcf53), de [yelement743](https://sketchfab.com/yelement743)

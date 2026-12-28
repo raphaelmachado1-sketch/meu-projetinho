@@ -12,6 +12,7 @@ export const CREDITOS=[
   ["Astra", "02_Chevrolet Astra", "foxcgi", "foxcgi", "4dbf081570584f6d911fa6e009d35234"],
   ["Skyline R34", "Nissan Skyline R34 GT-R", "Lexyc16", "Lexyc16", "ff8fb2251dfa4bb9979e7022c5a6666c"],
   ["Civic G10", "Honda civic", "Aldios", "Aldios", "ff844e296f214e709c0d0691d031c68b"],
+  ["Kombi", "Volkswagen Kombi Micro Bus", "winterborn", "winterborn", "d34fd744db1c4f84ad40c854ddbff9e9"],
   ["Fusca", "[FREE] Volkswagen Beetle 1957", "Velrifea", "Velrifea", "dad1bf64ba9a489ab8bdb0897c79d9fa"],
   ["Uno", "UNO MILLE SMART 2001 - RIGGED MODEL", "bruno_sales", "bruno_sales", "ede3d69de2be4993ad58be4910590df2"],
   ["Lancer Ralliart", "Mitsubishi lancer evo x", "yelement743", "yelement743", "eb7162a5b1c54586877e6222b31fcf53"],

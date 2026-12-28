@@ -1,0 +1,759 @@
+[
+ {
+  "id": "kom-roda-furacao",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "furacao",
+    "op": "!=",
+    "valor": "5x205"
+   }
+  ],
+  "texto": "Não monta: esta Kombi usa furação 5x205.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-roda-pneu",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=",
+    "valor": 14
+   }
+  ],
+  "texto": "Aro diferente de 14 pede 4 pneus novos.",
+  "exige_tipos": [
+   "pneu"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-roda-anel",
+  "nivel": "recomendado",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Meça o cubo do carro. Se o furo da roda for maior, use anel centralizador.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-pneu-aro",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pneu"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=campo",
+    "valor": "roda.aro"
+   }
+  ],
+  "texto": "Este pneu não serve no aro escolhido.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-roda-sem-et",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "et",
+    "op": "==",
+    "valor": null
+   }
+  ],
+  "texto": "O anúncio não informa o ET. Peça à loja antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-roda-larga",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "tala",
+    "op": ">=",
+    "valor": 7
+   }
+  ],
+  "texto": "Roda bem mais larga que a original (5 polegadas). Pode raspar no para-lama ou no amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-roda-fora",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "borda_externa_a_mais_mm",
+    "op": ">",
+    "valor": 10
+   }
+  ],
+  "texto": "A roda fica {borda_externa_a_mais_mm} mm mais para fora. Ela não pode passar do para-lama.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "kom-altura-legal",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "projeto.altura_livre_mm",
+    "op": "<",
+    "valor": 100
+   }
+  ],
+  "texto": "Abaixo de 100 mm do chão, não pode rodar na rua.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-altura-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a altura: autorização do Detran, inspeção e altura no documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "kom-alinhamento",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar",
+   "braco_camber"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Faça alinhamento depois da montagem.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-susp-uma",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Só cabe um tipo: mola, rosca ou ar.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-intake-calor",
+  "nivel": "aviso",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Muda mais o som que a força. Proteja o filtro do calor e da água.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-intake-caixa",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O intake tira a caixa original: o filtro de caixa não é usado.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "filtro_inbox"
+  ],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-turbo-embreagem",
+  "nivel": "recomendado",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Com mais força, a embreagem original tende a patinar.",
+  "exige_tipos": [
+   "embreagem"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "kom-turbo-risco",
+  "nivel": "aviso",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Motor original com turbo pede pressão baixa. Pressão mal acertada quebra motor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-turbo-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Aumentar potência mexe no documento. Consulte o Detran antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "kom-escape-silencio",
+  "nivel": "aviso",
+  "tipos": [
+   "abafador",
+   "escape_completo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mantenha o silenciador: escape barulhento dá multa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-farol-regular",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "farol",
+   "mascara_negra",
+   "angel_eyes"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Regule o facho depois da troca.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-lanterna-fume",
+  "nivel": "aviso",
+  "tipos": [
+   "lanterna_traseira"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Lente escura só vale na rua se for homologada.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-pelicula",
+  "nivel": "aviso",
+  "tipos": [
+   "pelicula_vidro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Transparência mínima: 70% no para-brisa e vidros da frente, 28% nos outros.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-cor-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a cor de mais da metade do carro: avise o Detran antes e atualize o documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-volante-airbag",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "volante"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Se o seu volante tiver a buzina no centro, passe o fio para o cubo novo.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "kom-cinto-concha",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "cinto_competicao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Cinto de 4 pontos pede banco concha e fixação na estrutura.",
+  "exige_tipos": [
+   "banco_concha"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "kom-pinca-uma",
+  "nivel": "aviso",
+  "tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Escolha pintura ou capa de pinça.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-cinco-furos",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A corujinha usa 5 furos em 5x205. A Kombi mais nova usa 5x112: não serve uma na outra. Meça a sua.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-motor-ar",
+  "nivel": "aviso",
+  "tipos": [
+   "carburador_duplo",
+   "coletor_dimensionado",
+   "coletor_turbo",
+   "comando"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "1300, 1500 e 1600 têm cabeçotes diferentes. Confirme a peça com o número do seu motor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-duplo-acerto",
+  "nivel": "recomendado",
+  "tipos": [
+   "carburador_duplo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Dois carburadores precisam trabalhar iguais: equalize e regule junto com o ponto.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-duplo-filtro",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "carburador_duplo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Cada carburador leva o próprio filtro.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "intake",
+   "coletor_turbo",
+   "turbina"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-esc-um",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_dimensionado",
+   "escape_completo",
+   "silencioso_original"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Só cabe um escape.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "escape_completo",
+   "silencioso_original"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-camber",
+  "nivel": "recomendado",
+  "tipos": [
+   "mola_esportiva"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Baixar a traseira da Kombi fecha a cambagem das rodas de trás. Meça antes de gastar pneu.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-catraca",
+  "nivel": "aviso",
+  "tipos": [
+   "mola_esportiva"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A Kombi usa feixe de torção na frente e barra de torção atrás: não existe mola espiral para trocar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-escada-carga",
+  "nivel": "aviso",
+  "tipos": [
+   "escada"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Carga no teto: respeite o limite do rack e amarre bem. Peso no alto piora a curva.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-ragtop-corte",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "teto_solar"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Pede corte no teto. Faça com funileiro e pergunte ao Detran se precisa de vistoria.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-semchoque",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "parachoque_fora"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Sem para-choque o carro não pode rodar na rua.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-coletor-turbo",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Coletor turbo pede turbina com o mesmo flange, saída e caixa pressurizada.",
+  "exige_tipos": [
+   "turbina",
+   "downpipe",
+   "pressurizacao"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "escape_completo",
+   "carburador_duplo",
+   "intake",
+   "silencioso_original"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "kom-turbina-coletor",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "turbina"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A turbina precisa de um coletor com o mesmo flange.",
+  "exige_tipos": [
+   "coletor_turbo"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "escape_completo",
+   "carburador_duplo",
+   "intake",
+   "silencioso_original"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "kom-turbo-calor",
+  "nivel": "aviso",
+  "tipos": [
+   "coletor_turbo",
+   "turbina"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Motor a ar com turbo esquenta mais: pressão baixa e radiador de óleo.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-turbo-acerto",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Precisa de acerto do carburador e do ponto: mistura pobre com pressão quebra o motor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "kom-disco-diant",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_freio_dianteiro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Disco na frente pede manga de eixo, cubo e cilindro mestre compatíveis.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-roda-carga",
+  "nivel": "aviso",
+  "tipos": [
+   "roda",
+   "pneu"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A Kombi pesa mais que o Fusca e leva carga: confira o peso que a roda e o pneu aguentam.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-safari",
+  "nivel": "aviso",
+  "tipos": [
+   "parabrisa_basculante"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Os vidros precisam ser próprios para para-brisa, e a moldura não pode vazar. Pergunte ao Detran antes.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-safari-carga",
+  "nivel": "aviso",
+  "tipos": [
+   "turbina",
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A Kombi tem caixa de redução e pouco freio: melhore o freio antes da força.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-ragtop-rack",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "teto_solar"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O bagageiro fica em cima da lona: escolha um dos dois.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "escada"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "kom-rack-ragtop",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "escada"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O bagageiro fica em cima da lona: escolha um dos dois.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "teto_solar"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ }
+]
