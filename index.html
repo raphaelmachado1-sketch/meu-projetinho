@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="estilo.css">
 <script src="antes.js"></script></head><body>
 <main><canvas id="c" tabindex="0" aria-label="Carro em 3D. Arraste para girar, junte os dedos para aproximar."></canvas><div class="v"></div>
-<header><div><h1>Meu Projetinho</h1><p id="sub"></p></div><div class="ac"><button id="noite" aria-pressed="false">Noite</button><button id="cmp" aria-pressed="false">Ver original</button></div></header>
+<header><div><button id="inicio" aria-label="Voltar para a lista de carros"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Carros</button><p id="sub"></p></div><div class="ac"><button id="noite" aria-pressed="false">Noite</button><button id="cmp" aria-pressed="false">Ver original</button></div></header>
 <p id="leg" hidden></p><p id="aviso" role="status" hidden></p>
 <div id="vistas" role="group" aria-label="Ponto de vista"></div></main>
 <footer>
@@ -16,7 +16,8 @@
 <div id="painel"></div>
 <button class="go" id="abre">Meu projeto</button>
 </footer>
-<section id="escolha" aria-label="Escolha o carro"><div><p class="mk">Meu Projetinho</p><h2>Escolha o carro</h2>
+<section id="escolha" aria-label="Escolha o carro"><div><div class="topo"><div><h1>Meu Projetinho</h1><p>Monte seu carro em 3D com peças que estão à venda. Veja como fica, onde comprar e quanto custa. Grátis e sem cadastro.</p></div>
+<button class="pix pxc" hidden><i id="pixmini" aria-hidden="true"></i><span><b>Apoie com um Pix</b>Qualquer valor ajuda a fazer mais carros</span></button></div><h2>Escolha o carro</h2>
 <div class="cs"><article><button class="cr" id="escort"><img src="img/escort.webp" alt="Ford Escort XR3 vermelho, original" width="720" height="440"><span><b>Ford Escort XR3</b><i>O esportivo dos anos 80, original de fábrica</i><strong id="cont-escort">Montar meu projeto</strong></span></button><button class="ex" id="exemplo-escort">Ver um pronto de rua</button></article>
 <article><button class="cr" id="kadett"><img src="img/kadett.webp" alt="Kadett vermelho de três portas, original" width="720" height="440"><span><b>Chevrolet Kadett</b><i>Hatch de 3 portas, original de fábrica</i><strong id="cont-kadett">Montar meu projeto</strong></span></button><button class="ex" id="exemplo-kadett">Ver um pronto de rua</button></article>
 <article><button class="cr" id="supra"><img src="img/supra.webp" alt="Supra MK4 vermelho, original" width="720" height="440"><span><b>Toyota Supra MK4</b><i>JZA80 biturbo, original de fábrica</i><strong id="cont-supra">Montar meu projeto</strong></span></button><button class="ex" id="exemplo-supra">Ver um pronto de rua</button></article>
