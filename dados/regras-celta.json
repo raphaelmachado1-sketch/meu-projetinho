@@ -1,0 +1,692 @@
+[
+ {
+  "id": "cel-roda-furacao",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "furacao",
+    "op": "!=",
+    "valor": "4x100"
+   }
+  ],
+  "texto": "Não monta: o Celta usa furação 4x100.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-roda-pneu",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=",
+    "valor": 13
+   }
+  ],
+  "texto": "Aro diferente de 13 pede 4 pneus novos.",
+  "exige_tipos": [
+   "pneu"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-roda-anel",
+  "nivel": "recomendado",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Meça o cubo do carro. Se o furo da roda for maior, use anel centralizador.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-pneu-aro",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pneu"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "aro",
+    "op": "!=campo",
+    "valor": "roda.aro"
+   }
+  ],
+  "texto": "Este pneu não serve no aro escolhido.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-roda-sem-et",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "et",
+    "op": "==",
+    "valor": null
+   }
+  ],
+  "texto": "O anúncio não informa o ET. Peça à loja antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-roda-larga",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "tala",
+    "op": ">=",
+    "valor": 7
+   }
+  ],
+  "texto": "Roda bem mais larga que a original (5 polegadas). Pode raspar no para-lama ou no amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-roda-fora",
+  "nivel": "aviso",
+  "tipos": [
+   "roda"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "borda_externa_a_mais_mm",
+    "op": ">",
+    "valor": 10
+   }
+  ],
+  "texto": "A roda fica {borda_externa_a_mais_mm} mm mais para fora. Ela não pode passar do para-lama.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "cel-altura-legal",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "projeto.altura_livre_mm",
+    "op": "<",
+    "valor": 100
+   }
+  ],
+  "texto": "Abaixo de 100 mm do chão, não pode rodar na rua.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-altura-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a altura: autorização do Detran, inspeção e altura no documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "cel-alinhamento",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar",
+   "braco_camber"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Faça alinhamento depois da montagem.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-susp-uma",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Só cabe um tipo: mola, rosca ou ar.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "mola_esportiva",
+   "rosca",
+   "suspensao_ar"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-rosca-amort",
+  "nivel": "aviso",
+  "tipos": [
+   "rosca"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O kit de rosca já traz amortecedor.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "amortecedor"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-intake-calor",
+  "nivel": "aviso",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Muda mais o som que a força. Proteja o filtro do calor e da água.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-intake-caixa",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O intake tira a caixa original: o filtro de caixa não é usado.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "filtro_inbox"
+  ],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-acerto",
+  "nivel": "recomendado",
+  "tipos": [
+   "coletor_dimensionado",
+   "coletor_admissao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Coletor novo só rende com a injeção acertada.",
+  "exige_tipos": [
+   "injecao_programavel"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "cel-turbo-acerto",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Precisa de acerto: injeção programável.",
+  "exige_tipos": [
+   "injecao_programavel"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "cel-turbo-embreagem",
+  "nivel": "recomendado",
+  "tipos": [
+   "kit_turbo",
+   "coletor_turbo",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Com mais força, a embreagem original tende a patinar.",
+  "exige_tipos": [
+   "embreagem"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "cel-turbo-risco",
+  "nivel": "aviso",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Motor original com turbo pede pressão baixa. Pressão mal acertada quebra motor.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-turbo-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo",
+   "turbina",
+   "supercharger"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Aumentar potência mexe no documento. Consulte o Detran antes de comprar.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://goias.gov.br/detran/wp-content/uploads/sites/8/2023/12/Resolucao-Contran-916-2022.pdf",
+  "confianca": "media"
+ },
+ {
+  "id": "cel-escape-silencio",
+  "nivel": "aviso",
+  "tipos": [
+   "abafador",
+   "escape_completo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mantenha o silenciador: escape barulhento dá multa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-farol-regular",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "farol",
+   "mascara_negra",
+   "angel_eyes"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Regule o facho depois da troca.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-lanterna-fume",
+  "nivel": "aviso",
+  "tipos": [
+   "lanterna_traseira"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Lente escura só vale na rua se for homologada.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-pelicula",
+  "nivel": "aviso",
+  "tipos": [
+   "pelicula_vidro"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Transparência mínima: 70% no para-brisa e vidros da frente, 28% nos outros.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-cor-doc",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Mudou a cor de mais da metade do carro: avise o Detran antes e atualize o documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura",
+   "envelopamento"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-lip-altura",
+  "nivel": "aviso",
+  "tipos": [
+   "lip"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O lip raspa primeiro em lombada e rampa.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-cinto-concha",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "cinto_competicao"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Cinto de 4 pontos pede banco concha e fixação na estrutura.",
+  "exige_tipos": [
+   "banco_concha"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media",
+  "some": true
+ },
+ {
+  "id": "cel-pinca-uma",
+  "nivel": "aviso",
+  "tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "nunca",
+    "op": "==",
+    "valor": "x"
+   }
+  ],
+  "texto": "Escolha pintura ou capa de pinça.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "pintura_pinca",
+   "capa_pinca"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-coletor-turbo",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "coletor_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Coletor turbo pede turbina com o mesmo flange e downpipe.",
+  "exige_tipos": [
+   "turbina",
+   "downpipe"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "kit_turbo",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "cel-turbina-coletor",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "turbina"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A turbina precisa de um coletor com o mesmo flange.",
+  "exige_tipos": [
+   "coletor_turbo"
+  ],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "cel-kit-sem-turbina",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [
+   {
+    "campo": "turbina_inclusa",
+    "op": "==",
+    "valor": false
+   }
+  ],
+  "texto": "Este kit vem sem a turbina: compre uma com o flange do coletor.",
+  "exige_tipos": [
+   "turbina"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta",
+  "some": true
+ },
+ {
+  "id": "cel-kit-um",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "kit_turbo"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O kit já traz o coletor. Confirme no pedido tudo o que vem.",
+  "exige_tipos": [],
+  "conflita_tipos": [
+   "coletor_dimensionado",
+   "coletor_turbo",
+   "intake"
+  ],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-versao",
+  "nivel": "aviso",
+  "tipos": [
+   "parachoque",
+   "aerofolio",
+   "intake"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O Celta mudou a frente em 2006. Confira no anúncio se a peça serve na versão nova, de 4 portas.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-som-multa",
+  "nivel": "aviso",
+  "tipos": [
+   "som_caixa",
+   "som_painel"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Som que se ouve do lado de fora e perturba dá multa grave e o carro pode ser retido. Use em evento ou lugar autorizado.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-som-caixa",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "som_caixa"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A caixa é só a madeira: faltam os woofers e o módulo.",
+  "exige_tipos": [
+   "woofer",
+   "modulo_som"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-som-painel",
+  "nivel": "obrigatorio",
+  "tipos": [
+   "som_painel"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "O painel é só a madeira: faltam as cornetas e o processador, para não queimar os drivers.",
+  "exige_tipos": [
+   "corneta",
+   "processador_som"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ },
+ {
+  "id": "cel-som-energia",
+  "nivel": "recomendado",
+  "tipos": [
+   "som_caixa",
+   "som_painel"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Som desse tamanho esvazia a bateria do carro. Use bateria separada e cabo com fusível.",
+  "exige_tipos": [
+   "bateria_som"
+  ],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-som-banco",
+  "nivel": "aviso",
+  "tipos": [
+   "som_caixa"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "A caixa ocupa o lugar do banco de trás: o carro vira de 2 lugares e isso muda o documento.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-som-peso",
+  "nivel": "aviso",
+  "tipos": [
+   "som_caixa"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "São mais de 100 kg atrás. O carro senta: a mola de trás precisa acompanhar. O desenho não mostra isso.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "media"
+ },
+ {
+  "id": "cel-som-tampa",
+  "nivel": "aviso",
+  "tipos": [
+   "som_painel"
+  ],
+  "com_tipos": [],
+  "condicoes": [],
+  "texto": "Rode com a tampa fechada e o painel desmontado ou deitado.",
+  "exige_tipos": [],
+  "conflita_tipos": [],
+  "fonte": null,
+  "confianca": "alta"
+ }
+]
