@@ -4,7 +4,7 @@ import {S,std,box,ss,semReflexo} from './garagem.js';
 import {junta,filtro,cx} from './motor.js';
 import {motorRB26,tampaN,RB26} from './motores.js';
 import {cano,luva,anel,ponteira,silencioso,turbo,bocas,frente} from './canos.js';
-import {banco,bacia} from './cabine.js';import {poeVolante,volanteOriginal} from './volantes.js';
+import {banco,bacia} from './cabine.js';import {painel} from './paineis.js';import {poeVolante,volanteOriginal} from './volantes.js';
 import {DS,ph,V3,cy,pinta,vidro,lente,plast,cromo,piano,textu,sombra,mesh,casca,tubo,curva,baixa,pega,espiral,suave,carbono,brilho,kelvin,molaM,hasteM,corpoAm,regM,rimM,porcaM,escM,ferro,placaNeutra,rodagem,forroRoda} from './base.js';
 export const car=new T.Group(),corpo=new T.Group(),P={};car.add(corpo);S.add(car);
 const PR=.324,CY=PR,ZR=[-.850,1.815],EE=2.665,HY=.930,HZ=-.440;let ALTO=0;
@@ -139,24 +139,11 @@ async function biturbo(){const o=await(pt??=pega('turbo'));if(MO.tb2)return;MO.t
 const tela=(w,h,f,e=.3)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;t.wrapS=T.RepeatWrapping;t.repeat.x=-1;t.offset.x=1;return new T.MeshStandardMaterial({map:t,roughness:.4,emissive:0xffffff,emissiveMap:t,emissiveIntensity:e})};
 const dial=(x,cx0,cy0,r,n,passo,ini,p)=>{x.strokeStyle='#eceae4';x.fillStyle='#eceae4';x.font=`600 ${r*.20|0}px "Barlow Condensed",sans-serif`;x.textAlign='center';x.textBaseline='middle';for(let i=0;i<=n*2;i++){const a=2.36+i*4.71/(n*2),g=i%2;x.lineWidth=g?2:4;x.beginPath();x.moveTo(cx0+Math.cos(a)*r,cy0+Math.sin(a)*r);x.lineTo(cx0+Math.cos(a)*r*(g?.92:.86),cy0+Math.sin(a)*r*(g?.92:.86));x.stroke();if(!g)x.fillText(String(ini+i/2*passo),cx0+Math.cos(a)*r*.70,cy0+Math.sin(a)*r*.70)}const a=2.36+p*4.71;x.strokeStyle='#e8481c';x.lineWidth=5;x.beginPath();x.moveTo(cx0,cy0);x.lineTo(cx0+Math.cos(a)*r*.84,cy0+Math.sin(a)*r*.84);x.stroke();x.fillStyle='#1a1a1b';x.beginPath();x.arc(cx0,cy0,r*.13,0,7);x.fill()};
 function dentro(){const G=IN.raiz=new T.Group();corpo.add(G);G.scale.x=-1;casco(G);const X=-.357,f=IN.painel=new T.Group();G.add(f);
- // painel: perfil único de porta a porta, com capuz sobre os relógios
- {const S=[],pf=[[.905,-.36],[.950,-.255],[.945,-.165],[.915,-.120],[.850,-.108],[.760,-.120],[.660,-.150],[.560,-.200],[.540,-.36]];for(let i=0;i<=30;i++){const x=-.735+i*.049,k=Math.abs(x)/.735,q=.035*k**4;S.push(pf.map(([y,z])=>[x,y-q*.5,z+q]))}mesh(casca(S),painM,f)}
- {const S=[];for(let i=0;i<=16;i++){const u=-1+i/8,x=X+u*.185,h=.052*Math.pow(1-Math.abs(u)**3,.5)+.004;S.push([[x,.935,-.27],[x,.945+h,-.20],[x,.940+h,-.075],[x,.932+h,-.075],[x,.930+h*.7,-.12],[x,.920,-.16]])}mesh(casca(S),painM,f)}
- IN.mostr=tela(768,256,x=>{x.fillStyle='#08090a';x.fillRect(0,0,768,256);dial(x,250,128,112,6,40,0,.0);dial(x,500,128,112,7,1,0,.12);dial(x,82,150,66,2,'',' ',.7);dial(x,682,150,66,2,'',' ',.45);x.fillStyle='#e8481c';x.font='600 20px "Barlow Condensed",sans-serif';x.fillText('km/h',250,190);x.fillText('rpm x1000',500,190)});
- {const g=new T.Group();g.position.set(X,.905,-.105);g.rotation.x=-.30;f.add(g);mesh(new T.PlaneGeometry(.330,.110),IN.mostr,g);mesh(cx(.350,.012,.125,.02,.003),piano,g,0,0,-.010,[Math.PI/2,0,0])}
- // console virado para o motorista: saídas de ar, rádio, ar-condicionado
- {const g=IN.console=new T.Group();g.position.set(.015,.785,-.098);g.rotation.set(-.12,-.26,0,'YXZ');f.add(g);mesh(cx(.215,.030,.280,.018),painM,g,0,0,-.018,[Math.PI/2,0,0]);
-  for(const s of[-1,1]){mesh(box(.088,.050,.008),escM,g,s*.050,.100,.002);for(let i=0;i<5;i++)mesh(box(.084,.003,.012),plast,g,s*.050,.082+i*.009,.004)}
-  mesh(box(.180,.050,.010),piano,g,0,.034,.002);const r=tela(360,96,x=>{x.fillStyle='#0a0a0b';x.fillRect(0,0,360,96);x.fillStyle='#e8751c';x.font='600 40px "Barlow Condensed",sans-serif';x.fillText('FM  98.7',120,44);x.fillStyle='#333';for(let i=0;i<8;i++)x.fillRect(14+i*42,66,32,18)},.6);mesh(new T.PlaneGeometry(.172,.044),r,g,0,.034,.0085);
-  for(let i=0;i<3;i++){mesh(cy(.021,.022,.018,28),plast,g,-.062+i*.062,-.045,.008,[Math.PI/2,0,0]);mesh(box(.003,.016,.004),polido,g,-.062+i*.062,-.040,.018)}for(let i=0;i<6;i++)mesh(box(.024,.014,.006),plast,g,-.070+i*.028,-.095,.003)}
- for(const s of[-1,1]){mesh(box(.095,.050,.010),escM,f,s*.590,.880,-.095,[-.25,0,0]);for(let i=0;i<5;i++)mesh(box(.090,.003,.012),plast,f,s*.590,.862+i*.009,-.094,[-.25,0,0])}
- mesh(box(.32,.004,.010),escM,f,.40,.835,-.104);mesh(cx(.33,.020,.13,.02,.006),painM,f,.40,.765,-.112,[Math.PI/2-.15,0,0]);
- // túnel, freio de mão, porta-objetos e apoio
- mesh(cx(.200,.26,1.25,.04,.014),painM,f,0,.345,.46);mesh(cx(.150,.05,.30,.02,.010),painM,f,0,.500,.66);{const g=new T.Group();g.position.set(.045,.480,.42);g.rotation.x=.18;f.add(g);mesh(cy(.012,.015,.20,16),couro,g,0,.035,-.03,[Math.PI/2,0,0]);mesh(cy(.008,.008,.012,12),plast,g,0,.035,-.136,[Math.PI/2,0,0])}
+ IN.mostr=painel(f,'skyline',{X,W:.735,rhd:true,vidro:P.vidro_diant,lata:[P.capo,P.lata,P.portas],corpo});
  // portas, banco de trás e tapetes
  for(const s of[-1,1]){const d=mesh(cx(1.02,.012,.36,.05,.005),painM,f,s*.738,.690,.34,[0,0,Math.PI/2]);d.rotation.set(Math.PI/2,0,Math.PI/2,'YXZ');mesh(box(.010,.17,.60),tecido,f,s*.728,.760,.36);mesh(cx(.060,.045,.52,.018),painM,f,s*.703,.660,.36);mesh(box(.012,.020,.085),cromo,f,s*.720,.800,.02);mesh(cy(.070,.070,.010,36),escM,f,s*.731,.520,-.02,[0,0,Math.PI/2])}
  {const g=IN.tras=new T.Group();f.add(g);mesh(cx(1.16,.15,.46,.06,.025),tecido,g,0,.420,1.44);for(const s of[-1,1]){mesh(cx(.54,.14,.54,.06,.025),tecido,g,s*.285,.690,1.735,[Math.PI/2-.35,0,0]);mesh(cx(.24,.05,.14,.03,.015),tecido,g,s*.30,.975,1.84,[Math.PI/2-.35,0,0])}}
- mesh(box(1.36,.62,.010),escM,f,0,.55,-.400);mesh(cx(1.42,.020,.22,.02),painM,f,0,.925,-.40,[-.10,0,0]);mesh(cx(1.16,.016,.44,.05,.006),painM,f,0,.955,1.90);
+ mesh(box(1.36,.62,.010),escM,f,0,.55,-.400);mesh(cx(1.16,.016,.44,.05,.006),painM,f,0,.955,1.90);
  bacia(f);for(const s of[-1,1])mesh(cx(.42,.012,.50,.03,.003),textu,f,s*.36,.236,.05);{for(const[x,w]of[[-.47,.045],[-.37,.06],[-.26,.045]])mesh(box(w,.065,.012),bor,f,x,.375,-.20,[-.4,0,0])}
  // volante original com airbag, e o esportivo
  const vol=(m)=>{const g=new T.Group(),e=new T.Group();g.position.set(X,.810,.030);g.rotation.x=1.12;g.add(e);G.add(g);mesh(cy(.024,.036,.15,24),plast,g,0,-.09,0);m(e);g.userData.e=e;return g};
