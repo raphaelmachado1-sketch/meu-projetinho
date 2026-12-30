@@ -7,6 +7,7 @@ export const BASE={
  chevette:{tala:5,et:40,pneu:[165,80,13],lado:[38,40],alto:[42,42]},
  civic:{tala:7,et:45,pneu:[215,45,17],lado:[6,5],alto:[72,78]},
  civic10:{tala:7,et:45,pneu:[215,50,17],lado:[12,8],alto:[66,42]},
+ onix:{tala:6,et:40,pneu:[195,55,16],lado:[24,22],alto:[48,52]},
  celta:{tala:5,et:49,pneu:[165,70,13],lado:[38,33],alto:[51,29]},
  corsa:{tala:5,et:49,pneu:[165,70,13],lado:[24,32],alto:[24,12]},
  escort:{tala:6,et:41,pneu:[185,60,14],lado:[15,27],alto:[24,40]},

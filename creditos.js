@@ -12,6 +12,7 @@ export const CREDITOS=[
   ["Astra", "02_Chevrolet Astra", "foxcgi", "foxcgi", "4dbf081570584f6d911fa6e009d35234"],
   ["Skyline R34", "Nissan Skyline R34 GT-R", "Lexyc16", "Lexyc16", "ff8fb2251dfa4bb9979e7022c5a6666c"],
   ["Civic G10", "Honda civic", "Aldios", "Aldios", "ff844e296f214e709c0d0691d031c68b"],
+  ["Chevrolet Onix RS hatch", "chevrolet-onix-rs", "naamanzito", "naamanzito", "a6323cb6b75747e2b879a55606ece57c"],
   ["Chevrolet Celta 4 portas e paredão de som", "projeto+celta+2025", "manducardoso2025", "manducardoso2025", "312de68b159a474eae75f7b84aedbbb7"],
   ["Gol G3 (frente; a traseira foi modelada para este projeto)", "Saveiro G3", "Ramon Dos Santos", "Ramon.Dos.Santos", "2b5c1ffec3b545168ab5280296cd5ffa"],
   ["Saveiro G3", "Saveiro G3", "Ramon Dos Santos", "Ramon.Dos.Santos", "2b5c1ffec3b545168ab5280296cd5ffa"],
