@@ -48,6 +48,8 @@ const ORIG={
  redondo:o=>({R:.185,r:.0152,mat:'couro',lados:'perf',linha:'lCinza',raios:[[1.40,.066,.040,.050],[-1.40,.066,.040,.050],[Math.PI,.070,.040,.052]],pad:cont(a=>{const s=Math.sin(a);return[Math.cos(a)*.066,s*(s>0?.070:.058)]}),h:.026,sel:[1.18,-1.18,1.72,-1.72,Math.PI-.20,Math.PI+.20]}),
  quatro:o=>({R:.187,r:.0148,mat:'couro',linha:'lCinza',raios:[[1.30,.050,.036,.046],[-1.30,.050,.036,.046],[2.46,.042,.030,.040],[-2.46,.042,.030,.040]],pad:se(.080,.060,3.4,.10),h:.024,sel:[1.05,-1.05,1.60,-1.60]}),
  fordK:o=>({R:.184,r:.0145,mat:'pu',raios:[[1.50,.060,.044,.052],[-1.50,.060,.044,.052],[Math.PI,.062,.044,.054]],pad:cont(a=>[Math.cos(a)*.084,Math.sin(a)*(Math.sin(a)>0?.066:.056)]),h:.024,logo:'ford'}),
+ // três raios com teclas dos dois lados e almofada larga em cima, dos Ford de 2015 em diante
+ fordN:o=>({R:.185,r:.0148,mat:'couro',linha:'lCinza',raios:[[1.42,.064,.050,.058],[-1.42,.064,.050,.058],[Math.PI,.070,.046,.058]],pad:cont(a=>{const s=Math.sin(a),c=Math.cos(a),p=(v,e)=>Math.sign(v)*Math.pow(Math.abs(v),e),z=p(s,.74)*(s>0?.062:.058);return[p(c,.66)*(z>0?.080-.030*Math.min(1,z/.062)**2:.080),z]}),h:.023,logo:'ford'}),
  xr3:o=>({R:.186,r:.0142,mat:'pu',raios:[[1.36,.056,.046,.052],[-1.36,.056,.046,.052],[Math.PI,.060,.046,.054]],pad:se(.070,.050,4.2,.14),h:.018,logo:'ford',riscos:1})};
 export function volanteOriginal(e,tipo,o={}){const M=mats(),c={...ORIG[tipo](),...o};
  aro(e,{R:c.R,r:c.r,mat:M[c.mat],lados:c.lados&&M[c.lados],linha:M[c.linha],pega:c.mat==='pu'?.45:1,emendas:c.sel});
