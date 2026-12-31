@@ -8,6 +8,7 @@ export const BASE={
  civic:{tala:7,et:45,pneu:[215,45,17],lado:[6,5],alto:[72,78]},
  civic10:{tala:7,et:45,pneu:[215,50,17],lado:[12,8],alto:[66,42]},
  onix:{tala:6,et:40,pneu:[195,55,16],lado:[24,22],alto:[48,52]},
+ argo:{tala:6,et:42,pneu:[195,55,16],lado:[20,31],alto:[32,31]},
  up:{tala:5.5,et:41,pneu:[185,60,15],lado:[10,16],alto:[62,52]},
  kanovo:{tala:5.5,et:47.5,pneu:[175,65,14],lado:[27,27],alto:[48,48]},
  celta:{tala:5,et:49,pneu:[165,70,13],lado:[38,33],alto:[51,29]},

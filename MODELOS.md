@@ -15,6 +15,7 @@ Cada modelo pertence ao seu autor e está sob a licença [CC BY 4.0](https://cre
 - Astra: [02_Chevrolet Astra](https://sketchfab.com/3d-models/4dbf081570584f6d911fa6e009d35234), de [foxcgi](https://sketchfab.com/foxcgi)
 - Skyline R34: [Nissan Skyline R34 GT-R](https://sketchfab.com/3d-models/ff8fb2251dfa4bb9979e7022c5a6666c), de [Lexyc16](https://sketchfab.com/Lexyc16)
 - Civic G10: [Honda civic](https://sketchfab.com/3d-models/ff844e296f214e709c0d0691d031c68b), de [Aldios](https://sketchfab.com/Aldios)
+- Fiat Argo HGT: [FIAT Argo](https://sketchfab.com/3d-models/5fd176af97884d1eabdce909f9a854ed), de [wjmatos](https://sketchfab.com/wjmatos)
 - VW up! TSI: [VolksWagen UP!](https://sketchfab.com/3d-models/65d0be2f60fe49e6bb7a016efc8e5cb3), de [esprit3d.website](https://sketchfab.com/Shogos_esprit)
 - Chevrolet Onix RS hatch: [chevrolet-onix-rs](https://sketchfab.com/3d-models/a6323cb6b75747e2b879a55606ece57c), de [naamanzito](https://sketchfab.com/naamanzito)
 - Chevrolet Celta 4 portas e paredão de som: [projeto+celta+2025](https://sketchfab.com/3d-models/312de68b159a474eae75f7b84aedbbb7), de [manducardoso2025](https://sketchfab.com/manducardoso2025)

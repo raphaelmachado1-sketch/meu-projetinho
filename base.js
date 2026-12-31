@@ -40,7 +40,7 @@ export const curva=pts=>new T.CatmullRomCurve3(pts.map(a=>V3(...a)),false,'catmu
 export const tubo=(pts,r,m,p,n=48)=>mesh(new T.TubeGeometry(curva(pts),n,r,14),m,p);
 
 // ---------- arquivos ----------
-export const L=new GLTFLoader(),cache={},ESC={up:2.6,kanovo:2.6,onix:2.6,celta:2.6,paredao:2.6,saveirog3:2.9,golg3:2.9,kombi:2.9,f147:2.6,escort:2.4,kadett:2.4,supra:2.9,corsa:2.4,monza:2.4,astra:2.4,skyline:2.9,civic10:2.9,fusca:2.6,voyage:2.6,saveiro:2.6,uno:2.6,lancer:2.9,opala:2.9,ka:2.6,gol:2.6,passat:2.9,golf:2.8,bmw:2.9,civic:2.8,etios:2.4,chevette:2.6,motor14:1.2};
+export const L=new GLTFLoader(),cache={},ESC={argo:2.6,up:2.6,kanovo:2.6,onix:2.6,celta:2.6,paredao:2.6,saveirog3:2.9,golg3:2.9,kombi:2.9,f147:2.6,escort:2.4,kadett:2.4,supra:2.9,corsa:2.4,monza:2.4,astra:2.4,skyline:2.9,civic10:2.9,fusca:2.6,voyage:2.6,saveiro:2.6,uno:2.6,lancer:2.9,opala:2.9,ka:2.6,gol:2.6,passat:2.9,golf:2.8,bmw:2.9,civic:2.8,etios:2.4,chevette:2.6,motor14:1.2};
 async function traz(n,prog){for(let v=0;;v++){const c=new AbortController();let t;const vigia=()=>{clearTimeout(t);t=setTimeout(()=>c.abort(),2e4)};
  try{vigia();const r=await fetch(`m/${n}.glb`,{signal:c.signal});if(!r.ok)throw Error(n);const rd=r.body.getReader(),ch=[];let k=0;for(;;){const{done,value}=await rd.read();if(done)break;vigia();ch.push(value);k+=value.length;prog?.(k)}return await new Blob(ch).arrayBuffer()}
  catch(e){if(v>=2)throw e;await new Promise(f=>setTimeout(f,800*(v+1)))}finally{clearTimeout(t)}}}
