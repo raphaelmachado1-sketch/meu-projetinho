@@ -1,13 +1,14 @@
 // Interface: escolha do carro, painéis, câmera, projeto e lembrança do que foi montado.
 import {estima} from './custos.js';
 import * as T from './lib/three.module.js';
-import {R,S,cam,ctl,cv,room,noite,claridade,ss,HX,economia} from './garagem.js';
+import {R,S,cam,ctl,cv,room,noite,claridade,ss,HX,economia,desenha} from './garagem.js';
 import {junta} from './motor.js';
 for(const g of room.children)if(g.isGroup)junta(g).traverse(o=>{if(o.isMesh)o.castShadow=o.receiveShadow=true});
 import * as SOM from './som.js';
 import {cria,novo,SELO,TIPO,CORES,CORES_RODA,ESTILOS,DESENHO,GRUPO} from './projeto.js';
 import {CARROS} from './carros.js';
 import {icone} from './base.js';
+import {retrato,solta as encaixa,passo as voa,encerra,voando} from './encaixe.js';
 import {empacota,abre as abreLink} from './mandar.js';
 const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const bot=(x,f,on)=>{const b=el('button',x);b.type='button';if(on!==undefined)b.setAttribute('aria-pressed',!!on);b.onclick=f;return b};
@@ -29,9 +30,10 @@ const vazio=()=>!st.pecas.length&&!Object.keys(st.est).length&&st.cor.hex===novo
 
 // ---------- 3D ----------
 let pronto=false,dirty=true;
+let montado='',antes3d=null,mv=0;const chPecas=()=>JSON.stringify([aberto,ui.cmp?[]:[...st.pecas].sort(),ui.cmp?{}:st.est]);// só anima quando muda peça, não quando mexe em cor ou régua
 let pin=false; // pinça de fábrica: baixa quando a roda aparece de perto
-async function aplica(){guarda();total();if(!pronto)return;const v={...X.visual(ui.cmp?novo():st),modo:ui.modo};if(!v.pinca&&(pin||ui.vista==='roda'||v.roda.nome!=='orig'))v.pinca=undefined;if(v.pinca!==null)pin=true;SOM.escape(v.som);SOM.extras({intake:v.filtro,turbo:v.turbina});noite(ui.noite);claridade(ui.vista==='dentro'?3.4:ui.vista==='motor'?1.9:1);
- const r=await C.aplica(v,{escuro:ui.noite,fluxoAr:ui.vista==='motor'});if(r==='erro')avisa('Uma peça 3D não carregou. Confira a internet e toque de novo.');R.shadowMap.needsUpdate=true;dirty=true;legenda(v)}
+async function aplica(){guarda();total();if(!pronto)return;const ch=chPecas(),mexe=ch!==montado&&montado&&!calmo.matches&&ui.vista!=='mola';if(mexe)antes3d??=retrato(C.car);else if(!antes3d)encerra();const v={...X.visual(ui.cmp?novo():st),modo:ui.modo};if(!v.pinca&&(pin||ui.vista==='roda'||v.roda.nome!=='orig'))v.pinca=undefined;if(v.pinca!==null)pin=true;SOM.escape(v.som);SOM.extras({intake:v.filtro,turbo:v.turbina});noite(ui.noite);claridade(ui.vista==='dentro'?3.4:ui.vista==='motor'?1.9:1);
+ const r=await C.aplica(v,{escuro:ui.noite,fluxoAr:ui.vista==='motor'});if(r==='erro')avisa('Uma peça 3D não carregou. Confira a internet e toque de novo.');if(r===false)return;montado=ch;if(antes3d){encaixa(C.car,antes3d,{lento:mv?1.15:1});antes3d=null}R.shadowMap.needsUpdate=true;dirty=true;legenda(v)}
 function legenda(v){const l=ui.vista==='mola'?KX.legMola:qual==='chevette'&&ui.vista==='motor'?(v.turbina?(v.injecao?'Com injeção, falta desenhar o tubo da turbina ao plenum. Posição ilustrativa.':v.ic?'Ar: filtro, turbina, intercooler, carburador. Posição ilustrativa.':'Turbina à direita, ar comprimido para o carburador à esquerda. Posição ilustrativa.'):''):ui.vista==='motor'&&v.turbina?(v.ic?'Ar: filtro, turbina, intercooler, motor. Azul frio, laranja quente. Posição ilustrativa.':'Turbina em posição ilustrativa. Falta o intercooler e os tubos.'):ui.vista==='motor'&&v.ic?'O intercooler fica atrás da grade de baixo. Veja em Frente.':ui.vista==='motor'&&v.filtro?'Filtro cônico e tubo no lugar da caixa de ar. Posição ilustrativa.':'';$('leg').textContent=l;$('leg').hidden=!l}
 let ta;const avisa=t=>{if(!t)return;$('aviso').textContent=t;$('aviso').hidden=false;clearTimeout(ta);ta=setTimeout(()=>$('aviso').hidden=true,3800)};
 
@@ -53,19 +55,40 @@ ctl.addEventListener('change',()=>dirty=true);ctl.addEventListener('start',()=>v
 const esq=room.children.filter(o=>o.position.x<-3&&Math.abs(o.position.x)<HX-.01),dir=room.children.filter(o=>o.position.x>3&&Math.abs(o.position.x)<HX-.01);
 const fun=room.children.filter(o=>o.position.z>5.4&&o.geometry?.type==='BoxGeometry');
 const lim=()=>{const p=cam.position;p.x=T.MathUtils.clamp(p.x,-6.6,6.6);p.z=T.MathUtils.clamp(p.z,-6.7,6.9);p.y=T.MathUtils.clamp(p.y,.12,3.05);cam.lookAt(ctl.target);const a=p.x>-2.9,b=p.x<2.9;for(const o of esq)o.visible=a;for(const o of dir)o.visible=b;for(const o of fun)o.visible=p.z<5.2};
-const quadro=()=>{const l=cam.position.clone();lim();C.olha(cam);C.cofreVe();R.render(S,cam);cam.position.copy(l)};
+const quadro=()=>{const l=cam.position.clone();lim();C.olha(cam);C.cofreVe();desenha();cam.position.copy(l)};
 let ant=0,rp=-1;R.setAnimationLoop(t=>{const dr=(t-ant)/1000,dt=Math.min(.05,dr);ant=t;if(!ui.aberto||document.hidden)return;
- if(voo){voo.k=calmo.matches?1:Math.min(1,voo.k+dt/.9);const e=ss(0,1,voo.k);cam.position.lerpVectors(voo.p0,voo.p1,e);ctl.target.lerpVectors(voo.t0,voo.t1,e);dirty=true;if(voo.k===1)voo=null}
+ if(voo){voo.k=calmo.matches?1:Math.min(1,voo.k+dt/.9);const e=ss(0,1,voo.k);ctl.target.lerpVectors(voo.t0,voo.t1,e);
+  // dá a volta no carro em vez de cortar caminho por dentro dele
+  {const a=voo.p0.clone().sub(voo.t0),b=voo.p1.clone().sub(voo.t1),ra=Math.hypot(a.x,a.z),rb=Math.hypot(b.x,b.z),g=Math.atan2(a.x,a.z);let d=Math.atan2(b.x,b.z)-g;d-=Math.round(d/6.28319)*6.28319;const r=ra+(rb-ra)*e+Math.sin(e*Math.PI)*Math.max(0,Math.abs(d)-.9)*.9,h=g+d*e;cam.position.set(ctl.target.x+Math.sin(h)*r,ctl.target.y+a.y+(b.y-a.y)*e,ctl.target.z+Math.cos(h)*r);if(voo.k===1)cam.position.copy(voo.p1)}dirty=true;if(voo.k===1)voo=null}
  const n=SOM.passo(dt);if(n!==rp){rp=n;const q=$('rpm');if(q)q.textContent=n>100?`${n.toLocaleString('pt-BR')} rpm`:''}
+ if(pronto&&voa(dt)){dirty=true;if(!voando())R.shadowMap.needsUpdate=true}
  if(pronto&&C.anda(calmo.matches?0:dt)){dirty=true;if(!C.temAnim())R.shadowMap.needsUpdate=true}ctl.update();if(dirty&&pronto){if(parado>2)md=nq=0;else ritmo(dr);parado=0;pr(NIT[nv]);dirty=false;quadro()}else if(pronto&&++parado===12&&prAtual!==NIT[0]){pr(NIT[0]);dirty=false;quadro()}});
 // o iPhone derruba o 3D quando falta memória ou quando a aba fica de lado: volta sozinho no mesmo carro, uma vez por minuto no máximo
 cv.addEventListener('webglcontextlost',e=>{e.preventDefault();if(!ui.aberto)return;pronto=false;const lado=document.hidden,volta=()=>{const u=SS.le('volta')||0,j=Date.now();if(!lado)SS.poe('leve',1);if(!window.claude&&j-u>6e4&&SS.poe('volta',j)&&recomeca(qual))return;SS.poe('abre',[qual,false]);falha('O aparelho ficou sem memória. Feche outras abas e tente de novo: seu projeto está guardado.')};if(!lado)return volta();const f=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',f);volta()}};document.addEventListener('visibilitychange',f)});
 
 // ---------- cartões ----------
-const muda=f=>{const r=f();ui.cmp=false;if(r?.bloqueio)avisa(r.bloqueio);else if(r?.msg)avisa(r.msg);cmpT();aplica();painel(true)};
+const muda=f=>{paraMontagem();const r=f();ui.cmp=false;if(r?.bloqueio)avisa(r.bloqueio);else if(r?.msg)avisa(r.msg);cmpT();aplica();painel(true)};
 const preco=p=>{const f=p.especificacoes.faixa_preco;return p.preco!=null?R$(p.preco):f?`${R$(f[0]).replace(/,00$/,'')} a ${R$(f[1]).replace(/,00$/,'')}`:'Preço a conferir'};
 function cartao(p){const on=st.pecas.includes(p.id),b=bot(null,()=>muda(()=>{const r=X.troca(st,p.id);if(!on&&!r.bloqueio&&p.visual3d==='nao')r.msg=[r.msg,'Sem 3D: entrou só na lista.'].filter(Boolean).join(' ');return r}),on);b.className='k';b.append(el('b',p.nome),el('span',p.descricao));const s=el('strong',preco(p));if(p.conferir&&p.preco!=null)s.append(el('small','a conferir'));b.append(el('i',SELO[p.selo]+(p.visual3d==='nao'?'. Sem 3D':'')),s);return p.especificacoes.m3d?des(b,p.especificacoes.m3d):b}
 function original(x,tipos,ests=[]){const on=!X.tem(st,...tipos)&&!ests.some(g=>st.est[g]);const b=bot(null,()=>muda(()=>{for(const p of X.lista(st).filter(p=>tipos.includes(p.tipo)))X.troca(st,p.id);for(const g of ests)delete st.est[g];if(ests.includes('roda')){st.corRoda=null;st.aro=KX.aro}}),on);b.className='k o';b.append(el('b',x),el('span',x==='Roda de fábrica'?'Desenho do modelo':'De fábrica'));return b}
+// ---------- projetos prontos, montados peça por peça na frente da pessoa ----------
+let PRT=[];
+function estado(P){const[,,cor,pecas,ests,aro,hf,ht]=P,s=novo();s.cor=CORES.find(c=>c.nome===cor)||s.cor;if(ests&&Object.keys(ests).length){s.est={...ests};s.aro=aro}for(const i of pecas)X.troca(s,i);if(hf!=null){s.hf=hf;s.ht=ht}if(pecas===KX.exemplo.pecas||P===PRT[0]&&KX.exemplo.med)s.med={...KX.exemplo.med};return s}
+const mesmas=(a,b)=>a.length===b.length&&a.every(i=>b.includes(i));
+function prontos(){const meu=st.pecas.length&&!PRT.some(P=>mesmas(estado(P).pecas,st.pecas)),L=[original2()];
+ for(const P of PRT){const s=estado(P),q=X.soma(s),on=mesmas(s.pecas,st.pecas)&&JSON.stringify(s.est)===JSON.stringify(st.est),b=bot(null,()=>{if(meu&&!b.dataset.ok){b.dataset.ok=1;b.querySelector('span').textContent='Troca o seu projeto. Toque de novo para confirmar.';return}monta(P)},on);b.className='k';b.append(el('b',P[0]),el('span',P[1]));const t=el('strong',R$(q.total));t.append(el('small',q.sem||s.est.roda?`+ ${q.sem+(s.est.roda?1:0)} sem preço`:`${q.n} peças`));b.append(el('i',s.est.roda?'Roda é ideia, sem loja':`${q.n} peças`),t);L.push(b)}return L}
+function original2(){const b=bot(null,()=>{if(st.pecas.length&&!PRT.some(P=>mesmas(estado(P).pecas,st.pecas))&&!b.dataset.ok){b.dataset.ok=1;b.querySelector('span').textContent='Apaga o seu projeto. Toque de novo para confirmar.';return}paraMontagem();muda(()=>{st=novo()})},vazio());b.className='k o';b.append(el('b','Original'),el('span','Como saiu da fábrica'));return b}
+const FASES=[['Rodas e pneus','roda',p=>/^(roda|pneu|letra_pneu|porca_roda|pintura_pinca|capa_pinca)$/.test(p.tipo)],['Suspensão','lado',p=>p.categoria==='suspensao'],['Motor','motor',p=>/motor|turbo/.test(p.categoria)],['Por dentro','dentro',p=>/interior|volante|seguranca/.test(p.categoria)||/banco|cinto|volante|extintor|gaiola|relogio|manopla/.test(p.tipo)],['Visual e escape','tras',()=>true]];
+function paraMontagem(){mv=0;$('fase').hidden=true}
+async function monta(P){if(!pronto)return;const n=mv=Date.now(),alvo=estado(P),vale=()=>mv===n&&pronto,dorme=async ms=>{const t=Date.now();do await new Promise(r=>setTimeout(r,60));while(vale()&&Date.now()-t<6e3&&(Date.now()-t<ms||voo||voando()))};// aparelho lento: espera a peça chegar
+ const fim=()=>{if(mv!==n)return;paraMontagem();st=alvo;ui.cmp=false;cmpT();vista('frente');aplica();painel(true);avisa(P[0]+' montado. Mude o que quiser nas abas.')};
+ if(calmo.matches){fim();return}
+ st=novo();st.cor=alvo.cor;ui.cmp=false;cmpT();$('fase').hidden=false;$('pula').onclick=fim;$('faset').textContent=P[0];$('fasep').textContent='Original de fábrica';vista('frente');painel(true);await dorme(1300);
+ const falta=alvo.pecas.map(i=>X.por[i]);
+ for(const[nome,v,f]of FASES){const g=falta.filter(f);for(const p of g)falta.splice(falta.indexOf(p),1);const est=nome[0]==='R'&&alvo.est.roda;if(!g.length&&!est)continue;const ve=est||g.some(p=>p.visual3d!=='nao');if(!vale())return;
+  if(ve&&VISTAS[v]){vista(v);await dorme(v==='motor'?1250:950);if(!vale())return}
+  if(est){st.est={...alvo.est};st.aro=alvo.aro}for(const p of g)X.troca(st,p.id);if(nome==='Suspensão'){st.hf=alvo.hf;st.ht=alvo.ht}$('faset').textContent=nome;$('fasep').textContent=(est?['Desenho de ideia']:[]).concat(g.map(p=>p.nome)).slice(0,3).join(', ')+(g.length>3?` e mais ${g.length-3}`:'');await aplica();painel(true);await dorme(ve?1900:700);if(!vale())return}
+ fim()}
 function ideia(e){const b=bot(null,()=>muda(()=>X.estilo(st,e.id)),st.est[e.grupo]===e.id);b.className='k';b.append(el('b',e.nome),el('span',e.grupo==='roda'?'Para provar, '+(furos()||'4x100'):'Ideia visual. Não achamos pronta para o '+KX.curto+'.'),el('strong','Sem preço'));return e.grupo==='roda'?des(b,e.m):b}
 const rodas=f=>X.por_ordem.filter(p=>p.tipo==='roda'&&f(p)).sort((a,b)=>(a.especificacoes.aro-b.especificacoes.aro)||(a.preco??1e9)-(b.preco??1e9));
 // um cartão por visual; lojas, aros e acabamentos ficam dentro dele
@@ -173,17 +196,17 @@ const carrega=k=>dados[k]??=(async()=>{const K=CARROS[k];return Promise.all([ler
 const abreCarro=k=>mods[k]??=(async()=>{const m=await import(CARROS[k].mod);await m.monta(n=>{if(k===qual)$('bar').style.width=Math.min(100,n/CARROS[k].bytes*100)+'%'});m.car.visible=false;return m})().catch(e=>{delete mods[k];throw e});
 let aberto='';
 // troca catálogo, menus, vistas e projeto salvo
-async function escolhe(k){const[a,b]=await carrega(k);qual=k;KX=CARROS[k];SELO.especifico='Anunciada para o '+KX.curto;X=cria(a,b,KX);X.por_ordem=a;st={...novo(),...(le(k)||{})};st.pecas=st.pecas.filter(i=>X.por[i]);for(const g in st.est)if(g==='roda'?!ESTILOS.some(e=>e.id===st.est[g]):!KX.estilos.includes(st.est[g]))delete st.est[g];
- VISTAS=KX.vistas;MENU=KX.menu(H);{const r=MENU.rodas?.[2];if(r){const{pecas,...o}=r;MENU.rodas[2]={pecas,modelos:['Mais desenhos',desenhos],raspa:['Vai raspar?',raspa],...o}}}ui.aba=Object.keys(MENU)[0];ui.sub='';ui.cmp=false;ui.est=0;ui.vista='frente';dentro=null;$('sub').textContent=KX.sub;montaVistas();montaAbas();cmpT();painel();total();conta()}
+async function escolhe(k){const[[a,b],{PRONTOS}]=await Promise.all([carrega(k),import('./prontos.js')]);PRT=PRONTOS[k]||[];paraMontagem();qual=k;KX=CARROS[k];SELO.especifico='Anunciada para o '+KX.curto;X=cria(a,b,KX);X.por_ordem=a;st={...novo(),...(le(k)||{})};st.pecas=st.pecas.filter(i=>X.por[i]);for(const g in st.est)if(g==='roda'?!ESTILOS.some(e=>e.id===st.est[g]):!KX.estilos.includes(st.est[g]))delete st.est[g];
+ VISTAS=KX.vistas;MENU={prontos:['Prontos','frente',{p:['Toque em um projeto e veja as peças entrarem no carro.',prontos]}],...KX.menu(H)};{const r=MENU.rodas?.[2];if(r){const{pecas,...o}=r;MENU.rodas[2]={pecas,modelos:['Mais desenhos',desenhos],raspa:['Vai raspar?',raspa],...o}}}ui.aba=Object.keys(MENU)[0];ui.sub='';ui.cmp=false;ui.est=0;ui.vista='frente';dentro=null;$('sub').textContent=KX.sub;montaVistas();montaAbas();cmpT();painel();total();conta()}
 // um carro por vez na memória: na página, trocar de carro recomeça limpo; dentro do Claude, solta o que foi para a placa de vídeo
 const solta=m=>m?.car.traverse(o=>{o.geometry?.dispose();for(const q of[].concat(o.material||[]))q.dispose()});
 // volta para a lista, pelo botão ou pelo voltar do celular. Tela aberta por cima fecha primeiro
 let rola=0,vez=0;const naLista=()=>!$('escolha').hidden;
-function inicio(){vez++;for(const s of telas)s.hidden=s.id!=='escolha';$('load').hidden=true;ui.aberto=false;caiu();if(SOM.ligado())SOM.desligar();conta();const y=rola;requestAnimationFrame(()=>requestAnimationFrame(()=>scrollTo(0,y)))}
+function inicio(){vez++;paraMontagem();for(const s of telas)s.hidden=s.id!=='escolha';$('load').hidden=true;ui.aberto=false;caiu();if(SOM.ligado())SOM.desligar();conta();const y=rola;requestAnimationFrame(()=>requestAnimationFrame(()=>scrollTo(0,y)))}
 const voltar=()=>{if(history.state?.carro){for(const s of telas)if(s.id!=='escolha')s.hidden=true;history.back()}else inicio()};$('inicio').onclick=voltar;
 addEventListener('popstate',e=>{const k=e.state?.carro;if(k){if(naLista()&&CARROS[k])entra(k,false,true);return}if(naLista())return;const c=telas.filter(s=>!s.hidden&&s.id!=='escolha');if(c.length){c.at(-1).querySelector('.fecha').click();history.pushState({carro:qual},'')}else inicio()});
-async function entra(k,exemplo,hist){const v=++vez;if(naLista())rola=scrollY;if(!hist)try{history[history.state?.carro?'replaceState':'pushState']({carro:k},'')}catch{}if(aberto&&k!==aberto){if(!window.claude&&recomeca(k,exemplo))return;solta(C)}SS.poe('vivo',1);$('escolha').hidden=true;ui.aberto=true;pronto=false;$('bar').parentElement.hidden=false;$('msg').textContent='Abrindo a garagem';$('load').hidden=false;try{if(k!==aberto||!X||exemplo)await escolhe(k);if(v!==vez)return;if(typeof exemplo==='string'){const q=abreLink(exemplo,novo(),X.por);if(q){st=q;painel();total()}else avisa('Este link veio incompleto. Abri o carro original.')}else if(exemplo){st=novo();st.cor=CORES.find(c=>c.nome===KX.exemplo.cor);for(const i of KX.exemplo.pecas)X.troca(st,i);if(KX.exemplo.med)st.med={...KX.exemplo.med};painel();total()}
- const m=await abreCarro(k);if(v!==vez)return;C=m;for(const j in mods)mods[j].then(q=>{q.car.visible=q===C}).catch(()=>{});m.car.visible=true;C.esterca?.(0);aberto=k;pronto=true;tam();vista('frente',true);await aplica();dirty=true;$('load').hidden=true}catch(e){if(v!==vez)return;console.error(e);if(typeof exemplo==='string'){st=novo();guarda()}SS.poe('abre',[k,false]);falha('Não consegui carregar o carro. Confira a internet e tente de novo.')}}
+async function entra(k,exemplo,hist){const v=++vez;if(naLista())rola=scrollY;if(!hist)try{history[history.state?.carro?'replaceState':'pushState']({carro:k},'')}catch{}if(aberto&&k!==aberto){if(!window.claude&&recomeca(k,exemplo))return;solta(C)}SS.poe('vivo',1);$('escolha').hidden=true;ui.aberto=true;pronto=false;$('bar').parentElement.hidden=false;$('msg').textContent='Abrindo a garagem';$('load').hidden=false;try{if(k!==aberto||!X||exemplo)await escolhe(k);if(v!==vez)return;if(typeof exemplo==='string'){const q=abreLink(exemplo,novo(),X.por);if(q){st=q;painel();total()}else avisa('Este link veio incompleto. Abri o carro original.')}else if(exemplo){st=calmo.matches?estado(PRT[0]):novo();painel();total()}
+ const m=await abreCarro(k);if(v!==vez)return;C=m;montado='';antes3d=null;encerra();for(const j in mods)mods[j].then(q=>{q.car.visible=q===C}).catch(()=>{});m.car.visible=true;C.esterca?.(0);aberto=k;pronto=true;tam();vista('frente',true);await aplica();dirty=true;$('load').hidden=true;if(exemplo===true&&!calmo.matches)monta(PRT[0])}catch(e){if(v!==vez)return;console.error(e);if(typeof exemplo==='string'){st=novo();guarda()}SS.poe('abre',[k,false]);falha('Não consegui carregar o carro. Confira a internet e tente de novo.')}}
 for(const k in CARROS){$(k).onclick=()=>entra(k);
  $('exemplo-'+k).onclick=e=>{const b=e.currentTarget,g=le(k);if(g?.pecas?.length&&!b.dataset.ok){b.dataset.ok=1;b.textContent='Troca o projeto salvo. Toque de novo para confirmar';return}entra(k,true)}}
 conta();antes.pronto=true;{const h=window.claude?.hot?.data,g=SS.le('abre'),L=new URLSearchParams(location.search),lk=L.get('carro'),q=antes.toque||g||(lk&&Object.hasOwn(CARROS,lk)?[lk,L.get('p')?(!le(lk)?.pecas?.length||confirm('Abrir o projeto que te mandaram? O seu projeto salvo deste carro será trocado.'))&&L.get('p'):L.has('pronto')&&!le(lk)?.pecas?.length]:null)||(h?.aberto?[h.qual||'etios']:null);SS.poe('abre',null);if(lk)try{history.replaceState(null,'',location.pathname)}catch{}if(q&&CARROS[q[0]])entra(...q);else if(history.state?.carro)history.replaceState(null,'')}

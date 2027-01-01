@@ -8,9 +8,13 @@ import {mergeGeometries} from './lib/utils/BufferGeometryUtils.js';
 self.createImageBitmap=undefined;
 export const DS={side:T.DoubleSide},ph=o=>new T.MeshPhysicalMaterial({...DS,...o}),V3=(...a)=>new T.Vector3(...a);
 export const cy=(a,b,h,n=24)=>new T.CylinderGeometry(a,b,h,n);
-export function pinta(m,hex,tipo='solida'){const c=new T.Color(hex),l=(c.r+c.g+c.b)/3,esc=l<.02;m.color.copy(c);if(esc)m.color.lerp(new T.Color(0x24272c),.12);m.metalness=0;m.roughness=.55;m.specularIntensity=esc?.12:.2;m.clearcoat=.8;m.clearcoatRoughness=.075;m.iridescence=0;
- if(tipo==='metalica'){m.color.multiplyScalar(.86);m.metalness=.70;m.roughness=.34;m.specularIntensity=1}
- if(tipo==='perolizada'){m.metalness=.28;m.roughness=.4;m.iridescence=.55;m.iridescenceIOR=1.45;m.iridescenceThicknessMinimum=m.iridescenceThicknessMaximum=260}
+// grão da tinta metálica: cada floco aponta para um lado. Some de longe, antes de virar chuvisco
+function grao(m){if(m.userData.gr)return m.userData.gr;const u=m.userData.gr={value:0},a=m.onBeforeCompile;m.onBeforeCompile=(s,r)=>{a?.call(m,s,r);s.uniforms.gr=u;s.vertexShader='varying vec3 vG;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvG=position;');
+ s.fragmentShader='uniform float gr;varying vec3 vG;\n'+s.fragmentShader.replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+ if(gr>0.){vec3 p=vG*700.;float w=1.-smoothstep(.35,1.6,max(length(dFdx(p)),length(dFdy(p))));if(w>0.){vec3 c=floor(p),h=fract(sin(vec3(dot(c,vec3(12.7,31.1,74.7)),dot(c,vec3(26.9,18.3,24.6)),dot(c,vec3(11.3,27.1,12.4))))*4375.5)-.5;normal=normalize(normal+h*gr*w);}}`)};const k=m.customProgramCacheKey;m.customProgramCacheKey=()=>k.call(m)+'grao';return u}
+export function pinta(m,hex,tipo='solida'){const c=new T.Color(hex),l=(c.r+c.g+c.b)/3,esc=l<.02;m.color.copy(c);if(esc)m.color.lerp(new T.Color(0x24272c),.12);if(l>.55)m.color.multiplyScalar(.80);m.metalness=0;m.roughness=.55;m.specularIntensity=esc?.12:.2;m.clearcoat=1;m.clearcoatRoughness=.035;grao(m).value=0;m.iridescence=0;
+ if(tipo==='metalica'){m.color.multiplyScalar(.9);m.metalness=.52;m.roughness=.42;m.specularIntensity=.55;grao(m).value=.20}
+ if(tipo==='perolizada'){m.metalness=.28;m.roughness=.44;grao(m).value=.11;m.iridescence=.55;m.iridescenceIOR=1.45;m.iridescenceThicknessMinimum=m.iridescenceThicknessMaximum=260}
  if(tipo==='fosca'){m.clearcoat=0;m.roughness=.62;m.metalness=.12;m.specularIntensity=.55}
  m.needsUpdate=true}
 export const vidro=(o,c=0x080b0c)=>ph({forceSinglePass:true,color:c,roughness:.02,transparent:true,opacity:o,clearcoat:1,clearcoatRoughness:.01,depthWrite:false});
@@ -121,7 +125,7 @@ function freio(w){const f=w.freio;f.scale.x=w.s;f.position.x=-w.s*.012;
 async function pinca(cor){pincaM.color.set(cor||'#6b6d6e');pincaM.metalness=cor?.05:.45;pincaM.clearcoat=cor?1:0;const o=await pega('pinca');for(const w of rodas)if(!w.t&&!w.pinca){w.pinca=mesh(o.pinca.geometry,pincaM,w.freio,-.004,0,0,[1.2,0,0]);w.pinca.scale.set(.085,df*.985,df*.985);sombra(w.pinca)}}
 
 
- for(const[x,t]of[[-1,0],[1,0],[-1,1],[1,1]]){const w={s:x,t,g:new T.Group(),aro:new T.Group(),freio:new T.Group()};w.g.add(w.aro,w.freio);w.g.position.set(x*BIT,CY,ZR[t]);w.pneu=mesh(new T.BufferGeometry(),pneuM,w.g);car.add(w.g);rodas.push(w);w.aro.rotation.y=x>0?0:Math.PI;freio(w)}
+ for(const[x,t]of[[-1,0],[1,0],[-1,1],[1,1]]){const w={s:x,t,g:new T.Group(),aro:new T.Group(),freio:new T.Group()};w.g.add(w.aro,w.freio);w.g.userData.roda=w;w.g.position.set(x*BIT,CY,ZR[t]);w.pneu=mesh(new T.BufferGeometry(),pneuM,w.g);car.add(w.g);rodas.push(w);w.aro.rotation.y=x>0?0:Math.PI;freio(w)}
  // disco no lugar do tambor de trás, com uma ou duas pinças
  async function discoTras(n){const o=n?await pega('pinca'):null;for(const w of rodas)if(w.t){if(n&&!w.dt){const f=w.dt=new T.Group();w.g.add(f);f.scale.x=w.s;f.position.x=-w.s*.012;mesh(torno([[.066,.010],[dt-.002,.010],[dt,.008],[dt,-.008],[dt-.002,-.010],[.066,-.010]]),discoM,f);mesh(torno([[0,.022],[.062,.022],[.068,.016],[.070,0]]),ferro,f);w.p2=[1.2,-1.6].map(a=>{const p=mesh(o.pinca.geometry,pincaM,f,-.004,0,0,[a,0,0]);p.scale.set(.085,dt*.985,dt*.985);return p});sombra(f)}w.freio.visible=!n;if(w.dt){w.dt.visible=!!n;w.p2[1].visible=n>1}}}
  return{rodas,roda,pinca,pneuGeo,discoTras,original:d=>{orig=Promise.resolve(d)}}}

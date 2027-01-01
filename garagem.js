@@ -67,12 +67,12 @@ for(let i=0;i<5;i++)add(box(DW-.1,.085,.05),steel,0,DH-.04-i*.1,ZB-.04);
 add(pl(2*HX,12),std(0x8d8f90,.95),0,H,-.4,{r:[Math.PI/2,0,0],c:false});
 for(let z=-5;z<5;z+=2)add(box(2*HX,.16,.1),std(0x5c5f61,.8),0,H-.08,z,{c:false});
 // rua desfocada
-{const c=document.createElement('canvas');c.width=1024;c.height=512;const x=c.getContext('2d'),l=x.createLinearGradient(0,0,0,512);l.addColorStop(0,'#070b14');l.addColorStop(.55,'#1b2230');l.addColorStop(.72,'#17161a');l.addColorStop(1,'#2a2420');x.fillStyle=l;x.fillRect(0,0,1024,512);
+let rua;{const c=document.createElement('canvas');c.width=1024;c.height=512;const x=c.getContext('2d'),l=x.createLinearGradient(0,0,0,512);l.addColorStop(0,'#070b14');l.addColorStop(.55,'#1b2230');l.addColorStop(.72,'#17161a');l.addColorStop(1,'#2a2420');x.fillStyle=l;x.fillRect(0,0,1024,512);
  const blob=(X,Y,r,col,a)=>{const q=x.createRadialGradient(X,Y,0,X,Y,r);q.addColorStop(0,col);q.addColorStop(.75,col);q.addColorStop(1,'transparent');x.globalAlpha=a;x.fillStyle=q;x.fillRect(X-r,Y-r,2*r,2*r)};
  for(let i=0;i<14;i++)blob(i*80,300,90+rnd()*50,'#0b0c10',.55);
  for(let i=0;i<34;i++)blob(rnd()*1024,215+rnd()*110,6+rnd()*15,['#ffb35c','#ffd9a0','#ff7a4a','#bcd4ff'][rnd()*4|0],.12+rnd()*.35);
  blob(730,120,120,'#ff9e45',.10);blob(730,120,34,'#ffd49a',.95);blob(730,430,260,'#ff9e45',.09);x.globalAlpha=1;
- const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const m=new T.Mesh(pl(13,6.5),new T.MeshBasicMaterial({map:t,color:new T.Color(2.2,2.2,2.2)}));m.position.set(0,1.75,ZB+4);m.rotation.y=Math.PI;S.add(m)}
+ const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const m=new T.Mesh(pl(13,6.5),new T.MeshBasicMaterial({map:t,color:new T.Color(2.2,2.2,2.2)}));m.position.set(0,1.75,ZB+4);m.rotation.y=Math.PI;S.add(m);rua=m}
 // luminárias
 const tube=new T.MeshBasicMaterial({color:new T.Color(1,1,1).multiplyScalar(5)});
 for(const x of[-1.75,1.75])for(const z of[-1.9,1.5]){add(box(.22,.06,2.1),std(0xb9b4aa,.5),x,H-.3,z,{c:false});for(const d of[-.05,.05])add(new T.CylinderGeometry(.018,.018,2,8),tube,x+d,H-.35,z,{r:[Math.PI/2,0,0],c:false})}
@@ -99,22 +99,50 @@ spot(0xe9f0ff,16,2.4,3.4,ZB+3,0,.2,0,.55,0);
 {const E=new T.Scene(),b=(w,h,d,c,k,x,y,z)=>{const m=new T.Mesh(box(w,h,d),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(k)}));m.position.set(x,y,z);E.add(m)};
  E.add(new T.Mesh(box(9,4,13),new T.MeshBasicMaterial({color:0x2c2e32,side:T.BackSide})));
  b(9,.1,13,0x8a8c8e,.20,0,-1.6,0);b(.1,1.2,11,0x6d757c,.28,-4.4,-1,0);b(.1,1.2,11,0x6d757c,.28,4.4,-1,0);b(.1,1.6,11,0xdcdedf,.30,-4.4,.6,0);b(.1,1.6,11,0xdcdedf,.30,4.4,.6,0);
- for(const x of[-1.9,1.9]){b(.62,.05,6.5,0xffffff,2.6,x,1.85,0);b(1.9,.05,8,0xffffff,.40,x,1.88,0)};
- for(const x of[-4.3,4.3])b(.1,.9,9,0xf1f3f6,.95,x,.75,0);
+ for(const x of[-1.9,1.9]){b(.50,.05,6.5,0xffffff,2.5,x,1.85,0);b(1.9,.05,8,0xffffff,.22,x,1.88,0)};
+ for(const x of[-4.3,4.3]){b(.1,.9,9,0xf1f3f6,.55,x,.75,0);b(.1,.20,7.5,0xf6f9ff,5.2,x*.99,1.02,0)}
  b(5,2.2,.1,0x2b3a55,1.1,0,-.2,6.3);b(.5,.5,.1,0xffffff,1.5,1.6,.9,6.2);b(5,.35,.1,0xffffff,1.5,0,.9,-6.3);
- const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(E,.03,.1,40).texture;S.environmentIntensity=1}
+ const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(E,.012,.1,40).texture;S.environmentIntensity=1}
+
+// ---------- fundo fora de foco, como em foto ----------
+// a sala é desenhada pequena, desfocada, e as paredes e móveis só mostram esse desenho: mais real e mais leve que tijolo nítido
+const FOCO=!!R.getContext().getExtension('EXT_color_buffer_float')||!!R.getContext().getExtension('EXT_color_buffer_half_float'),tela={value:new T.Vector2(1,1)},turva={value:null};
+let fundoL=null,ligado=false;
+const rt=()=>new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,depthBuffer:true}),A=rt(),B=rt(),D=rt();turva.value=B.texture;
+const fundoM=new T.ShaderMaterial({uniforms:{t:turva,z:tela},vertexShader:'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:`uniform sampler2D t;uniform vec2 z;void main(){gl_FragColor=vec4(texture2D(t,gl_FragCoord.xy/z).rgb,1.);
+ #include <tonemapping_fragment>
+ #include <colorspace_fragment>
+ }`});
+const bok=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:{t:{value:null},r:{value:new T.Vector2()}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',
+ fragmentShader:'uniform sampler2D t;uniform vec2 r;varying vec2 u;void main(){vec3 c=vec3(0.);for(int i=0;i<22;i++){float f=float(i),a=f*2.39996,s=sqrt((f+.5)/22.);c+=min(texture2D(t,u+vec2(cos(a),sin(a))*s*r).rgb,vec3(6.));}gl_FragColor=vec4(c/22.,1.);}'}),
+ Q=new T.Scene(),qc=new T.OrthographicCamera(-1,1,1,-1,0,1);Q.add(new T.Mesh(pl(2,2),bok));
+const piso=room.children[0];piso.material.onBeforeCompile=s=>{s.uniforms.tF=turva;s.uniforms.zF=tela;s.uniforms.lF=pisoL;s.vertexShader='varying vec3 vW;\n'+s.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nvW=(modelMatrix*vec4(transformed,1.)).xyz;');
+ s.fragmentShader='uniform sampler2D tF;uniform vec2 zF;uniform float lF;varying vec3 vW;\n'+s.fragmentShader.replace('#include <opaque_fragment>','#include <opaque_fragment>\ngl_FragColor.rgb=mix(gl_FragColor.rgb,texture2D(tF,gl_FragCoord.xy/zF).rgb,lF*smoothstep(2.4,4.4,length(vW.xz)));')};
+const pisoL={value:0};
+function troca(on){if(!ligado||!fundoL)return;for(const o of fundoL)o.material=on?fundoM:o.userData.m0;pisoL.value=on?1:0}
+// quadro completo: fundo desfocado primeiro, carro nítido por cima
+const db=new T.Vector2();
+export function desenha(){if(!FOCO){R.render(S,cam);return}
+ if(!fundoL){fundoL=[];for(const g of[room,rua])g.traverse(o=>{if(o.isMesh&&o!==piso){o.userData.m0=o.material;fundoL.push(o)}})}
+ R.getDrawingBufferSize(db);tela.value.copy(db);const w=Math.max(64,Math.round(db.x/2.5)),h=Math.max(64,Math.round(db.y/2.5));if(A.width!==w||A.height!==h)for(const q of[A,B,D])q.setSize(w,h);
+ const vis=S.children.map(o=>o.visible),sm=R.shadowMap.needsUpdate;
+ for(const o of S.children)if(!o.isLight&&o!==room&&o!==rua)o.visible=false;
+ ligado=true;troca(false);R.shadowMap.needsUpdate=false;const am=cam.aspect;R.setRenderTarget(A);R.clear();R.render(S,cam);S.children.forEach((o,i)=>o.visible=vis[i]);
+ const ry=.0125*(32/cam.fov)**.5;bok.uniforms.t.value=A.texture;bok.uniforms.r.value.set(ry/am,ry);R.setRenderTarget(D);R.render(Q,qc);bok.uniforms.t.value=D.texture;bok.uniforms.r.value.set(ry/am*.45,ry*.45);R.setRenderTarget(B);R.render(Q,qc);
+ R.setRenderTarget(null);R.shadowMap.needsUpdate=sm;troca(true);R.render(S,cam);troca(false)}
 
 // reflexo do piso, borrado
 const refl=new Reflector(pl(8.5,11.9),{textureWidth:448,textureHeight:448,clipBias:.002,multisample:0,shader:{name:'piso',uniforms:{color:{value:null},tDiffuse:{value:null},textureMatrix:{value:null},n:{value:floorT.roughnessMap}},
  vertexShader:'uniform mat4 textureMatrix;varying vec4 q;varying vec3 w;void main(){q=textureMatrix*vec4(position,1.);w=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
- fragmentShader:`uniform sampler2D tDiffuse,n;varying vec4 q;varying vec3 w;void main(){vec2 u=q.xy/q.w;float r=texture2D(n,w.xz/7.).g;vec3 c=vec3(0.);float k=0.;for(int i=0;i<12;i++){float f=float(i),a=f*2.4,s=sqrt((f+.5)/12.)*(.007+.028*r);vec2 o=vec2(cos(a)*.55,sin(a))*s;c+=min(texture2D(tDiffuse,u+o).rgb,vec3(1.6));k+=1.;}
+ fragmentShader:`uniform sampler2D tDiffuse,n;varying vec4 q;varying vec3 w;void main(){vec2 u=q.xy/q.w;float r=texture2D(n,w.xz/7.).g;vec3 c=vec3(0.);float k=0.;float gi=fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))))*6.28;for(int i=0;i<10;i++){float f=float(i),a=f*2.4+gi,s=sqrt((f+.5)/10.)*(.006+.030*r);vec2 o=vec2(cos(a)*.55,sin(a))*s;c+=min(textureLod(tDiffuse,u+o,1.4+1.9*r).rgb,vec3(1.6));k+=1.;}
  vec3 v=normalize(cameraPosition-w);float f=.05+.75*pow(1.-max(v.y,0.),3.);gl_FragColor=vec4(c/k*f*(1.15-r),1.);
  #include <tonemapping_fragment>
  #include <colorspace_fragment>
  }`}});
+{const t=refl.getRenderTarget().texture;t.generateMipmaps=true;t.minFilter=T.LinearMipmapLinearFilter}
 refl.material.transparent=true;refl.material.blending=T.AdditiveBlending;refl.material.depthWrite=false;refl.rotation.x=-Math.PI/2;refl.position.set(0,.004,-.4);S.add(refl);
 // no reflexo não entram peças que o piso não enxerga
-export const semReflexo=[];{const f=refl.onBeforeRender;refl.onBeforeRender=(...a)=>{const v=semReflexo.map(o=>o.visible);for(const o of semReflexo)o.visible=false;f.apply(refl,a);semReflexo.forEach((o,i)=>o.visible=v[i])}}
+export const semReflexo=[];{const f=refl.onBeforeRender;refl.onBeforeRender=(...a)=>{troca(false);const v=semReflexo.map(o=>o.visible);for(const o of semReflexo)o.visible=false;f.apply(refl,a);semReflexo.forEach((o,i)=>o.visible=v[i]);troca(true)}}
 // sombra de contato
 {const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),d=x.createImageData(256,256);for(let j=0;j<256;j++)for(let i=0;i<256;i++){const X=Math.abs(i/255-.5)*2.9,Y=Math.abs(j/255-.5)*5.6,dx=Math.max(X-.55,0),dy=Math.max(Y-1.7,0);d.data[(j*256+i)*4+3]=235*Math.pow(1-ss(0,.72,Math.hypot(dx,dy)),1.3)}x.putImageData(d,0,0);
  const m=new T.Mesh(pl(2.9,5.6),new T.MeshBasicMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false}));m.rotation.x=-Math.PI/2;m.position.set(0,.007,.48);m.renderOrder=2;S.add(m)}
