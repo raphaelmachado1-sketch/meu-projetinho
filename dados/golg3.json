@@ -5005,7 +5005,7 @@
   "categoria": "turbo",
   "tipo": "downpipe",
   "nome": "Saída do escape no para-choque",
-  "descricao": "Cano de 3 polegadas da turbina até o canto do para-choque dianteiro, com moldura de inox",
+  "descricao": "Cano de 3 polegadas saindo de lado, na ponta do para-choque, com ponteira de inox junto da roda dianteira",
   "loja": "Oficina (sob medida)",
   "preco": null,
   "unidade_preco": "unidade",
@@ -5014,10 +5014,35 @@
   "selo": "sob_medida",
   "visual3d": "sim",
   "especificacoes": {
-   "saida_choque": true
+   "saida_lado": "ladoB"
   },
   "troca_junto": [
    "recorte no para-choque",
+   "manta térmica perto do cano"
+  ],
+  "observacoes": "Coisa de pista: sem silencioso, na rua é descarga livre, infração grave pelo CTB, art. 230, XI, com multa e retenção do carro. Precisa de turbina para aparecer no 3D. Não achamos preço do serviço pronto.",
+  "visto_em": "2026-12-31",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "gg3-saida-lado",
+  "categoria": "turbo",
+  "tipo": "downpipe",
+  "nome": "Saída do escape no para-lama",
+  "descricao": "Cano de 3 polegadas saindo de lado, boca oval rente à lata, entre a roda dianteira e o para-choque",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "saida_lado": "ladoF"
+  },
+  "troca_junto": [
+   "recorte no para-lama",
    "manta térmica perto do cano"
   ],
   "observacoes": "Coisa de pista: sem silencioso, na rua é descarga livre, infração grave pelo CTB, art. 230, XI, com multa e retenção do carro. Precisa de turbina para aparecer no 3D. Não achamos preço do serviço pronto.",
