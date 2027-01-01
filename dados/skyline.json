@@ -6,7 +6,7 @@
   "nome": "Rodera estilo TE37 18x9,5",
   "descricao": "Muito larga para o para-lama original",
   "loja": "Mercado Livre",
-  "preco": 8500.0,
+  "preco": 8500,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://lista.mercadolivre.com.br/rodas-te37-originais-japonesas",
   "url_tipo": "lista",
@@ -38,7 +38,7 @@
   "nome": "GT7 18x7",
   "descricao": "5x114,3, ET40",
   "loja": "Magazine Luiza",
-  "preco": 5489.0,
+  "preco": 5489,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.magazineluiza.com.br/busca/honda-si",
   "url_tipo": "lista",
@@ -68,7 +68,7 @@
   "nome": "GT7 C-Spec 18x7",
   "descricao": "5x114,3, ET35",
   "loja": "Magazine Luiza",
-  "preco": 5689.0,
+  "preco": 5689,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.magazineluiza.com.br/busca/honda-si",
   "url_tipo": "lista",
@@ -98,7 +98,7 @@
   "nome": "Enkei RPF1 18x8,5",
   "descricao": "A original, leve",
   "loja": "Mercado Livre",
-  "preco": 6295.0,
+  "preco": 6295,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://lista.mercadolivre.com.br/rodas-enkei",
   "url_tipo": "lista",
@@ -442,6 +442,31 @@
   "troca_junto": [],
   "observacoes": null,
   "visto_em": "2026-12-27",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
+  "id": "sky-saida-capo",
+  "categoria": "turbo",
+  "tipo": "downpipe",
+  "nome": "Saída do escape no capô",
+  "descricao": "Cano de 3 polegadas da turbina direto para fora, com moldura de inox parafusada no capô",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "saida_capo": true
+  },
+  "troca_junto": [
+   "recorte no capô",
+   "manta térmica perto do cano"
+  ],
+  "observacoes": "Coisa de pista: sem silencioso, na rua é descarga livre, infração grave pelo CTB, art. 230, XI, com multa e retenção do carro. Precisa de turbina para aparecer no 3D. Não achamos preço do serviço pronto.",
+  "visto_em": "2026-12-31",
   "conferir": true,
   "ofertas": []
  },
@@ -842,7 +867,7 @@
   "nome": "Volante Lotse WRC",
   "descricao": "Universal, precisa de cubo",
   "loja": "Mercado Livre",
-  "preco": 889.0,
+  "preco": 889,
   "unidade_preco": "unidade",
   "url": null,
   "url_tipo": "nenhuma",
@@ -864,7 +889,7 @@
   "nome": "FuelTech FT450",
   "descricao": "Central que comanda injeção e ignição",
   "loja": "Toretto Drag Race",
-  "preco": 4390.0,
+  "preco": 4390,
   "unidade_preco": "módulo",
   "url": "https://www.torettodragrace.com/fueltech-ft450-/prod-6316425/",
   "url_tipo": "produto",
@@ -922,7 +947,7 @@
   "nome": "Wastegate Beep Turbo básica",
   "descricao": "Limita a pressão do turbo",
   "loja": "Mercado Livre",
-  "preco": 295.0,
+  "preco": 295,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/valvula-wastegate-beep-turbo",
   "url_tipo": "lista",
@@ -940,7 +965,7 @@
    {
     "loja": "Regis Racing",
     "nome": "Super Flow",
-    "preco": 1195.0,
+    "preco": 1195,
     "url": "https://www.regisracing.com.br/valvula-de-alivio-super-flow",
     "url_tipo": "produto"
    }
@@ -953,7 +978,7 @@
   "nome": "Cinto de 4 pontos",
   "descricao": "Quatro fixações, soltura única",
   "loja": "Piramid Parts",
-  "preco": 153.0,
+  "preco": 153,
   "unidade_preco": "unidade",
   "url": "https://www.piramidparts.com.br/produto-categorias/carros/chevette/",
   "url_tipo": "lista",
@@ -987,7 +1012,7 @@
   "nome": "Suporte de alumínio para extintor",
   "descricao": "Para extintor de 4 a 6 kg",
   "loja": "Aerotex",
-  "preco": 142.0,
+  "preco": 142,
   "unidade_preco": "suporte, sem extintor",
   "url": "https://www.aerotexextintores.com.br/7-suportes-para-extintores/",
   "url_tipo": "lista",
@@ -1055,7 +1080,7 @@
   "nome": "Letras brancas para pneu",
   "descricao": "Borracha colada, kit para 4 pneus",
   "loja": "Mercado Livre",
-  "preco": 249.0,
+  "preco": 249,
   "unidade_preco": "kit para 4 pneus",
   "url": "https://lista.mercadolivre.com.br/adesivo-pneu-letra-branca",
   "url_tipo": "lista",
@@ -1077,7 +1102,7 @@
   "nome": "Banco concha com trilho sob medida",
   "descricao": "Banco universal; o trilho do R34 é feito à parte",
   "loja": "Mercado Livre",
-  "preco": 2719.0,
+  "preco": 2719,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
   "url_tipo": "lista",
@@ -1097,7 +1122,7 @@
    {
     "loja": "Bancos Pocar",
     "nome": "Conchas no trilho original",
-    "preco": 6499.0,
+    "preco": 6499,
     "url": "https://www.bancospocar.com.br/MLB-3629081789-bancos-concha-p-chevette-tecido-para-revestimento-_JM",
     "url_tipo": "produto"
    }
@@ -1110,7 +1135,7 @@
   "nome": "Segundo banco concha, carona",
   "descricao": "Mesmo banco, trilho feito à parte",
   "loja": "Mercado Livre",
-  "preco": 2719.0,
+  "preco": 2719,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
   "url_tipo": "lista",
@@ -1156,7 +1181,7 @@
   "nome": "Ponteira P009 inox e fibra de carbono",
   "descricao": "Entrada 2,5 e saída 3,5 polegadas",
   "loja": "VL Scapp",
-  "preco": 495.0,
+  "preco": 495,
   "unidade_preco": "unidade, no Pix",
   "url": "https://www.vlscapp.com.br/ponteira-de-escapamento-inox-e-fibra-de-carbono",
   "url_tipo": "produto",
@@ -1207,7 +1232,7 @@
   "nome": "Ponteira inox queimada (azulada)",
   "descricao": "Encaixe de 1 a 2 polegadas",
   "loja": "Gustacarparts",
-  "preco": 249.0,
+  "preco": 249,
   "unidade_preco": "unidade",
   "url": "https://www.gustacarparts.com.br/escapamento-esportivo/ponteiras-esportivas/",
   "url_tipo": "lista",
@@ -1647,7 +1672,7 @@
   "especificacoes": {
    "medida": "215/50 R17",
    "aro": 17,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 429.45
   },
   "troca_junto": [
@@ -1674,7 +1699,7 @@
   "especificacoes": {
    "medida": "215/50 R17",
    "aro": 17,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 541.38
   },
   "troca_junto": [
@@ -1701,7 +1726,7 @@
   "especificacoes": {
    "medida": "215/50 R17",
    "aro": 17,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 757.82
   },
   "troca_junto": [
@@ -1746,7 +1771,7 @@
   "nome": "Itaro 215/45 R18",
   "descricao": "215/45 R18, diâmetro -0,4% diferente do original",
   "loja": "Pneus.org (compara lojas)",
-  "preco": 1672.0,
+  "preco": 1672,
   "unidade_preco": "jogo de 4, calculado (cada pneu 418,00)",
   "url": "https://www.pneus.org/pneu-215-45-r18-itaro",
   "url_tipo": "lista",
@@ -1756,7 +1781,7 @@
    "medida": "215/45 R18",
    "aro": 18,
    "diferenca_diametro_pct": -0.4,
-   "preco_unitario": 418.0
+   "preco_unitario": 418
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1809,7 +1834,7 @@
   "especificacoes": {
    "medida": "225/45 R18",
    "aro": 18,
-   "diferenca_diametro_pct": 1.0,
+   "diferenca_diametro_pct": 1,
    "preco_unitario": 378.56
   },
   "troca_junto": [
@@ -1854,7 +1879,7 @@
   "nome": "Farroad 225/40 R18",
   "descricao": "225/40 R18, diâmetro -2,4% diferente do original",
   "loja": "Pneus.org (compara lojas)",
-  "preco": 1172.0,
+  "preco": 1172,
   "unidade_preco": "jogo de 4, calculado (cada pneu 293,00)",
   "url": "https://www.pneus.org/pneu-225-40-r18-antares",
   "url_tipo": "lista",
@@ -1864,7 +1889,7 @@
    "medida": "225/40 R18",
    "aro": 18,
    "diferenca_diametro_pct": -2.4,
-   "preco_unitario": 293.0
+   "preco_unitario": 293
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"

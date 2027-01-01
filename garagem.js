@@ -7,7 +7,7 @@ const R=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-perf
 R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.08;
 R.debug.checkShaderErrors=false;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.shadowMap.autoUpdate=false;
 // sombra de canto: _oc vem calculado no arquivo do carro (build/oclusao.mjs). Quem não tem o atributo fica em 0, aberto
-{const C=T.ShaderChunk;C.color_pars_vertex+='\n#ifdef STANDARD\nattribute float _oc;varying float vOc;\n#endif\n';C.color_vertex+='\n#ifdef STANDARD\nvOc=_oc;\n#endif\n';C.color_pars_fragment+='\n#ifdef STANDARD\nvarying float vOc;\n#endif\n';
+{const C=T.ShaderChunk;C.opaque_fragment='outgoingLight=clamp(outgoingLight,vec3(0.),vec3(12.));\n'+C.opaque_fragment;C.color_pars_vertex+='\n#ifdef STANDARD\nattribute float _oc;varying float vOc;\n#endif\n';C.color_vertex+='\n#ifdef STANDARD\nvOc=_oc;\n#endif\n';C.color_pars_fragment+='\n#ifdef STANDARD\nvarying float vOc;\n#endif\n';
  // vidro de verdade: o reflexo não pode sumir junto com a transparência
  C.opaque_fragment+=`
 #if defined(STANDARD)&&!defined(OPAQUE)&&!defined(USE_MAP)&&!defined(USE_ALPHAMAP)

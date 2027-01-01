@@ -6,7 +6,7 @@
   "nome": "Orbital Krmai aro 15",
   "descricao": "4x100, prata, a roda do Gol GTI",
   "loja": "Magazine Luiza",
-  "preco": 2640.0,
+  "preco": 2640,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.magazineluiza.com.br/busca/rodas+orbital+aro+15/",
   "url_tipo": "lista",
@@ -38,7 +38,7 @@
   "nome": "KR R06 Gol GTI Orbital aro 17x6",
   "descricao": "4x100",
   "loja": "Magazine Luiza",
-  "preco": 4199.0,
+  "preco": 4199,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.magazineluiza.com.br/busca/rodas+orbital+aro+15/",
   "url_tipo": "lista",
@@ -166,7 +166,7 @@
   "nome": "Krmai T3 estilo BBS aro 14",
   "descricao": "4x100, borda diamantada",
   "loja": "Mercado Livre",
-  "preco": 3489.0,
+  "preco": 3489,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://lista.mercadolivre.com.br/rodas-bbs-gol-quadrado-14",
   "url_tipo": "lista",
@@ -198,7 +198,7 @@
   "nome": "Tarântula aro 14",
   "descricao": "4x100, anunciada do Gol G2 ao G8",
   "loja": "Magazine Luiza",
-  "preco": 2250.0,
+  "preco": 2250,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.magazineluiza.com.br/busca/roda+gol",
   "url_tipo": "lista",
@@ -262,7 +262,7 @@
   "nome": "Estilo BBS CI-R aro 14 tala 7",
   "descricao": "Raios finos em V",
   "loja": "Mercado Livre",
-  "preco": 2589.0,
+  "preco": 2589,
   "unidade_preco": "jogo (4 rodas)",
   "url": "https://lista.mercadolivre.com.br/rodas-aro-14-tala-7",
   "url_tipo": "lista",
@@ -302,7 +302,7 @@
   "nome": "Ralinho B.A.R. aro 15",
   "descricao": "Muitos furos pequenos, estilo GM antigo",
   "loja": "JF Store VW",
-  "preco": 2990.0,
+  "preco": 2990,
   "unidade_preco": "jogo (4 rodas)",
   "url": "https://www.jfstorevw.com.br/produtos/jogo-de-rodas-b-a-r-ralinho-aro-15-tala-60-4-furos-4x100/",
   "url_tipo": "produto",
@@ -334,7 +334,7 @@
   "nome": "Estilo TE37 aro 15 tala 7",
   "descricao": "Seis raios grossos, visual japonês",
   "loja": "Rodera (Mercado Livre)",
-  "preco": 3999.0,
+  "preco": 3999,
   "unidade_preco": "jogo (4 rodas)",
   "url": "https://www.escorregaopreco.com.br/ofertas/mercadolivre/53883",
   "url_tipo": "produto",
@@ -381,7 +381,7 @@
   "nome": "Estilo TE37 aro 15 tala 8,25",
   "descricao": "Mesmo desenho, bem mais larga e para fora",
   "loja": "Mercado Livre",
-  "preco": 4272.0,
+  "preco": 4272,
   "unidade_preco": "jogo (4 rodas)",
   "url": "https://lista.mercadolivre.com.br/te37-4x100",
   "url_tipo": "lista",
@@ -414,7 +414,7 @@
   "nome": "KR M38 Weld 15x8",
   "descricao": "Aro fundo, tala 8, para o eixo traseiro",
   "loja": "Mercado Livre",
-  "preco": 2489.0,
+  "preco": 2489,
   "unidade_preco": "par (2 rodas)",
   "url": "https://lista.mercadolivre.com.br/rodas-weld-chevette",
   "url_tipo": "lista",
@@ -446,7 +446,7 @@
   "nome": "Krmai C09 Weld Pro Star aro 15 tala 7",
   "descricao": "Arrancada, borda funda",
   "loja": "Mercado Livre",
-  "preco": 3889.0,
+  "preco": 3889,
   "unidade_preco": "jogo (4 rodas)",
   "url": "https://lista.mercadolivre.com.br/roda-weld-pro-star",
   "url_tipo": "lista",
@@ -473,7 +473,7 @@
    {
     "loja": "Magazine Luiza",
     "nome": "KR C9 polida 15x7 ET30",
-    "preco": 5299.0,
+    "preco": 5299,
     "url": "https://www.magazineluiza.com.br/busca/4+kr+c9/",
     "url_tipo": "lista"
    }
@@ -518,7 +518,7 @@
   "nome": "Réplica estilo TE37 aro 15",
   "descricao": "Seis raios grossos, 15x6",
   "loja": "Mercado Livre",
-  "preco": 2427.0,
+  "preco": 2427,
   "unidade_preco": "jogo (4 rodas), com 9% de desconto; cheio 2667",
   "url": "https://lista.mercadolivre.com.br/rodas-aro-15-4x100",
   "url_tipo": "lista",
@@ -659,7 +659,7 @@
    "cor": "titânio",
    "cor3d": "#77736c",
    "borda_externa_a_mais_mm": 28.4,
-   "borda_interna_a_mais_mm": 9.0,
+   "borda_interna_a_mais_mm": 9,
    "m3d": "r6"
   },
   "troca_junto": [
@@ -724,7 +724,7 @@
    "cor": "prata",
    "cor3d": "#adb0b2",
    "borda_externa_a_mais_mm": 22.4,
-   "borda_interna_a_mais_mm": 15.0,
+   "borda_interna_a_mais_mm": 15,
    "m3d": "r5"
   },
   "troca_junto": [
@@ -757,7 +757,7 @@
    "cor": "não informada",
    "cor3d": "#adb0b2",
    "borda_externa_a_mais_mm": 28.4,
-   "borda_interna_a_mais_mm": 9.0,
+   "borda_interna_a_mais_mm": 9,
    "m3d": "te"
   },
   "troca_junto": [
@@ -790,7 +790,7 @@
    "cor": "não informada",
    "cor3d": "#adb0b2",
    "borda_externa_a_mais_mm": 23.4,
-   "borda_interna_a_mais_mm": 14.0,
+   "borda_interna_a_mais_mm": 14,
    "m3d": "pingo"
   },
   "troca_junto": [
@@ -1090,7 +1090,7 @@
   "nome": "Coletor de admissão GM 8V, 4 e 8 bicos",
   "descricao": "Anunciado para Astra e Vectra 8V",
   "loja": "Mercado Livre",
-  "preco": 2847.0,
+  "preco": 2847,
   "unidade_preco": "unidade",
   "url": "https://www.mercadolivre.com.br/pagina/strongerracing",
   "url_tipo": "lista",
@@ -1113,7 +1113,7 @@
   "nome": "Kit turbo Monza e Kadett 8V, turbina ZR4249",
   "descricao": "1.8 e 2.0 EFI",
   "loja": "Mercado Livre",
-  "preco": 2462.0,
+  "preco": 2462,
   "unidade_preco": "kit",
   "url": "https://lista.mercadolivre.com.br/r4449",
   "url_tipo": "lista",
@@ -1138,7 +1138,7 @@
   "nome": "Kit turbo Monza e Kadett 8V, turbina ZR4649",
   "descricao": "1.8 e 2.0 EFI",
   "loja": "Mercado Livre",
-  "preco": 5049.0,
+  "preco": 5049,
   "unidade_preco": "kit",
   "url": "https://lista.mercadolivre.com.br/r4449",
   "url_tipo": "lista",
@@ -1163,7 +1163,7 @@
   "nome": "Kit turbo Monza e Kadett 8V, sem turbina",
   "descricao": "1.8 e 2.0 EFI",
   "loja": "Mercado Livre",
-  "preco": 3549.0,
+  "preco": 3549,
   "unidade_preco": "kit",
   "url": "https://lista.mercadolivre.com.br/r4449",
   "url_tipo": "lista",
@@ -1354,7 +1354,7 @@
   "nome": "Lanterna traseira Monza 1982 a 1990, sem friso",
   "descricao": "Reposição, um lado",
   "loja": "Magazine Luiza",
-  "preco": 87.0,
+  "preco": 87,
   "unidade_preco": "um lado",
   "url": "https://www.magazineluiza.com.br/busca/lanterna+82+90/",
   "url_tipo": "lista",
@@ -1578,6 +1578,31 @@
   "ofertas": []
  },
  {
+  "id": "mon-saida-capo",
+  "categoria": "turbo",
+  "tipo": "downpipe",
+  "nome": "Saída do escape no capô",
+  "descricao": "Cano de 3 polegadas da turbina direto para fora, com moldura de inox parafusada no capô",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": "unidade",
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "saida_capo": true
+  },
+  "troca_junto": [
+   "recorte no capô",
+   "manta térmica perto do cano"
+  ],
+  "observacoes": "Coisa de pista: sem silencioso, na rua é descarga livre, infração grave pelo CTB, art. 230, XI, com multa e retenção do carro. Precisa de turbina para aparecer no 3D. Não achamos preço do serviço pronto.",
+  "visto_em": "2026-12-31",
+  "conferir": true,
+  "ofertas": []
+ },
+ {
   "id": "mon-ic",
   "categoria": "turbo",
   "tipo": "intercooler",
@@ -1604,7 +1629,7 @@
   "nome": "FuelTech FT450",
   "descricao": "Central que comanda injeção e ignição",
   "loja": "Toretto Drag Race",
-  "preco": 4390.0,
+  "preco": 4390,
   "unidade_preco": "módulo",
   "url": "https://www.torettodragrace.com/fueltech-ft450-/prod-6316425/",
   "url_tipo": "produto",
@@ -1658,7 +1683,7 @@
    {
     "loja": "Mercado Livre",
     "nome": "R4449 .42/.48",
-    "preco": 2349.0,
+    "preco": 2349,
     "url": "https://lista.mercadolivre.com.br/turbina-master-power-4449",
     "url_tipo": "lista"
    }
@@ -1671,7 +1696,7 @@
   "nome": "Bomba GTI 12 bar 220 l/h Dinâmica",
   "descricao": "Interna",
   "loja": "Dinâmica Bombas",
-  "preco": 350.0,
+  "preco": 350,
   "unidade_preco": "unidade, à vista",
   "url": "https://loja.dinamicabombas.com.br/produtos/bomba-de-combustivel-gti-12-bar-dinamica-bombas220l-h/",
   "url_tipo": "produto",
@@ -1778,7 +1803,7 @@
   "nome": "Película fumê para farol e lanterna",
   "descricao": "1 m por 30 cm, universal",
   "loja": "Mercado Livre",
-  "preco": 19.0,
+  "preco": 19,
   "unidade_preco": "unidade",
   "url": "https://www.mercadolivre.com.br/pelicula-mascara-negra-fume-universal-farol-lanterna-1mx30cm/up/MLBU1969269070",
   "url_tipo": "produto",
@@ -1823,7 +1848,7 @@
   "nome": "Wastegate Beep Turbo básica",
   "descricao": "Limita a pressão do turbo",
   "loja": "Mercado Livre",
-  "preco": 295.0,
+  "preco": 295,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/valvula-wastegate-beep-turbo",
   "url_tipo": "lista",
@@ -1841,7 +1866,7 @@
    {
     "loja": "Regis Racing",
     "nome": "Super Flow",
-    "preco": 1195.0,
+    "preco": 1195,
     "url": "https://www.regisracing.com.br/valvula-de-alivio-super-flow",
     "url_tipo": "produto"
    }
@@ -1854,7 +1879,7 @@
   "nome": "Kit válvula de prioridade e alívio Beep Turbo",
   "descricao": "Espirro e wastegate padrão Larus",
   "loja": "Full Turbos",
-  "preco": 465.0,
+  "preco": 465,
   "unidade_preco": "kit (2 válvulas)",
   "url": "https://www.fullturbos.com.br/MLB-1756644164-valvula-prioridade-espirro-alivio-wastegate-beep-turbo-_JM",
   "url_tipo": "produto",
@@ -1902,7 +1927,7 @@
   "nome": "Cinto de 4 pontos",
   "descricao": "Quatro fixações, soltura única",
   "loja": "Piramid Parts",
-  "preco": 153.0,
+  "preco": 153,
   "unidade_preco": "unidade",
   "url": "https://www.piramidparts.com.br/produto-categorias/carros/chevette/",
   "url_tipo": "lista",
@@ -1936,7 +1961,7 @@
   "nome": "Suporte de alumínio para extintor",
   "descricao": "Para extintor de 4 a 6 kg",
   "loja": "Aerotex",
-  "preco": 142.0,
+  "preco": 142,
   "unidade_preco": "suporte, sem extintor",
   "url": "https://www.aerotexextintores.com.br/7-suportes-para-extintores/",
   "url_tipo": "lista",
@@ -2004,7 +2029,7 @@
   "nome": "Letras brancas para pneu",
   "descricao": "Borracha colada, kit para 4 pneus",
   "loja": "Mercado Livre",
-  "preco": 249.0,
+  "preco": 249,
   "unidade_preco": "kit para 4 pneus",
   "url": "https://lista.mercadolivre.com.br/adesivo-pneu-letra-branca",
   "url_tipo": "lista",
@@ -2026,7 +2051,7 @@
   "nome": "Banco concha com trilho sob medida",
   "descricao": "Banco universal; o trilho do Monza é feito à parte",
   "loja": "Mercado Livre",
-  "preco": 2719.0,
+  "preco": 2719,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
   "url_tipo": "lista",
@@ -2046,7 +2071,7 @@
    {
     "loja": "Bancos Pocar",
     "nome": "Conchas no trilho original",
-    "preco": 6499.0,
+    "preco": 6499,
     "url": "https://www.bancospocar.com.br/MLB-3629081789-bancos-concha-p-chevette-tecido-para-revestimento-_JM",
     "url_tipo": "produto"
    }
@@ -2059,7 +2084,7 @@
   "nome": "Segundo banco concha, carona",
   "descricao": "Mesmo banco, trilho feito à parte",
   "loja": "Mercado Livre",
-  "preco": 2719.0,
+  "preco": 2719,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
   "url_tipo": "lista",
@@ -2150,7 +2175,7 @@
   "nome": "Ponteira P009 inox e fibra de carbono",
   "descricao": "Entrada 2,5 e saída 3,5 polegadas",
   "loja": "VL Scapp",
-  "preco": 495.0,
+  "preco": 495,
   "unidade_preco": "unidade, no Pix",
   "url": "https://www.vlscapp.com.br/ponteira-de-escapamento-inox-e-fibra-de-carbono",
   "url_tipo": "produto",
@@ -2201,7 +2226,7 @@
   "nome": "Ponteira inox queimada (azulada)",
   "descricao": "Encaixe de 1 a 2 polegadas",
   "loja": "Gustacarparts",
-  "preco": 249.0,
+  "preco": 249,
   "unidade_preco": "unidade",
   "url": "https://www.gustacarparts.com.br/escapamento-esportivo/ponteiras-esportivas/",
   "url_tipo": "lista",
@@ -2272,7 +2297,7 @@
   "nome": "Tubo de alumínio curva 90 graus",
   "descricao": "2 polegadas, 500 mm",
   "loja": "Full Turbos",
-  "preco": 138.0,
+  "preco": 138,
   "unidade_preco": "unidade",
   "url": "https://www.fullturbos.com.br/MLB-1762147815-tubo-em-aluminio-curva-90-2pol-x-500mm-metal-horse-_JM",
   "url_tipo": "produto",
@@ -2296,7 +2321,7 @@
   "nome": "Mangote de silicone 2,5 polegadas SPA",
   "descricao": "Preto e azul",
   "loja": "Full Turbos",
-  "preco": 72.0,
+  "preco": 72,
   "unidade_preco": "unidade",
   "url": "https://www.fullturbos.com.br/MLB-1127467366-mangote-pressurizaco-silicone-25-pretoazul-spa-turbo-_JM",
   "url_tipo": "produto",
@@ -2521,7 +2546,7 @@
   "especificacoes": {
    "medida": "185/60 R14",
    "aro": 14,
-   "diferenca_diametro_pct": -2.0,
+   "diferenca_diametro_pct": -2,
    "preco_unitario": 195.36
   },
   "troca_junto": [
@@ -2593,7 +2618,7 @@
   "nome": "Pirelli 195/55 R15",
   "descricao": "195/55 R15, diâmetro 1,1% diferente do original",
   "loja": "Pneus.org (comparador)",
-  "preco": 1912.0,
+  "preco": 1912,
   "unidade_preco": "jogo de 4, calculado (cada pneu 478,00)",
   "url": "https://www.pneus.org/pneu-195-55-r15-pirelli",
   "url_tipo": "lista",
@@ -2603,7 +2628,7 @@
    "medida": "195/55 R15",
    "aro": 15,
    "diferenca_diametro_pct": 1.1,
-   "preco_unitario": 478.0
+   "preco_unitario": 478
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -2620,7 +2645,7 @@
   "nome": "Pirelli 205/40 R17",
   "descricao": "205/40 R17, diâmetro 1,1% diferente do original",
   "loja": "Pneus.org (comparador)",
-  "preco": 2196.0,
+  "preco": 2196,
   "unidade_preco": "jogo de 4, calculado (cada pneu 549,00)",
   "url": "https://www.pneus.org/pneu-205-40-r17-pirelli",
   "url_tipo": "lista",
@@ -2630,7 +2655,7 @@
    "medida": "205/40 R17",
    "aro": 17,
    "diferenca_diametro_pct": 1.1,
-   "preco_unitario": 549.0
+   "preco_unitario": 549
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -2710,7 +2735,7 @@
   "especificacoes": {
    "medida": "185/60 R14",
    "aro": 14,
-   "diferenca_diametro_pct": -2.0,
+   "diferenca_diametro_pct": -2,
    "preco_unitario": 229.9
   },
   "troca_junto": [
@@ -2737,7 +2762,7 @@
   "especificacoes": {
    "medida": "185/60 R14",
    "aro": 14,
-   "diferenca_diametro_pct": -2.0,
+   "diferenca_diametro_pct": -2,
    "preco_unitario": 284.91
   },
   "troca_junto": [

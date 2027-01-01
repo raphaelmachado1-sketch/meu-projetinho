@@ -4,7 +4,7 @@ import {cano,luva,anel} from './canos.js';
 import {std,box} from './garagem.js';
 import {mergeGeometries} from './lib/utils/BufferGeometryUtils.js';
 // junta as peças paradas de um grupo por material: dezenas de desenhos viram poucos
-export function junta(g){const L=new Map(),fora=[];g.updateMatrixWorld(true);const inv=g.matrixWorld.clone().invert();g.traverse(o=>{if(!o.isMesh||o.isInstancedMesh||o.material.map||o.material.transparent)return;const q=o.geometry.index?o.geometry.toNonIndexed():o.geometry.clone();for(const k in q.attributes)if(k!=='position'&&k!=='normal')q.deleteAttribute(k);q.morphAttributes={};q.applyMatrix4(inv.clone().multiply(o.matrixWorld));if(!L.has(o.material))L.set(o.material,[]);L.get(o.material).push(q);fora.push(o)});
+export function junta(g){const L=new Map(),fora=[];g.updateMatrixWorld(true);const inv=g.matrixWorld.clone().invert();g.traverse(o=>{if(!o.isMesh||o.isInstancedMesh||o.material.map||o.material.transparent||o.userData.so)return;const q=o.geometry.index?o.geometry.toNonIndexed():o.geometry.clone();for(const k in q.attributes)if(k!=='position'&&k!=='normal')q.deleteAttribute(k);q.morphAttributes={};q.applyMatrix4(inv.clone().multiply(o.matrixWorld));if(!L.has(o.material))L.set(o.material,[]);L.get(o.material).push(q);fora.push(o)});
  for(const o of fora)o.removeFromParent();for(const[m,q]of L)g.add(new T.Mesh(mergeGeometries(q),m));return g}
 const DS={side:T.DoubleSide},ph=o=>new T.MeshPhysicalMaterial({...DS,...o}),V3=(...a)=>new T.Vector3(...a);
 export const PRIMER=0x6d6c60; // lataria interna sai de fábrica neste cinza-esverdeado, em qualquer cor de carro

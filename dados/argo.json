@@ -6,7 +6,7 @@
   "nome": "Jogo aro 15 linha Fiat",
   "descricao": "4x98",
   "loja": "Mercado Livre",
-  "preco": 2343.0,
+  "preco": 2343,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://lista.mercadolivre.com.br/rodas-fiat-aro-15",
   "url_tipo": "lista",
@@ -38,7 +38,7 @@
   "nome": "Jogo aro 15 grafite",
   "descricao": "4x98, Uno, Palio e Siena",
   "loja": "Mercado Livre",
-  "preco": 2143.0,
+  "preco": 2143,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://lista.mercadolivre.com.br/rodas-fiat-aro-15",
   "url_tipo": "lista",
@@ -70,7 +70,7 @@
   "nome": "M41 aro 15x6",
   "descricao": "4x98",
   "loja": "Mercado Livre",
-  "preco": 2727.0,
+  "preco": 2727,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://lista.mercadolivre.com.br/rodas-fiat-aro-15",
   "url_tipo": "lista",
@@ -100,7 +100,7 @@
   "nome": "KR R17 Attractive aro 15",
   "descricao": "15x6, modelo Palio 2012; desenho a conferir na foto",
   "loja": "Rodas de Liga Leve",
-  "preco": 2899.0,
+  "preco": 2899,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r17-attractive-aro-15-4x98-fiat-argo-cronos-uno-palio",
   "url_tipo": "produto",
@@ -111,9 +111,9 @@
    "tala": 6,
    "et": 41,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 1.0,
+   "borda_externa_a_mais_mm": 1,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": -1.0
+   "borda_interna_a_mais_mm": -1
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -142,9 +142,9 @@
    "tala": 6,
    "et": 41,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 1.0,
+   "borda_externa_a_mais_mm": 1,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": -1.0
+   "borda_interna_a_mais_mm": -1
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -162,7 +162,7 @@
   "nome": "KR R18 Sporting aro 15",
   "descricao": "15x6; desenho a conferir na foto",
   "loja": "Rodas de Liga Leve",
-  "preco": 2929.0,
+  "preco": 2929,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-r18-sporting-aro-15-4x98-fiat-argo-cronos-uno-palio",
   "url_tipo": "produto",
@@ -233,10 +233,10 @@
    "tala": 6,
    "et": 38,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 4.0,
+   "borda_externa_a_mais_mm": 4,
    "cor3d": "#c4c6c8",
    "m3d": "v",
-   "borda_interna_a_mais_mm": -4.0
+   "borda_interna_a_mais_mm": -4
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -254,7 +254,7 @@
   "nome": "KR R20 Absolute aro 15",
   "descricao": "15x6, modelo Linea Absolute; desenho a conferir na foto",
   "loja": "Rodas de Liga Leve",
-  "preco": 2929.0,
+  "preco": 2929,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://rodasdeligaleve.com.br/4-rodas-kr-r20-fiat-linea-absolute-aro-15x6-4x98-et42",
   "url_tipo": "produto",
@@ -265,9 +265,9 @@
    "tala": 6,
    "et": 42,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 0.0,
+   "borda_externa_a_mais_mm": 0,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": 0.0
+   "borda_interna_a_mais_mm": 0
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -285,7 +285,7 @@
   "nome": "KR M2 Quadrifoglio aro 15",
   "descricao": "15x6, modelo Alfa Romeo 145; desenho a conferir na foto",
   "loja": "Rodas de Liga Leve",
-  "preco": 3129.0,
+  "preco": 3129,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-m2-quadrifoglio-145-alfa-romeo-aro-15-15x6-4x98-fiat-uno-tipo-tempra-et42",
   "url_tipo": "produto",
@@ -296,9 +296,9 @@
    "tala": 6,
    "et": 42,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 0.0,
+   "borda_externa_a_mais_mm": 0,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": 0.0
+   "borda_interna_a_mais_mm": 0
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -327,9 +327,9 @@
    "tala": 6,
    "et": 42,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 0.0,
+   "borda_externa_a_mais_mm": 0,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": 0.0
+   "borda_interna_a_mais_mm": 0
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -347,7 +347,7 @@
   "nome": "KR S03 HGT aro 15",
   "descricao": "15x6, modelo Cronos HGT; desenho a conferir na foto",
   "loja": "Rodas de Liga Leve",
-  "preco": 2769.0,
+  "preco": 2769,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://rodasdeligaleve.com.br/jogo-4-rodas-kr-s03-hgt-aro-15-4x98-fiat-argo-cronos-palio-strada",
   "url_tipo": "produto",
@@ -358,9 +358,9 @@
    "tala": 6,
    "et": 36,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 6.0,
+   "borda_externa_a_mais_mm": 6,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": -6.0
+   "borda_interna_a_mais_mm": -6
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -378,7 +378,7 @@
   "nome": "Krmai S03 aro 15",
   "descricao": "15x6, modelo Cronos HGT; desenho a conferir na foto",
   "loja": "Ala Rodas",
-  "preco": 2990.0,
+  "preco": 2990,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.alarodas.com.br/rodas/roda-aro-15/jogo-rodas-fiat-cronos-aro-15-krmai-s03-4x98-et36",
   "url_tipo": "produto",
@@ -389,9 +389,9 @@
    "tala": 6,
    "et": 36,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 6.0,
+   "borda_externa_a_mais_mm": 6,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": -6.0
+   "borda_interna_a_mais_mm": -6
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -409,7 +409,7 @@
   "nome": "Krmai R92 aro 15",
   "descricao": "15x6, modelo Argo HGT; desenho a conferir na foto",
   "loja": "Ala Rodas",
-  "preco": 2845.0,
+  "preco": 2845,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.alarodas.com.br/rodas/roda-aro-15/jogo-rodas-fiat-argo-aro-15-krmai-r92-4x98-et36",
   "url_tipo": "produto",
@@ -420,9 +420,9 @@
    "tala": 6,
    "et": 36,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 6.0,
+   "borda_externa_a_mais_mm": 6,
    "cor3d": "#c2c6c9",
-   "borda_interna_a_mais_mm": -6.0,
+   "borda_interna_a_mais_mm": -6,
    "m3d": "orig"
   },
   "troca_junto": [
@@ -562,7 +562,7 @@
   "nome": "Ramlow P107 aro 15",
   "descricao": "15x6, modelo Strada nova; desenho a conferir na foto",
   "loja": "Rodas e Cia",
-  "preco": 2369.0,
+  "preco": 2369,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.rodasecia.com.br/roda-nova-fiat-strada-ramlow-aro-15-p107.html",
   "url_tipo": "produto",
@@ -592,7 +592,7 @@
   "nome": "Ramlow P103 aro 15",
   "descricao": "15x6, modelo Fastback; desenho a conferir na foto",
   "loja": "Rodas e Cia",
-  "preco": 3140.0,
+  "preco": 3140,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.rodasecia.com.br/jogo-de-roda-fiat-p103.html",
   "url_tipo": "produto",
@@ -682,7 +682,7 @@
   "nome": "KRmai R14 Punto Sporting aro 15",
   "descricao": "15x6, com parafusos; desenho a conferir na foto",
   "loja": "Rodolfo Rodas",
-  "preco": 2488.0,
+  "preco": 2488,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.rodolforodas.com.br/MLB-2118906113-rodas-r14-punto-sporting-aro-15-tala-6-4x98-bico-gratis-_JM",
   "url_tipo": "produto",
@@ -693,9 +693,9 @@
    "tala": 6,
    "et": 42,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 0.0,
+   "borda_externa_a_mais_mm": 0,
    "cor3d": "#4a4d52",
-   "borda_interna_a_mais_mm": 0.0
+   "borda_interna_a_mais_mm": 0
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -713,7 +713,7 @@
   "nome": "KRmai R14 aro 15 grafite diamantada",
   "descricao": "15x6, modelo Punto Sporting; desenho a conferir na foto",
   "loja": "Michel Pneus & Rodas",
-  "preco": 2709.0,
+  "preco": 2709,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.michelpneuserodas.com.br/rodas/rodas-aro-15/jogo-de-roda-fiat-punto-aro-15-grafite-diamantado-4x98",
   "url_tipo": "produto",
@@ -724,9 +724,9 @@
    "tala": 6,
    "et": 42,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 0.0,
+   "borda_externa_a_mais_mm": 0,
    "cor3d": "#4a4d52",
-   "borda_interna_a_mais_mm": 0.0
+   "borda_interna_a_mais_mm": 0
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -774,7 +774,7 @@
   "nome": "Scorro S266 aro 15",
   "descricao": "15x6, diamantada, com parafusos; desenho a conferir na foto",
   "loja": "TDX Distribuição",
-  "preco": 2119.0,
+  "preco": 2119,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.tdxdistribuicao.com.br/rodas-scorro-fiat-argo-palio-aro-15-4x98-jogo-bicos-cor-diamantado-cromo/p/MLB35676394",
   "url_tipo": "produto",
@@ -785,9 +785,9 @@
    "tala": 6,
    "et": 36,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 6.0,
+   "borda_externa_a_mais_mm": 6,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": -6.0
+   "borda_interna_a_mais_mm": -6
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -957,7 +957,7 @@
   "nome": "Krmai R92 aro 17",
   "descricao": "17x6, modelo Argo HGT; desenho a conferir na foto",
   "loja": "Ala Rodas",
-  "preco": 4130.0,
+  "preco": 4130,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.alarodas.com.br/rodas/roda-aro-17/jogo-rodas-fiat-argo-aro-17-krmai-r92-4x98-et44",
   "url_tipo": "produto",
@@ -968,9 +968,9 @@
    "tala": 6,
    "et": 44,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": -2.0,
+   "borda_externa_a_mais_mm": -2,
    "cor3d": "#c2c6c9",
-   "borda_interna_a_mais_mm": 2.0,
+   "borda_interna_a_mais_mm": 2,
    "m3d": "orig"
   },
   "troca_junto": [
@@ -1000,9 +1000,9 @@
    "tala": 6,
    "et": 44,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": -2.0,
+   "borda_externa_a_mais_mm": -2,
    "cor3d": "#c2c6c9",
-   "borda_interna_a_mais_mm": 2.0,
+   "borda_interna_a_mais_mm": 2,
    "m3d": "orig"
   },
   "troca_junto": [
@@ -1032,9 +1032,9 @@
    "tala": 6,
    "et": 44,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": -2.0,
+   "borda_externa_a_mais_mm": -2,
    "cor3d": "#c2c6c9",
-   "borda_interna_a_mais_mm": 2.0,
+   "borda_interna_a_mais_mm": 2,
    "m3d": "orig"
   },
   "troca_junto": [
@@ -1064,9 +1064,9 @@
    "tala": 6,
    "et": 36,
    "furacao": "4x98",
-   "borda_externa_a_mais_mm": 6.0,
+   "borda_externa_a_mais_mm": 6,
    "cor3d": "#c4c6c8",
-   "borda_interna_a_mais_mm": -6.0
+   "borda_interna_a_mais_mm": -6
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -1084,7 +1084,7 @@
   "nome": "S03 aro 17 preta",
   "descricao": "modelo Cronos HGT; desenho a conferir na foto",
   "loja": "Rodas Online Shop",
-  "preco": 2893.0,
+  "preco": 2893,
   "unidade_preco": "jogo (4 rodas), confirmar no anúncio",
   "url": "https://www.rodasonlineshop.com.br/MLB-1693716837-jg-rodas-fiat-argo-cronos-punto-palio-aro-17-s03-black-_JM",
   "url_tipo": "produto",
@@ -1296,7 +1296,7 @@
   "nome": "KR R92 Argo HGT aro 17, Magalu",
   "descricao": "4x98, 17x6, ET 44",
   "loja": "Magazine Luiza",
-  "preco": 4000.0,
+  "preco": 4000,
   "unidade_preco": "jogo (4 rodas)",
   "url": "https://www.magazineluiza.com.br/busca/4x+argo",
   "url_tipo": "lista",
@@ -1309,8 +1309,8 @@
    "furacao": "4x98",
    "m3d": "orig",
    "cor3d": "#c2c6c9",
-   "borda_externa_a_mais_mm": -2.0,
-   "borda_interna_a_mais_mm": 2.0
+   "borda_externa_a_mais_mm": -2,
+   "borda_interna_a_mais_mm": 2
   },
   "troca_junto": [
    "4 pneus novos no aro certo",
@@ -1420,9 +1420,9 @@
   "especificacoes": {
    "medida": "195/60 R15",
    "aro": 15,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 269.71,
-   "diametro_mm": 615.0
+   "diametro_mm": 615
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1448,9 +1448,9 @@
   "especificacoes": {
    "medida": "195/60 R15",
    "aro": 15,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 404.48,
-   "diametro_mm": 615.0
+   "diametro_mm": 615
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1476,9 +1476,9 @@
   "especificacoes": {
    "medida": "195/60 R15",
    "aro": 15,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 613.9,
-   "diametro_mm": 615.0
+   "diametro_mm": 615
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1504,9 +1504,9 @@
   "especificacoes": {
    "medida": "195/60 R15",
    "aro": 15,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 634.86,
-   "diametro_mm": 615.0
+   "diametro_mm": 615
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1644,9 +1644,9 @@
   "especificacoes": {
    "medida": "195/60 R15",
    "aro": 15,
-   "diferenca_diametro_pct": -1.0,
+   "diferenca_diametro_pct": -1,
    "preco_unitario": 448.33,
-   "diametro_mm": 615.0
+   "diametro_mm": 615
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1674,7 +1674,7 @@
    "aro": 16,
    "preco_unitario": 361.2,
    "diametro_mm": 620.9,
-   "diferenca_diametro_pct": 0.0
+   "diferenca_diametro_pct": 0
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1701,7 +1701,7 @@
    "aro": 16,
    "preco_unitario": 299.39,
    "diametro_mm": 620.9,
-   "diferenca_diametro_pct": 0.0
+   "diferenca_diametro_pct": 0
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1728,7 +1728,7 @@
    "aro": 16,
    "preco_unitario": 346.66,
    "diametro_mm": 620.9,
-   "diferenca_diametro_pct": 0.0
+   "diferenca_diametro_pct": 0
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1755,7 +1755,7 @@
    "aro": 16,
    "preco_unitario": null,
    "diametro_mm": 620.9,
-   "diferenca_diametro_pct": 0.0
+   "diferenca_diametro_pct": 0
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1782,7 +1782,7 @@
    "aro": 16,
    "preco_unitario": null,
    "diametro_mm": 620.9,
-   "diferenca_diametro_pct": 0.0
+   "diferenca_diametro_pct": 0
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1809,7 +1809,7 @@
    "aro": 16,
    "preco_unitario": null,
    "diametro_mm": 620.9,
-   "diferenca_diametro_pct": 0.0
+   "diferenca_diametro_pct": 0
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1836,7 +1836,7 @@
    "aro": 16,
    "preco_unitario": null,
    "diametro_mm": 620.9,
-   "diferenca_diametro_pct": 0.0
+   "diferenca_diametro_pct": 0
   },
   "troca_junto": [
    "Montagem, balanceamento e alinhamento"
@@ -1879,7 +1879,7 @@
   "nome": "Haida ExComfort",
   "descricao": "205/45 R17, diâmetro 0,7% menor que o original",
   "loja": "Magazine Luiza",
-  "preco": 1596.0,
+  "preco": 1596,
   "unidade_preco": "jogo de 4, calculado (cada pneu 399,00)",
   "url": "https://www.magazineluiza.com.br/busca/pneu+45",
   "url_tipo": "lista",
@@ -1888,7 +1888,7 @@
   "especificacoes": {
    "medida": "205/45 R17",
    "aro": 17,
-   "preco_unitario": 399.0,
+   "preco_unitario": 399,
    "diametro_mm": 616.3,
    "diferenca_diametro_pct": -0.7
   },
@@ -2075,7 +2075,7 @@
   "nome": "Película fumê para farol e lanterna",
   "descricao": "1 m por 30 cm, universal",
   "loja": "Mercado Livre",
-  "preco": 19.0,
+  "preco": 19,
   "unidade_preco": "unidade",
   "url": "https://www.mercadolivre.com.br/pelicula-mascara-negra-fume-universal-farol-lanterna-1mx30cm/up/MLBU1969269070",
   "url_tipo": "produto",
@@ -2120,7 +2120,7 @@
   "nome": "Kit válvula de prioridade e alívio Beep Turbo",
   "descricao": "Espirro e wastegate padrão Larus",
   "loja": "Full Turbos",
-  "preco": 465.0,
+  "preco": 465,
   "unidade_preco": "kit (2 válvulas)",
   "url": "https://www.fullturbos.com.br/MLB-1756644164-valvula-prioridade-espirro-alivio-wastegate-beep-turbo-_JM",
   "url_tipo": "produto",
@@ -2168,7 +2168,7 @@
   "nome": "Cinto de 4 pontos",
   "descricao": "Quatro fixações, soltura única",
   "loja": "Piramid Parts",
-  "preco": 153.0,
+  "preco": 153,
   "unidade_preco": "unidade",
   "url": "https://www.piramidparts.com.br/produto-categorias/carros/chevette/",
   "url_tipo": "lista",
@@ -2202,7 +2202,7 @@
   "nome": "Suporte de alumínio para extintor",
   "descricao": "Para extintor de 4 a 6 kg",
   "loja": "Aerotex",
-  "preco": 142.0,
+  "preco": 142,
   "unidade_preco": "suporte, sem extintor",
   "url": "https://www.aerotexextintores.com.br/7-suportes-para-extintores/",
   "url_tipo": "lista",
@@ -2270,7 +2270,7 @@
   "nome": "Letras brancas para pneu",
   "descricao": "Borracha colada, kit para 4 pneus",
   "loja": "Mercado Livre",
-  "preco": 249.0,
+  "preco": 249,
   "unidade_preco": "kit para 4 pneus",
   "url": "https://lista.mercadolivre.com.br/adesivo-pneu-letra-branca",
   "url_tipo": "lista",
@@ -2292,7 +2292,7 @@
   "nome": "Banco concha com trilho sob medida",
   "descricao": "Banco universal; o trilho do Argo é feito à parte",
   "loja": "Mercado Livre",
-  "preco": 2719.0,
+  "preco": 2719,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
   "url_tipo": "lista",
@@ -2312,7 +2312,7 @@
    {
     "loja": "Bancos Pocar",
     "nome": "Conchas no trilho original",
-    "preco": 6499.0,
+    "preco": 6499,
     "url": "https://www.bancospocar.com.br/MLB-3629081789-bancos-concha-p-chevette-tecido-para-revestimento-_JM",
     "url_tipo": "produto"
    }
@@ -2325,7 +2325,7 @@
   "nome": "Segundo banco concha, carona",
   "descricao": "Mesmo banco, trilho feito à parte",
   "loja": "Mercado Livre",
-  "preco": 2719.0,
+  "preco": 2719,
   "unidade_preco": "unidade",
   "url": "https://lista.mercadolivre.com.br/bancos-para-chevette",
   "url_tipo": "lista",
@@ -2416,7 +2416,7 @@
   "nome": "Ponteira P009 inox e fibra de carbono",
   "descricao": "Entrada 2,5 e saída 3,5 polegadas",
   "loja": "VL Scapp",
-  "preco": 495.0,
+  "preco": 495,
   "unidade_preco": "unidade, no Pix",
   "url": "https://www.vlscapp.com.br/ponteira-de-escapamento-inox-e-fibra-de-carbono",
   "url_tipo": "produto",
@@ -2467,7 +2467,7 @@
   "nome": "Ponteira inox queimada (azulada)",
   "descricao": "Encaixe de 1 a 2 polegadas",
   "loja": "Gustacarparts",
-  "preco": 249.0,
+  "preco": 249,
   "unidade_preco": "unidade",
   "url": "https://www.gustacarparts.com.br/escapamento-esportivo/ponteiras-esportivas/",
   "url_tipo": "lista",
@@ -2538,7 +2538,7 @@
   "nome": "Tubo de alumínio curva 90 graus",
   "descricao": "2 polegadas, 500 mm",
   "loja": "Full Turbos",
-  "preco": 138.0,
+  "preco": 138,
   "unidade_preco": "unidade",
   "url": "https://www.fullturbos.com.br/MLB-1762147815-tubo-em-aluminio-curva-90-2pol-x-500mm-metal-horse-_JM",
   "url_tipo": "produto",
@@ -2562,7 +2562,7 @@
   "nome": "Mangote de silicone 2,5 polegadas SPA",
   "descricao": "Preto e azul",
   "loja": "Full Turbos",
-  "preco": 72.0,
+  "preco": 72,
   "unidade_preco": "unidade",
   "url": "https://www.fullturbos.com.br/MLB-1127467366-mangote-pressurizaco-silicone-25-pretoazul-spa-turbo-_JM",
   "url_tipo": "produto",
@@ -2790,7 +2790,7 @@
   "nome": "FuelTech FT450",
   "descricao": "Central que comanda injeção e ignição",
   "loja": "Toretto Drag Race",
-  "preco": 4390.0,
+  "preco": 4390,
   "unidade_preco": "módulo",
   "url": "https://www.torettodragrace.com/fueltech-ft450-/prod-6316425/",
   "url_tipo": "produto",
@@ -2823,7 +2823,7 @@
   "nome": "Bomba GTI 12 bar 220 l/h Dinâmica",
   "descricao": "Interna",
   "loja": "Dinâmica Bombas",
-  "preco": 350.0,
+  "preco": 350,
   "unidade_preco": "unidade, à vista",
   "url": "https://loja.dinamicabombas.com.br/produtos/bomba-de-combustivel-gti-12-bar-dinamica-bombas220l-h/",
   "url_tipo": "produto",
@@ -2938,6 +2938,31 @@
   "observacoes": null,
   "visto_em": "2026-12-30",
   "conferir": true
+ },
+ {
+  "id": "arg-saida-capo",
+  "categoria": "turbo",
+  "tipo": "downpipe",
+  "nome": "Saída do escape no capô",
+  "descricao": "Cano de 3 polegadas da turbina direto para fora, com moldura de inox parafusada no capô",
+  "loja": "Oficina (sob medida)",
+  "preco": null,
+  "unidade_preco": null,
+  "url": null,
+  "url_tipo": "nenhuma",
+  "selo": "sob_medida",
+  "visual3d": "sim",
+  "especificacoes": {
+   "saida_capo": true
+  },
+  "troca_junto": [
+   "recorte no capô",
+   "manta térmica perto do cano"
+  ],
+  "observacoes": "Coisa de pista: sem silencioso, na rua é descarga livre, infração grave pelo CTB, art. 230, XI, com multa e retenção do carro. Precisa de turbina para aparecer no 3D. Não achamos preço do serviço pronto.",
+  "visto_em": "2026-12-31",
+  "conferir": true,
+  "ofertas": []
  },
  {
   "id": "arg-emb-reforcada",
@@ -3129,7 +3154,7 @@
   "nome": "Filtro de ar esportivo Argo 1.8 16V",
   "descricao": "E.torQ, HGT e Trekking, 2017 a 2024",
   "loja": "Magazine Luiza",
-  "preco": 410.0,
+  "preco": 410,
   "unidade_preco": null,
   "url": "https://www.magazineluiza.com.br/busca/filtro+argo+precision",
   "url_tipo": "lista",

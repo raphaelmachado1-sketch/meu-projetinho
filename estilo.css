@@ -64,3 +64,6 @@ html.tela,html.tela body{height:auto;min-height:100%;overflow:visible;display:bl
 #escolha .topo+h2{font-size:30px;margin:0 0 12px}
 @media(max-width:719px){.topo{gap:12px;padding-bottom:14px;margin-bottom:14px}.topo h1{font-size:29px}.topo p{font-size:15px;line-height:1.32;margin-top:5px}#pixmini{display:none}.pxc{padding:11px 11px}.pxc span{width:104px;font-size:13px}.pxc b{font-size:19px}#escolha .topo+h2{font-size:24px;margin-bottom:9px}}
 .ac{align-items:flex-start}
+
+.vq{max-width:min(100%,38vh);max-width:min(100%,34dvh);margin:10px auto}.vq canvas,.vq video{position:static;touch-action:auto;display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:8px;background:#15110e}.vq [hidden]{display:none}
+.conv{margin:16px 0;padding:14px;border-radius:8px;background:#2a241f}.conv b{font:700 22px/1.1 var(--c)}.conv p{margin:5px 0 0}.conv .pf{margin:12px 0 0}
