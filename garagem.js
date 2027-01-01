@@ -7,6 +7,8 @@ const R=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-perf
 R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.08;
 R.debug.checkShaderErrors=false;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.shadowMap.autoUpdate=false;
 // sombra de canto: _oc vem calculado no arquivo do carro (build/oclusao.mjs). Quem não tem o atributo fica em 0, aberto
+// sombra macia sem o quadriculado do sorteio por pixel: 9 pontos fixos
+{const C=T.ShaderChunk,i=C.shadowmap_pars_fragment,p=i.indexOf('float phi = interleaved'),f=i.indexOf(') * 0.2;',p);if(p>0&&f>0)C.shadowmap_pars_fragment=i.slice(0,p)+'shadow=0.;for(int i=0;i<9;i++)shadow+=texture(shadowMap,vec3(shadowCoord.xy+vogelDiskSample(i,9,.4)*radius,shadowCoord.z));shadow/=9.;'+i.slice(f+8)}
 {const C=T.ShaderChunk;C.opaque_fragment='outgoingLight=clamp(outgoingLight,vec3(0.),vec3(12.));\n'+C.opaque_fragment;C.color_pars_vertex+='\n#ifdef STANDARD\nattribute float _oc;varying float vOc;\n#endif\n';C.color_vertex+='\n#ifdef STANDARD\nvOc=_oc;\n#endif\n';C.color_pars_fragment+='\n#ifdef STANDARD\nvarying float vOc;\n#endif\n';
  // vidro de verdade: o reflexo não pode sumir junto com a transparência
  C.opaque_fragment+=`
